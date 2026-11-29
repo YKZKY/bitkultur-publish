@@ -1,5 +1,23 @@
 [
   {
+    "slug": "digital-dollar-us-debt",
+    "title": "Hogyan finanszírozhatja a digitális dollár az amerikai államadósságot?",
+    "category": "Gazdasági ismeretek",
+    "series": "Pénzügyi önállóság",
+    "order": 2,
+    "date": "2026-11-29",
+    "reading_minutes": 8,
+    "tags": [
+      "dollár",
+      "stabilcoin",
+      "államadósság",
+      "amerikai állampapír",
+      "GENIUS Act"
+    ],
+    "summary": "Hogyan teremthetnek a dollárhoz kötött stabilcoinok keresletet az amerikai állampapírok iránt, és hol vannak e kapcsolat korlátai?",
+    "url": "/hu/cikkek/digital-dollar-us-debt/"
+  },
+  {
     "slug": "a-bitcoin-elotortenete",
     "title": "A Bitcoin előtörténete: ötletek, amelyek előkészítették az utat",
     "category": "Bitcoin és monetáris rendszerek",
