@@ -94,6 +94,9 @@ def regenerate(root, lang):
     # Keep manually curated older cards and featured links; generate only missing ones.
     missing = [rec for rec in records if 'href="' + rec["url"] + '"' not in static_source]
     missing.sort(key=lambda rec: (rec["date"], rec["url"]), reverse=True)
+    if not missing:
+        # Do not render an empty section when all articles are already listed.
+        return home, source, static_source, len(records), 0
     tag, heading, category = HEADINGS[lang]
     markup = ['<section class="section bk-auto-articles" aria-label="' + html.escape(heading, quote=True) + '">',
               '<p class="eyebrow">' + html.escape(tag) + '</p>',
