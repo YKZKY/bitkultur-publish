@@ -24,3 +24,10 @@ A v1.0 előtti publikációk érintetlenül maradnak; jelenlegi állománylenyom
 
 ## 8. Hatáskör
 A szabályzat és a kötelező ellenőrzési kapu módosítása, megkerülése vagy gyengítése kizárólag kifejezett tulajdonosi jóváhagyással történhet. A fejlesztői jelentésben a tényleges eredmények, commitok, URL-ek, tesztek és korlátok szerepeljenek.
+
+## 9. Automatizált kiadás — Publication Pipeline v1.0
+A publikáció kiadásához **egyetlen, kifejezett tulajdonosi indítás** elegendő, ha a teljes szakmai felülvizsgálat és a négy kézirat igazoltan kész. Az indítás a main ágon, a GitHub Actions `BitKultur Publication Pipeline v1.0` munkafolyamatban történik, a staging ág és a publikáció-azonosító megadásával. A tulajdonosi kiadási engedély **nem helyettesíti** a tényleges, azonosított szakmai felülvizsgáló döntését. A `editorial/reviews/<publication-id>.json` állományban rögzített, ellenőrizhető PASS és állománylenyomatok változatlanul kötelezők.
+
+A program automatikusan érvényesíti a változatlan szerkesztési kaput, szinkronizálja mind az öt nyitóoldalt, majd csak sikeres eredmények esetén továbbítja a kiadást a main ágra. A meglévő GitHub Pages munkafolyamat élesít és HTTP-tartalomellenőrzést végez. **A GitHub Actions futásának sikeres befejezése önmagában nem helyettesíti a LIVE ellenőrzés eredményét.** Hiba vagy hiányzó szakmai jóváhagyás esetén a rendszer leáll, nem ad ki hamis PASS-t. A jóváhagyás a konkrét, SHA-256 lenyomatokkal azonosított kéziratokra vonatkozik; kéziratmódosítás után új szakmai ellenőrzés szükséges.
+
+A megbízható kiadási programok, az ellenőrző scriptek, a szabályzat és a legacy baseline módosítását külön, ellenőrzött infrastruktúra-PR-ben kell átvezetni; publikációs staging ág nem írhatja felül ezeket a kiadás során.
