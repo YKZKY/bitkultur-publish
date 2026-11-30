@@ -1,0 +1,30 @@
+{
+  "base_commit": "fd4aabd0131289f5876cb76c2b5bdbbfa5944126",
+  "note": "Grandfathered unchanged files only; not content approval. Digital bonds parity remains open.",
+  "files": {
+    "de/artikel/bitcoin-netzwerk-finanzierung/index.html": "5d5259c52c22695f45ac7377514e10aff9aec0b0",
+    "de/artikel/digital-bonds/index.html": "5f9a3afc799ad1984c0ff32cd4ce5b70bde8f057",
+    "de/artikel/digital-dollar-us-debt/index.html": "5cb08776c84e03b6a31d37d87f011286e69e6bf0",
+    "de/artikel/segwit/index.html": "3a78a8ee6e3e0d5c205e79e7efcc5accac1d12e4",
+    "de/artikel/vor-bitcoin/index.html": "9396d30e9d810858f9c941057259747898aee969",
+    "en/articles/before-bitcoin/index.html": "af432d06e305e12214456844c8c87ff6c97955df",
+    "en/articles/bitcoin-network-funding/index.html": "d5942c4aa71f28e06c24900caab02a11219cbd42",
+    "en/articles/digital-bonds/index.html": "c57edb04880b3ff15a895e547892fd17ca338737",
+    "en/articles/digital-dollar-us-debt/index.html": "32bc53e37e8a4dad0f560faa249608944b9ee57c",
+    "en/articles/segwit/index.html": "be42c3121df6e9e35a4e90c1dca599f054619d8f",
+    "hu/cikkek/a-bitcoin-elotortenete/index.html": "b55599995f1a803d3f2f393a27e85f6b5dee9f53",
+    "hu/cikkek/ballet-bitcoin-gift/index.html": "0e102f9a98277c91540addf05b097b532c812f27",
+    "hu/cikkek/bitcoin-alapok/index.html": "410f7518eb6755084dc9397d2d31692a70305c9d",
+    "hu/cikkek/bitcoin-halozat-finanszirozasa/index.html": "8aaab8bd92fc649ff907d74f7dc01a1da4c954cb",
+    "hu/cikkek/digital-bonds/index.html": "0f0a41f7df0855108bd8a2046f63efd5ce78b55a",
+    "hu/cikkek/digital-dollar-us-debt/index.html": "44652261a513ef5fde189f0cad544d34690c660e",
+    "hu/cikkek/kie-valojaban-a-penzunk/index.html": "9913c4c6643a5b38b009e61e97d5439d7e173b7c",
+    "hu/cikkek/privat-kulcsok/index.html": "e86a21d2e49b941f430f4e2ee777ca5d9871c3d1",
+    "hu/cikkek/segwit-es-bitcoin/index.html": "e696eacdff0d6af72750f5fd44cb760eff08bd28",
+    "ru/cikkek/digital-bonds/index.html": "91f272a80e8ff537e7622b843c66d313e76aa228",
+    "ru/cikkek/digital-dollar-us-debt/index.html": "2f359aa47c21bd9b567a8b8852fe0107810ee4b3",
+    "ru/cikkek/do-bitcoina/index.html": "84f344abb360c9aec02600506e683eeb977ae8bb",
+    "ru/cikkek/finanszirovanie-seti-bitcoin/index.html": "5094bda494d8b870f0c898f5bd47fbc1a3ca4cd2",
+    "ru/cikkek/segwit-bitcoin/index.html": "ee2759f71c2f526558cc8aa44da7da6fbd7d0542"
+  }
+}

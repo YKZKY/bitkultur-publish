@@ -1,0 +1,16 @@
+name: Editorial validation
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, 'editorial-control-*', 'fix-digital-bonds-*', 'publication-*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  editorial-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s scripts -p 'test_editorial_gate.py' -v
+      - run: python3 scripts/editorial_gate.py

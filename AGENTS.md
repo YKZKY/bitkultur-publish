@@ -1,0 +1,2 @@
+# AGENTS.md
+Minden BitKultur Learning szerkesztési, fordítási, Lexikon- vagy publikációs feladat megkezdése előtt kötelező elolvasni és alkalmazni a gyökérben lévő [BITKULTUR_EDITORIAL_POLICY.md](BITKULTUR_EDITORIAL_POLICY.md) állományt. A publikációs ellenőrzés megkerülése, a kézirat önkényes rövidítése és a nem igazolt PASS jelentése tilos. A szakmai review dokumentálása és a tényleges LIVE ellenőrzés kötelező. Szabálymódosítás kizárólag tulajdonosi jóváhagyással.
