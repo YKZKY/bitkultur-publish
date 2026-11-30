@@ -4,7 +4,7 @@
   "reference_language": "hu",
   "branch": "publication-digital-bonds-parity-v1-2026-11-30",
   "review_type": "Actual structural validation and excerpt-led comparative editorial inspection",
-  "status": "HOLD - not an approved publication review",
+  "status": "HOLD — four-language content release blocked; homepage release verified",
   "reviewer": {
     "automated_draft": "ChatGPT GPT-6",
     "human_professional_reviewer": null,
@@ -718,5 +718,59 @@
     "en": "https://lrn.bitcultur.com/en/articles/digital-bonds/",
     "ru": "https://lrn.bitcultur.com/ru/cikkek/digital-bonds/",
     "de": "https://lrn.bitcultur.com/de/artikel/digital-bonds/"
+  },
+  "post_homepage_release_validation": {
+    "homepage_main_merge_commit": "db3320dfd2f7cdde8afffad2ae7632882099ef64",
+    "homepage_pages_workflow_run": "https://github.com/YKZKY/bitkultur-publish/actions/runs/46375880048",
+    "homepage_pages_workflow_result": "SUCCESS",
+    "homepage_public_html": {
+      "hu": "exact match",
+      "en": "exact match",
+      "de": "exact match",
+      "ru": "exact match"
+    },
+    "staging_rebased_on_homepage_main": "c149c9cb775be6e72f0d7d8e05c3063459cc7727",
+    "staging_tests": {
+      "unit_tests": "20/20 PASS",
+      "homepage_validation": "PASS",
+      "editorial_gate": "FAIL"
+    },
+    "editorial_gate_failures": [
+      "Missing documented editorial review: de/artikel/digital-bonds/index.html",
+      "Missing documented editorial review: en/articles/digital-bonds/index.html",
+      "Missing documented editorial review: hu/cikkek/digital-bonds/index.html",
+      "Missing documented editorial review: ru/cikkek/digital-bonds/index.html"
+    ],
+    "live_articles": [
+      {
+        "language": "hu",
+        "http_status": 200,
+        "exact_html_match": false,
+        "live_sha256": "352c9d779c5637132c59a373d3d29c62be6383e26476f05c430f2b5c4459d908",
+        "expected_sha256": "c8b2f12f8bfeb639f510c813f1e52ccd3bb509941465635363c7f45c24edfda8"
+      },
+      {
+        "language": "en",
+        "http_status": 200,
+        "exact_html_match": false,
+        "live_sha256": "1f5bf1810b1394bed1ad46f53ce5ae639a8936401e5d5fa57ba33b70dfcf6a8a",
+        "expected_sha256": "e5d228a397ddd12bf38a52e6ce582fc207fa43167ad4979e1e6bd99d6da33915"
+      },
+      {
+        "language": "de",
+        "http_status": 200,
+        "exact_html_match": false,
+        "live_sha256": "3e2a7ed3ccf410d95062e42261d911df02b6eb569540961610824f718dd7ec58",
+        "expected_sha256": "c453351ade447382c279a3429bed733ad85ef8c9f9d19cf3f6b7455024316f7e"
+      },
+      {
+        "language": "ru",
+        "http_status": 200,
+        "exact_html_match": false,
+        "live_sha256": "05b482e00cbcdfa38a92b009712f45ae4e195aa397a934237ddbeb8eb90a7c08",
+        "expected_sha256": "a4e45a3b08772087930b48dd293a28e6bc1c8b2e9888a69057ad5ef2e6e9a40c"
+      }
+    ],
+    "release_decision": "NO CONTENT DEPLOY. Required professional reviewer approval and approved digital-bonds review JSON are absent. Do not invent reviewer or bypass gate."
   }
 }
