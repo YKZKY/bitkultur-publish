@@ -12,5 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest discover -s scripts -p 'test_editorial_gate.py' -v
+      - run: python3 scripts/sync_homepages.py
+      - run: python3 -m unittest discover -s scripts -p 'test_*.py' -v
       - run: python3 scripts/editorial_gate.py
+      - run: python3 scripts/validate_homepages.py
