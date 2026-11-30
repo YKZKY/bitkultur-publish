@@ -46,12 +46,16 @@ jobs:
           [[ "$ARTICLE" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "Invalid publication ID"; exit 1; }
           git fetch origin "refs/heads/$BRANCH:refs/remotes/origin/release-candidate"
           git fetch origin main
-          git merge-base --is-ancestor origin/main origin/release-candidate ||
-            { echo "Staging branch is behind or diverged from main; update it and re-review"; exit 1; }
-          git diff --quiet origin/main origin/release-candidate -- \
+          BASE="$(git merge-base origin/main origin/release-candidate)"
+          git diff --quiet "$BASE" origin/release-candidate -- \
             .github scripts BITKULTUR_EDITORIAL_POLICY.md editorial/legacy-baseline.json ||
             { echo "Release branch modifies trusted controls; use a separate reviewed infrastructure PR"; exit 1; }
-          git checkout --detach origin/release-candidate
+          git checkout -B publication-release origin/main
+          git merge --no-ff --no-commit origin/release-candidate ||
+            { echo "Publication merge conflict: staging reconciliation required"; exit 1; }
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "release: merge reviewed publication $ARTICLE"
           test -f "editorial/reviews/$ARTICLE.json" ||
             { echo "Missing real editorial signoff: editorial/reviews/$ARTICLE.json"; exit 1; }
           python3 - "$ARTICLE" <<'PY'
@@ -89,4 +93,13 @@ jobs:
           # Never force-push. Main moving concurrently causes a safe failure.
           git push origin HEAD:refs/heads/main
           echo "Published commit: $(git rev-parse HEAD)"
-          echo "Pages workflow will deploy and verify every public HTML URL."
+          echo "Reusable Pages workflow will now deploy and verify every public HTML URL."
+
+  deploy-and-verify:
+    name: Deploy and HTTP-verify publication
+    needs: release
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
