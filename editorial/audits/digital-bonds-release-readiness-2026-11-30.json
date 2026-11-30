@@ -1,0 +1,722 @@
+{
+  "publication_id": "digital-bonds",
+  "policy": "BITKULTUR_EDITORIAL_POLICY.md v1.0; no exemption",
+  "reference_language": "hu",
+  "branch": "publication-digital-bonds-parity-v1-2026-11-30",
+  "review_type": "Actual structural validation and excerpt-led comparative editorial inspection",
+  "status": "HOLD - not an approved publication review",
+  "reviewer": {
+    "automated_draft": "ChatGPT GPT-6",
+    "human_professional_reviewer": null,
+    "professional_approval": null,
+    "owner_authorization": "Central Control accepted German duplicate removal and authorized release conditional on successful professional and technical review; no explicit finished four-language signoff is present."
+  },
+  "verification": {
+    "ESM_pricing": "2026-10-26",
+    "ESM_settlement": "2026-11-02",
+    "sources": [
+      "https://www.esm.europa.eu/press-releases/esm-first-european-supranational-issuer-settle-dlt-based-bond-issuance-eurosystems",
+      "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html",
+      "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202604_03.en.html",
+      "https://www.bis.org/publications/bulletin-107-tokenisation-government-bonds-assessment-and-roadmap",
+      "https://www.bis.org/media-releases/20250624-next-generation-monetary-and-financial-system-takes-shape-based-tokenised-unified-ledger-bis",
+      "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html"
+    ],
+    "source_check_notes": "ESM primary press release, transaction register and FAQ, ECB Pontes speech and other primary sources inspected through web search"
+  },
+  "files": {
+    "hu": {
+      "sha256": "c8b2f12f8bfeb639f510c813f1e52ccd3bb509941465635363c7f45c24edfda8",
+      "git_blob_sha": "d51720df3a04df8df15fcce1066dd9dc9c54b0e7",
+      "paragraph_count": 252,
+      "duplicate_paragraphs": 0,
+      "sections": 14,
+      "section_ids_match": true,
+      "source_urls_match": true,
+      "missing_lexicon_anchors": [],
+      "duplicate_page_ids": 0,
+      "duplicate_lexicon_ids": 0,
+      "canonical_present": true,
+      "language_switch": true,
+      "alternate_links": true,
+      "pricing_settlement_stated": true
+    },
+    "en": {
+      "sha256": "e5d228a397ddd12bf38a52e6ce582fc207fa43167ad4979e1e6bd99d6da33915",
+      "git_blob_sha": "27ff176ccf8cb614b855209c508ff700dfe01dd6",
+      "paragraph_count": 252,
+      "duplicate_paragraphs": 0,
+      "sections": 14,
+      "section_ids_match": true,
+      "source_urls_match": true,
+      "missing_lexicon_anchors": [],
+      "duplicate_page_ids": 0,
+      "duplicate_lexicon_ids": 0,
+      "canonical_present": true,
+      "language_switch": true,
+      "alternate_links": true,
+      "pricing_settlement_stated": true
+    },
+    "ru": {
+      "sha256": "a4e45a3b08772087930b48dd293a28e6bc1c8b2e9888a69057ad5ef2e6e9a40c",
+      "git_blob_sha": "4b360a228feeccc9484dfd6d8e48df1f5c9e962b",
+      "paragraph_count": 252,
+      "duplicate_paragraphs": 0,
+      "sections": 14,
+      "section_ids_match": true,
+      "source_urls_match": true,
+      "missing_lexicon_anchors": [],
+      "duplicate_page_ids": 0,
+      "duplicate_lexicon_ids": 0,
+      "canonical_present": true,
+      "language_switch": true,
+      "alternate_links": true,
+      "pricing_settlement_stated": true
+    },
+    "de": {
+      "sha256": "c453351ade447382c279a3429bed733ad85ef8c9f9d19cf3f6b7455024316f7e",
+      "git_blob_sha": "fb82aff8a690631e0496d75927afe9efad5a3326",
+      "paragraph_count": 142,
+      "duplicate_paragraphs": 0,
+      "sections": 14,
+      "section_ids_match": true,
+      "source_urls_match": true,
+      "missing_lexicon_anchors": [],
+      "duplicate_page_ids": 0,
+      "duplicate_lexicon_ids": 0,
+      "canonical_present": true,
+      "language_switch": true,
+      "alternate_links": true,
+      "pricing_settlement_stated": true
+    }
+  },
+  "all_documented_structural_checks_pass": true,
+  "section_evidence": [
+    {
+      "section_id": "intro",
+      "claim_hu": "A 2026-os digitális kötvény európai példája; digitális nyilvántartás, központi banki fizetés",
+      "coverage_intent_en": "The 2026 example, digital register and central-bank payment",
+      "evidence": {
+        "hu": {
+          "heading": "Egymilliárd euró, amit senki sem látott bankjegyekben",
+          "excerpts": [
+            "2026 októberének végén különleges pénzügyi ügyletre került sor Európában.",
+            "Az ügylet egy részét az európai központi banki fizetési rendszerrel közvetlenül összekapcsolták.",
+            "De mielőtt megnéznénk, hogyan működik, érdemes egy sokkal egyszerűbb kérdéssel kezdeni."
+          ],
+          "paragraphs": 14
+        },
+        "en": {
+          "heading": "One billion euros that nobody saw in banknotes",
+          "excerpts": [
+            "In late October 2026, an unusual financial transaction took place in Europe.",
+            "Part of the transaction was connected directly to the European central-bank payment system.",
+            "Before exploring how it works, however, it is worth starting with a much simpler question."
+          ],
+          "paragraphs": 14
+        },
+        "ru": {
+          "heading": "Миллиард евро, которого никто не видел в банкнотах",
+          "excerpts": [
+            "В конце октября 2026 года в Европе состоялась необычная финансовая сделка.",
+            "Одну из частей сделки напрямую связали с европейской платёжной инфраструктурой центральных банков.",
+            "Однако прежде чем разбираться в устройстве новой системы, стоит начать с гораздо более простого вопроса."
+          ],
+          "paragraphs": 14
+        },
+        "de": {
+          "heading": "Eine Milliarde Euro, ohne dass jemand Banknoten gesehen hat",
+          "excerpts": [
+            "Ende Oktober 2026 fand in Europa eine besondere Finanztransaktion statt. Es wurde weder eine neue Kryptowährung geschaffen noch der digitale Euro für Privatpersonen eingeführt. Eine europäische Institution nahm schlicht eine Milliarde Euro am Kapitalmarkt auf.",
+            "Auch die Zahlungsseite wurde mit dem etablierten Zahlungssystem der europäischen Zentralbanken verbunden.",
+            "Gerade diese Fragen beschäftigen längst nicht mehr nur junge Technologieunternehmen, sondern auch Zentralbanken und etablierte Finanzinstitute. Um ihre Bedeutung zu verstehen, beginnen wir mit der Anleihe selbst."
+          ],
+          "paragraphs": 8
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "why-bonds",
+      "claim_hu": "Városi kórház; kötvény és részvény különbsége; 1000 euró, 3% és 30 euró; nem kockázatmentes",
+      "coverage_intent_en": "Hospital financing; debt vs equity; coupon example; credit risk",
+      "evidence": {
+        "hu": {
+          "heading": "Miért adunk egyáltalán kölcsön egy államnak?",
+          "excerpts": [
+            "Képzeljük el, hogy egy város új kórházat szeretne építeni.",
+            "Ha részvényt vásárolunk, részesedést szerzünk egy vállalatban. Ha kötvényt, akkor meghatározott pénzügyi követelésünk lesz a kibocsátóval szemben.",
+            "Most, hogy tudjuk, mi a kötvény, könnyebb megérteni, miért érdekes annak digitális változata."
+          ],
+          "paragraphs": 18
+        },
+        "en": {
+          "heading": "Why lend money to a government in the first place?",
+          "excerpts": [
+            "Imagine a city that wants to build a new hospital.",
+            "When we buy shares, we acquire an ownership interest in a company. When we buy bonds, we acquire a specified financial claim against the issuer.",
+            "Now that we know what a bond is, it is easier to understand why its digital form is interesting."
+          ],
+          "paragraphs": 18
+        },
+        "ru": {
+          "heading": "Зачем вообще давать государству деньги в долг?",
+          "excerpts": [
+            "Представим город, который хочет построить новую больницу.",
+            "Покупая акции, мы приобретаем долю в компании. Покупая облигации, мы приобретаем определённое финансовое требование к эмитенту.",
+            "Теперь, когда понятно, что такое облигация, легче разобраться, чем интересна её цифровая форма."
+          ],
+          "paragraphs": 18
+        },
+        "de": {
+          "heading": "Warum leiht sich ein Staat überhaupt Geld?",
+          "excerpts": [
+            "Eine Stadt möchte ein neues Krankenhaus bauen. Die Investition ist teuer; ausreichend frei verfügbare Mittel sind noch nicht vorhanden.",
+            "Bei einer Aktie erwirbt der Anleger dagegen grundsätzlich einen Anteil an einem Unternehmen. Anleihe und Aktie begründen also unterschiedliche Rechte.",
+            "Allerdings kann ein Emittent in Zahlungsschwierigkeiten geraten. Auch eine Anleihe ist daher nicht risikofrei."
+          ],
+          "paragraphs": 10
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "already-digital",
+      "claim_hu": "Elektronikus értékpapírok korábban is léteztek; az újítás a rendszerek koordinációja",
+      "coverage_intent_en": "Electronic bonds long predate DLT, new coordination",
+      "evidence": {
+        "hu": {
+          "heading": "De hát a kötvények eddig is digitálisak voltak, nem?",
+          "excerpts": [
+            "De igen.",
+            "Az egyik irodában vezetik az ügyfelek adatait.",
+            "A digitális kötvények új nemzedékénél éppen ezt próbálják egyszerűbbé tenni."
+          ],
+          "paragraphs": 17
+        },
+        "en": {
+          "heading": "But weren't bonds already digital?",
+          "excerpts": [
+            "Yes, they were.",
+            "One office maintains customer records.",
+            "The new generation of digital bonds is an attempt to simplify precisely this part of the process."
+          ],
+          "paragraphs": 17
+        },
+        "ru": {
+          "heading": "Но разве облигации и раньше не были цифровыми?",
+          "excerpts": [
+            "Да, были.",
+            "В одном ведут учёт клиентов.",
+            "Именно эту часть процесса пытаются упростить с помощью цифровых облигаций нового поколения."
+          ],
+          "paragraphs": 17
+        },
+        "de": {
+          "heading": "Aber Anleihen waren doch längst digital?",
+          "excerpts": [
+            "Auf den ersten Blick klingt der Ausdruck digitale Anleihe wie ein Widerspruch: Wertpapiere werden doch schon seit Jahrzehnten überwiegend elektronisch geführt.",
+            "Jedes Büro führt seine eigenen Aufzeichnungen. Nach einer Transaktion müssen die Mitarbeiter prüfen, ob alle Bestände dasselbe Ergebnis zeigen.",
+            "Die neue Generation digitaler Anleihen soll bestimmte dieser Abstimmungsschritte vereinfachen, nicht bloß bestehende Urkunden auf einem Bildschirm darstellen."
+          ],
+          "paragraphs": 8
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "shared-ledger",
+      "claim_hu": "Társasházi közös könyv; DLT, blokklánc, jogosultság, tokenizáció és natív digitális kibocsátás",
+      "coverage_intent_en": "Shared ledger analogy, DLT, blockchain, tokenisation",
+      "evidence": {
+        "hu": {
+          "heading": "Mi lenne, ha nem kellene mindenkinek külön könyvet vezetnie?",
+          "excerpts": [
+            "Képzeljük el, hogy egy társasház lakói közös nyilvántartást vezetnek arról, mikor milyen kiadást fizettek ki.",
+            "Ez különösen fontos a szabályozott pénzügyi piacokon.",
+            "A 2026 októberében kibocsátott európai kötvény az utóbbi megoldásra szolgált példaként."
+          ],
+          "paragraphs": 21
+        },
+        "en": {
+          "heading": "What if everyone no longer needed to keep separate books?",
+          "excerpts": [
+            "Imagine the residents of an apartment building keeping a shared record of what expenses were paid and when.",
+            "This is especially important in regulated financial markets.",
+            "The European bond issued in October 2026 was an example of the latter approach."
+          ],
+          "paragraphs": 21
+        },
+        "ru": {
+          "heading": "Что, если каждому больше не нужно вести отдельную книгу учёта?",
+          "excerpts": [
+            "Представим жильцов многоквартирного дома, которые совместно учитывают, какие общие расходы и когда были оплачены.",
+            "Это особенно важно на регулируемых финансовых рынках.",
+            "Европейская облигация, выпущенная в октябре 2026 года, стала примером второго подхода."
+          ],
+          "paragraphs": 21
+        },
+        "de": {
+          "heading": "Ein gemeinsames Register statt vieler einzelner Bücher",
+          "excerpts": [
+            "Man kann sich ein Mehrfamilienhaus vorstellen, in dem alle Bewohner ihre gemeinsamen Ausgaben dokumentieren. Jeder könnte ein eigenes Heft führen und später mit den anderen vergleichen.",
+            "In einem institutionellen System lässt sich beispielsweise genau festlegen, welche Banken oder Einrichtungen teilnehmen, Einträge schreiben oder vertrauliche Informationen einsehen dürfen.",
+            "Die europäische Emission vom Oktober 2026 veranschaulichte den zweiten Fall."
+          ],
+          "paragraphs": 13
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "esm-transaction",
+      "claim_hu": "ESM, 1 milliárd, 3,375%, 2030. április 8., Bundesbank, Clearstream, október 26 pricing és november 2 settlement",
+      "coverage_intent_en": "ESM transaction, roles, coupon, maturity and two dates",
+      "evidence": {
+        "hu": {
+          "heading": "Luxembourg, Frankfurt és egy egymilliárd eurós ügylet",
+          "excerpts": [
+            "2026. október 26-án az Európai Stabilitási Mechanizmus (ESM) beárazta egymilliárd euró értékű, digitális rendszerben létrehozott kötvényét. A kötvény pénzügyi teljesítése a Pontesen keresztül 2026. november 2-án történt; az árazás és az elszámolás két külön időpont.",
+            "A Clearstream, egy nemzetközi értékpapír-nyilvántartási és elszámolási szolgáltató, a digitális kötvény kezeléséhez szükséges infrastruktúrát biztosította.",
+            "A valóságban ez a pénzügyi piacok egyik alapvető biztonsági kérdése."
+          ],
+          "paragraphs": 15
+        },
+        "en": {
+          "heading": "Luxembourg, Frankfurt and a one-billion-euro transaction",
+          "excerpts": [
+            "On 26 October 2026, the European Stability Mechanism (ESM) priced its €1 billion digitally native bond. Settlement through Pontes took place on 2 November 2026; pricing and settlement are two distinct events.",
+            "Clearstream, an international provider of securities recording and settlement services, supplied the infrastructure needed to handle the digital bond.",
+            "In reality, this is one of the fundamental safety issues in financial markets."
+          ],
+          "paragraphs": 15
+        },
+        "ru": {
+          "heading": "Люксембург, Франкфурт и сделка на миллиард евро",
+          "excerpts": [
+            "26 октября 2026 года Европейский стабилизационный механизм (ESM) определил условия размещения своей цифровой облигации объёмом один миллиард евро (провёл ценообразование). Расчёты через Pontes состоялись 2 ноября 2026 года: дата определения цены и дата расчётов — разные этапы сде",
+            "Clearstream, международный поставщик услуг по учёту и расчётам с ценными бумагами, обеспечил инфраструктуру, необходимую для работы с цифровыми облигациями.",
+            "На практике это один из основополагающих вопросов безопасности финансовых рынков."
+          ],
+          "paragraphs": 15
+        },
+        "de": {
+          "heading": "Luxemburg, Frankfurt und eine Milliarde Euro",
+          "excerpts": [
+            "Am 26. Oktober 2026 legte der Europäische Stabilitätsmechanismus (ESM) die Konditionen für seine digital aufgelegte Anleihe über eine Milliarde Euro fest (Pricing). Die Abwicklung über Pontes erfolgte am 2. November 2026. Preisfestsetzung und endgültige Abwicklung sind zwei unter",
+            "Der vereinbarte jährliche Zinskupon betrug 3,375 Prozent; die Rückzahlung ist für den 8. April 2030 vorgesehen.",
+            "Bei einem Milliardenbetrag ist die sichere Koordination beider Leistungen keine Nebensache, sondern ein Kernproblem der Wertpapierabwicklung."
+          ],
+          "paragraphs": 9
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "settlement",
+      "claim_hu": "Festmény példa; DvP; hagyományos védelem; atomikus elszámolás korlátai",
+      "coverage_intent_en": "Painting analogy, DvP and atomic settlement caveats",
+      "evidence": {
+        "hu": {
+          "heading": "Mi történik, ha a pénz megérkezik, de a kötvény nem?",
+          "excerpts": [
+            "Képzeljük el, hogy eladunk valakinek egy értékes festményt.",
+            "Ezt nevezik szállítás fizetés ellenében történő teljesítésnek .",
+            "Az új rendszer neve pedig Pontes."
+          ],
+          "paragraphs": 18
+        },
+        "en": {
+          "heading": "What happens if the money arrives but the bond does not?",
+          "excerpts": [
+            "Imagine selling someone a valuable painting.",
+            "This is known as delivery versus payment .",
+            "The new system is called Pontes."
+          ],
+          "paragraphs": 18
+        },
+        "ru": {
+          "heading": "Что произойдёт, если деньги поступят, а облигация — нет?",
+          "excerpts": [
+            "Представим, что мы продаём кому-то ценную картину.",
+            "Такой принцип называют поставкой против платежа .",
+            "Новая система называется Pontes."
+          ],
+          "paragraphs": 18
+        },
+        "de": {
+          "heading": "Was passiert, wenn das Geld ankommt, die Anleihe aber nicht?",
+          "excerpts": [
+            "Ein alltägliches Beispiel macht dieses Problem verständlich. Stellen wir uns vor, wir verkaufen ein wertvolles Gemälde.",
+            "Die technische Verknüpfung soll verhindern, dass eine Partei einseitig erfüllt und anschließend auf die andere Leistung warten muss.",
+            "Auch bei der ESM-Emission war die sichere Verbindung zwischen Wertpapierlieferung und Zahlung entscheidend. Hier kommt Pontes ins Spiel."
+          ],
+          "paragraphs": 12
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "pontes",
+      "claim_hu": "Pontes 2026. szeptember 21.; TARGET T2; központi banki pénz, bankbetét; nem lakossági digitális euró",
+      "coverage_intent_en": "Pontes, TARGET T2, central-bank-money distinction",
+      "evidence": {
+        "hu": {
+          "heading": "Pontes – egy híd két pénzügyi világ között",
+          "excerpts": [
+            "A Pontes elnevezés latin eredetű, jelentése: hidak.",
+            "A Pontes az új digitális értékpapír-rendszereket az eurórendszer meglévő fizetési szolgáltatásaihoz kapcsolja.",
+            "A kettő kapcsolódik a pénzügyi rendszer digitalizációjához, de nem ugyanazt a feladatot látja el."
+          ],
+          "paragraphs": 20
+        },
+        "en": {
+          "heading": "Pontes — a bridge between two financial worlds",
+          "excerpts": [
+            "The name Pontes comes from Latin and means bridges.",
+            "Pontes connects the new digital securities systems to the Eurosystem's existing payment services.",
+            "Both relate to the digitalisation of finance, but they serve different purposes."
+          ],
+          "paragraphs": 20
+        },
+        "ru": {
+          "heading": "Pontes — мост между двумя финансовыми мирами",
+          "excerpts": [
+            "Название Pontes происходит из латыни и означает «мосты».",
+            "Pontes соединяет новые цифровые системы ценных бумаг с действующими платёжными сервисами Евросистемы.",
+            "Обе связаны с цифровизацией финансовой системы, но решают разные задачи."
+          ],
+          "paragraphs": 20
+        },
+        "de": {
+          "heading": "Pontes – eine Brücke zwischen zwei Finanzwelten",
+          "excerpts": [
+            "Der Name Pontes stammt aus dem Lateinischen und bedeutet Brücken. Genau das beschreibt die Aufgabe der Lösung.",
+            "Pontes verbindet deshalb den digitalen Teil der Wertpapierinfrastruktur mit den bestehenden Zahlungsdiensten des Eurosystems.",
+            "Beide Projekte gehören zur Digitalisierung des Finanzsystems, erfüllen aber unterschiedliche Aufgaben."
+          ],
+          "paragraphs": 14
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "costs",
+      "claim_hu": "Lehetséges költség- és likviditási előnyök; az EKB nem igazolt egyértelmű költségcsökkenést",
+      "coverage_intent_en": "Cost versus efficiency, empirical uncertainty",
+      "evidence": {
+        "hu": {
+          "heading": "Vajon tényleg olcsóbb lesz minden?",
+          "excerpts": [
+            "Egy új technológiáról könnyű azt mondani, hogy gyorsabb, biztonságosabb és olcsóbb.",
+            "A bankoknak össze kell hangolniuk az új megoldásokat a meglévő infrastruktúrával.",
+            "Egy új pénzügyi rendszer értékét sokszor csak akkor lehet pontosabban felmérni, amikor már elegendő intézmény használja, és a szolgáltatások hosszabb időn keresztül működnek."
+          ],
+          "paragraphs": 16
+        },
+        "en": {
+          "heading": "Will everything really become cheaper?",
+          "excerpts": [
+            "It is easy to describe a new technology as faster, safer and cheaper.",
+            "Banks must coordinate new solutions with existing infrastructure.",
+            "The value of a new financial system can often be assessed more precisely only once enough institutions use it and its services have operated for a longer period."
+          ],
+          "paragraphs": 16
+        },
+        "ru": {
+          "heading": "Действительно ли всё станет дешевле?",
+          "excerpts": [
+            "О новой технологии легко сказать, что она быстрее, безопаснее и дешевле.",
+            "Банкам нужно согласовывать новые решения с существующей инфраструктурой.",
+            "Ценность новой финансовой системы зачастую удаётся оценить точнее лишь тогда, когда ею пользуется достаточное число учреждений, а её сервисы работают уже продолжительное время."
+          ],
+          "paragraphs": 16
+        },
+        "de": {
+          "heading": "Wird damit wirklich alles billiger?",
+          "excerpts": [
+            "Bei neuen Technologien wird häufig versprochen, alles werde schneller, sicherer und billiger. Wirtschaftliche Ergebnisse lassen sich jedoch nicht aus einem Werbeversprechen ableiten.",
+            "Außerdem müssen Banken und Dienstleister neue Systeme mit der vorhandenen Infrastruktur verbinden. Regulatorische und rechtliche Anforderungen gelten weiterhin.",
+            "Das muss kein Misserfolg sein. Manche Vorteile lassen sich erst verlässlich beurteilen, wenn genügend Institute die Technik tatsächlich und über längere Zeit einsetzen."
+          ],
+          "paragraphs": 13
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "automation",
+      "claim_hu": "Okosszerződés; kamatfizetés automatizálhatósága, hibakockázat és emberi felelősség",
+      "coverage_intent_en": "Smart contracts, coupon automation limits",
+      "evidence": {
+        "hu": {
+          "heading": "Mi lenne, ha a kötvény bizonyos feladatokat maga végezne el?",
+          "excerpts": [
+            "Most képzeljünk el egy másik helyzetet.",
+            "Például ellenőrizheti, hogy elérkezett-e a kamatfizetés napja, és megfelelő pénzügyi feltételek mellett kezdeményezheti a kifizetéshez szükséges műveleteket.",
+            "Csak megváltoztathatja, hogyan oszlik meg az emberek, intézmények és számítógépes rendszerek között."
+          ],
+          "paragraphs": 16
+        },
+        "en": {
+          "heading": "What if a bond could perform certain tasks itself?",
+          "excerpts": [
+            "Now imagine another situation.",
+            "For instance, it may check whether the interest payment date has arrived and, if the necessary financial conditions are satisfied, initiate the operations required for payment.",
+            "It can only change how responsibility is distributed among people, institutions and computer systems."
+          ],
+          "paragraphs": 16
+        },
+        "ru": {
+          "heading": "Что, если бы облигация могла сама выполнять некоторые задачи?",
+          "excerpts": [
+            "Представим другую ситуацию.",
+            "Например, она может проверить, наступила ли дата выплаты процентов, и при наличии необходимых финансовых условий инициировать операции, требуемые для платежа.",
+            "Она лишь может изменить её распределение между людьми, учреждениями и компьютерными системами."
+          ],
+          "paragraphs": 16
+        },
+        "de": {
+          "heading": "Kann eine Anleihe bestimmte Aufgaben selbst erledigen?",
+          "excerpts": [
+            "Stellen wir uns nun eine Anleihe vor, die an einem festgelegten Tag jedes Jahres Zinsen zahlt.",
+            "Er prüft vorab festgelegte Bedingungen und führt definierte Aktionen aus.",
+            "Fehler in der Software können neue Risiken schaffen. Menschen, Emittenten und verantwortliche Institutionen bleiben deshalb auch bei automatisierten Abläufen unverzichtbar."
+          ],
+          "paragraphs": 10
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "small-savers",
+      "claim_hu": "Kisbefektető; hozzáférhetőség, token feloszthatóság és valódi likviditás eltérése",
+      "coverage_intent_en": "Retail access not guaranteed by token divisibility",
+      "evidence": {
+        "hu": {
+          "heading": "Mit jelenthet mindez annak, akinek csak néhány ezer euró megtakarítása van?",
+          "excerpts": [
+            "Jogos kérdés.",
+            "De attól, hogy valami technikailag megosztható, még nem biztos, hogy jogilag és gazdaságilag is hozzáférhető lesz mindenki számára.",
+            "Ha ez megtörténik, annak közvetett előnyeit azok az emberek is érzékelhetik, akik soha nem hallottak a Pontes rendszerről."
+          ],
+          "paragraphs": 14
+        },
+        "en": {
+          "heading": "What could all this mean for someone with only a few thousand euros in savings?",
+          "excerpts": [
+            "It is a fair question.",
+            "But just because something is technically divisible does not mean it will become legally and economically accessible to everyone.",
+            "If that happens, the indirect benefits may be felt even by people who have never heard of Pontes."
+          ],
+          "paragraphs": 14
+        },
+        "ru": {
+          "heading": "Что всё это может означать для человека, у которого лишь несколько тысяч евро сбережений?",
+          "excerpts": [
+            "Вполне закономерный вопрос.",
+            "Но техническая возможность разделения ещё не означает, что такой актив будет доступен каждому с юридической и экономической точки зрения.",
+            "Если это произойдёт, косвенные преимущества смогут почувствовать даже те, кто никогда не слышал о системе Pontes."
+          ],
+          "paragraphs": 14
+        },
+        "de": {
+          "heading": "Was bedeutet das für Menschen mit wenigen Tausend Euro Ersparnissen?",
+          "excerpts": [
+            "Eine Privatperson wird kaum jemals selbst eine Anleihe im Volumen von einer Milliarde Euro erwerben. Trotzdem können infrastrukturelle Veränderungen langfristig auch kleine Anleger betreffen.",
+            "Ein digitaler Token wird auch nicht allein dadurch zu einer liquiden Anlage, dass er rund um die Uhr in einem Register geführt wird.",
+            "Wer eine digitale Anleihe betrachtet, sollte daher nicht allein nach der Technologie fragen, sondern auch nach ihren Rechten, Kosten, Risiken und tatsächlichen Handelsmöglichkeiten."
+          ],
+          "paragraphs": 10
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "bitcoin",
+      "claim_hu": "Bitcoin 2009, nyilvános hálózat és kötvény eltérő jogi-gazdasági természete",
+      "coverage_intent_en": "Bitcoin as distinct permissionless asset",
+      "evidence": {
+        "hu": {
+          "heading": "És mi köze mindehhez a Bitcoinhoz?",
+          "excerpts": [
+            "Van egy érdekes történelmi párhuzam.",
+            "A Bitcoin értékét nem garantálja egy kötvénykibocsátó.",
+            "A megvalósítás és az irányítás azonban jelentősen különbözhet."
+          ],
+          "paragraphs": 16
+        },
+        "en": {
+          "heading": "And what does Bitcoin have to do with all this?",
+          "excerpts": [
+            "There is an interesting historical parallel.",
+            "Bitcoin's value is not guaranteed by a bond issuer.",
+            "The implementation and governance, however, can differ substantially."
+          ],
+          "paragraphs": 16
+        },
+        "ru": {
+          "heading": "И какое отношение ко всему этому имеет Биткоин?",
+          "excerpts": [
+            "Здесь есть интересная историческая параллель.",
+            "Стоимость Биткоина не гарантируется эмитентом облигаций.",
+            "Однако его реализация и управление могут существенно различаться."
+          ],
+          "paragraphs": 16
+        },
+        "de": {
+          "heading": "Und was hat Bitcoin damit zu tun?",
+          "excerpts": [
+            "Bitcoin nahm seinen Betrieb Anfang 2009 auf. Sein Netzwerk zeigte, dass eine öffentlich überprüfbare Transaktionsgeschichte auch ohne einen traditionellen zentralen Registerführer fortgeschrieben werden kann.",
+            "Eine Anleihe begründet einen Anspruch gegen einen Emittenten, zum Beispiel auf Zins- und Rückzahlungen in Euro.",
+            "Die beiden Entwicklungen können technische Ideen teilen, beruhen aber auf unterschiedlichen wirtschaftlichen und rechtlichen Grundlagen."
+          ],
+          "paragraphs": 10
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "future",
+      "claim_hu": "Nem tűnnek el szükségképpen a bankok; IT-biztonság, jog, működési felelősség",
+      "coverage_intent_en": "Role of institutions, safety, law and resilience",
+      "evidence": {
+        "hu": {
+          "heading": "A régi pénzügyi világ eltűnik?",
+          "excerpts": [
+            "Aligha egyik napról a másikra.",
+            "Persze a technológiai fejlődésnek vannak nehézségei is.",
+            "A digitális nyilvántartás megbízhatósága legalább annyira függ a szabályoktól és az intézményektől, mint magától a technológiától."
+          ],
+          "paragraphs": 18
+        },
+        "en": {
+          "heading": "Will the old financial world disappear?",
+          "excerpts": [
+            "Hardly overnight.",
+            "Of course, technological development also brings difficulties.",
+            "The reliability of a digital ledger depends at least as much on the rules and institutions as on the technology itself."
+          ],
+          "paragraphs": 18
+        },
+        "ru": {
+          "heading": "Исчезнет ли прежний финансовый мир?",
+          "excerpts": [
+            "Вряд ли это произойдёт за один день.",
+            "Разумеется, технологическое развитие сопровождается и трудностями.",
+            "Надёжность цифрового реестра зависит от правил и учреждений как минимум в той же степени, что и от самой технологии."
+          ],
+          "paragraphs": 18
+        },
+        "de": {
+          "heading": "Verschwindet die alte Finanzwelt?",
+          "excerpts": [
+            "Neue Finanztechnik führt nicht automatisch dazu, dass Banken, Zentralbanken und Wertpapierverwahrer überflüssig werden.",
+            "Was geschieht, wenn ein digitales Register ausfällt? Wer korrigiert einen fehlerhaften Eintrag, und auf welcher Rechtsgrundlage?",
+            "Eine robuste Infrastruktur braucht deshalb sowohl verlässliche Technik als auch klar geregelte Zuständigkeiten."
+          ],
+          "paragraphs": 9
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "conclusion",
+      "claim_hu": "Kötvény gazdasági jogviszonya változatlan; infrastruktúra változhat",
+      "coverage_intent_en": "Economic debt relations unchanged; infrastructure evolves",
+      "evidence": {
+        "hu": {
+          "heading": "Talán nem a kötvény változik meg igazán",
+          "excerpts": [
+            "Térjünk vissza a történet elejére.",
+            "Ugyanúgy fizet a bankkártyájával.",
+            "Abban, hogy ami ma különleges technológiai esemény, holnap a pénzügyi élet természetes részévé válhat."
+          ],
+          "paragraphs": 23
+        },
+        "en": {
+          "heading": "Perhaps the bond itself is not what really changes",
+          "excerpts": [
+            "Return to the beginning of the story.",
+            "They continue to pay with their bank cards.",
+            "What is a special technological event today may become a natural part of financial life tomorrow."
+          ],
+          "paragraphs": 23
+        },
+        "ru": {
+          "heading": "Возможно, главное изменение касается не самой облигации",
+          "excerpts": [
+            "Вернёмся к началу нашей истории.",
+            "Он по-прежнему расплачивается банковской картой.",
+            "То, что сегодня является особенным технологическим событием, завтра может стать естественной частью финансовой жизни."
+          ],
+          "paragraphs": 23
+        },
+        "de": {
+          "heading": "Vielleicht verändert sich nicht die Anleihe selbst am stärksten",
+          "excerpts": [
+            "Die Anleger stellten Geld bereit. Die grundlegende ökonomische Beziehung blieb dieselbe wie bei herkömmlichen Anleihen.",
+            "Sie zahlen weiterhin mit Karte, überweisen Geld und sehen ihre Kontostände auf einem Bildschirm.",
+            "Was heute noch als Sonderfall gilt, kann mit der Zeit alltäglich werden. Ob und wie schnell das geschieht, hängt von Wirtschaftlichkeit, Rechtssicherheit und tatsächlicher Nutzung ab."
+          ],
+          "paragraphs": 9
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    },
+    {
+      "section_id": "sources",
+      "claim_hu": "Hat elsődleges hivatkozás azonos sorrendben és magyarázattal",
+      "coverage_intent_en": "Six primary sources in aligned order",
+      "evidence": {
+        "hu": {
+          "heading": "Források és további tájékozódás",
+          "excerpts": [
+            "1. Európai Stabilitási Mechanizmus (ESM) – 2026. október 26.",
+            "A digitáliskötvény-kibocsátás részletes bemutatása, az intézményi szereplők és az elszámolási megoldás ismertetése."
+          ],
+          "paragraphs": 26
+        },
+        "en": {
+          "heading": "Sources and further reading",
+          "excerpts": [
+            "1. European Stability Mechanism (ESM) — 26 October 2026",
+            "A detailed account of the digital bond issuance, the institutions involved and the settlement solution."
+          ],
+          "paragraphs": 26
+        },
+        "ru": {
+          "heading": "Источники и дополнительные материалы",
+          "excerpts": [
+            "1. Европейский стабилизационный механизм (ESM) — 26 октября 2026 года",
+            "Подробное описание выпуска цифровых облигаций, участвовавших учреждений и применённого расчётного механизма."
+          ],
+          "paragraphs": 26
+        },
+        "de": {
+          "heading": "Quellen und weitere Informationen",
+          "excerpts": [
+            "Die Quelle beschreibt das erste digitale ESM-Benchmarkgeschäft, die beteiligten Institutionen, die Preisfestsetzung am 26. Oktober sowie die Zahlungs- und Wertpapierabwicklung.",
+            "Die Untersuchung vergleicht Finanzierungskosten, Emissionsaufwand und Marktliquidität tokenisierter und herkömmlicher Anleihen."
+          ],
+          "paragraphs": 7
+        }
+      },
+      "review_result": "THEMATICALLY COVERED; detailed meaning-unit signoff not established"
+    }
+  ],
+  "german_source_notes": 6,
+  "material_issues": [
+    "Full meaning-unit alignment between the Hungarian manuscript and all three translations has not yet been positively signed off by an identified reviewer.",
+    "The publishing gate requires a review JSON in editorial/reviews with approved reviewer identity, SHA-256 and per-unit four-language evidence; it must not be fabricated as PASS.",
+    "The GitHub Actions editorial_gate unit tests and pre-deploy validator have not been executed in this session.",
+    "No production merge or successful HTTP 200 plus exact/equivalent live-content verification has taken place."
+  ],
+  "decision": "HOLD. No LIVE deploy until the policy §4 reviewer actually approves four-language substantive equivalence and release checks pass.",
+  "urls": {
+    "hu": "https://lrn.bitcultur.com/hu/cikkek/digital-bonds/",
+    "en": "https://lrn.bitcultur.com/en/articles/digital-bonds/",
+    "ru": "https://lrn.bitcultur.com/ru/cikkek/digital-bonds/",
+    "de": "https://lrn.bitcultur.com/de/artikel/digital-bonds/"
+  }
+}
