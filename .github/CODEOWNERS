@@ -1,0 +1,10 @@
+# Owner-controlled editorial rules; enforcement requires branch protection.
+/BITKULTUR_EDITORIAL_POLICY.md @YKZKY
+/AGENTS.md @YKZKY
+/.github/CODEOWNERS @YKZKY
+/.github/workflows/ @YKZKY
+/scripts/editorial_gate.py @YKZKY
+/scripts/test_editorial_gate.py @YKZKY
+/scripts/verify_live.py @YKZKY
+/editorial/legacy-baseline.json @YKZKY
+/editorial/README.md @YKZKY
