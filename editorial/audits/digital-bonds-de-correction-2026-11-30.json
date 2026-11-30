@@ -1,0 +1,340 @@
+{
+  "publication_id": "digital-bonds",
+  "policy": "BITKULTUR_EDITORIAL_POLICY.md v1.0, approved 2026-11-30",
+  "report_date": "2026-11-30",
+  "branch": "publication-digital-bonds-parity-v1-2026-11-30",
+  "scope": "German duplicate removal and provisional cross-language structural and topic checks. HU, EN, RU article bytes unchanged by this correction.",
+  "corrected_de_commit": "f2af5c3f469b52ed83e66a844c3b39526a0c0162",
+  "review_status": "HOLD",
+  "approval": {
+    "professional_reviewer": "NOT RECORDED",
+    "professional_signoff": "NOT GIVEN",
+    "review_json": "NOT CREATED",
+    "reason": "The policy requires a real identified reviewer and affirmative signoff. No such decision has been supplied and must not be fabricated."
+  },
+  "manuscript_blob_shas": {
+    "hu": "70e64a8450f6eb444c37acd23d666e7aa79ce30f",
+    "en": "c158298cc6048c4dbae73a26a39a2c8824a0df12",
+    "ru": "5aeef96c26020bb1a54f7af89e34033740d91987",
+    "de": "54ab766644f3a3d9616c11cf130edd301f8927ce"
+  },
+  "checks": {
+    "section_ids": {
+      "hu": [
+        "intro",
+        "why-bonds",
+        "already-digital",
+        "shared-ledger",
+        "esm-transaction",
+        "settlement",
+        "pontes",
+        "costs",
+        "automation",
+        "small-savers",
+        "bitcoin",
+        "future",
+        "conclusion",
+        "sources"
+      ],
+      "en": [
+        "intro",
+        "why-bonds",
+        "already-digital",
+        "shared-ledger",
+        "esm-transaction",
+        "settlement",
+        "pontes",
+        "costs",
+        "automation",
+        "small-savers",
+        "bitcoin",
+        "future",
+        "conclusion",
+        "sources"
+      ],
+      "ru": [
+        "intro",
+        "why-bonds",
+        "already-digital",
+        "shared-ledger",
+        "esm-transaction",
+        "settlement",
+        "pontes",
+        "costs",
+        "automation",
+        "small-savers",
+        "bitcoin",
+        "future",
+        "conclusion",
+        "sources"
+      ],
+      "de": [
+        "intro",
+        "why-bonds",
+        "already-digital",
+        "shared-ledger",
+        "esm-transaction",
+        "settlement",
+        "pontes",
+        "costs",
+        "automation",
+        "small-savers",
+        "bitcoin",
+        "future",
+        "conclusion",
+        "sources"
+      ]
+    },
+    "same_section_sequence": true,
+    "source_url_parity": true,
+    "source_urls": [
+      "https://www.esm.europa.eu/press-releases/esm-first-european-supranational-issuer-settle-dlt-based-bond-issuance-eurosystems",
+      "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html",
+      "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202604_03.en.html",
+      "https://www.bis.org/publications/bulletin-107-tokenisation-government-bonds-assessment-and-roadmap",
+      "https://www.bis.org/media-releases/20250624-next-generation-monetary-and-financial-system-takes-shape-based-tokenised-unified-ledger-bis",
+      "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html"
+    ],
+    "lexicon_anchors": {
+      "hu": {
+        "anchors": [
+          "digital-bonds-terms",
+          "kotveny",
+          "dlt",
+          "blokklanc",
+          "tokenizacio",
+          "kozponti-banki-penz",
+          "piaci-likviditas",
+          "okosszerzodes"
+        ],
+        "missing": []
+      },
+      "en": {
+        "anchors": [
+          "digital-bonds-terms",
+          "bond",
+          "dlt",
+          "tokenisation",
+          "central-bank-money",
+          "market-liquidity",
+          "smart-contract"
+        ],
+        "missing": []
+      },
+      "ru": {
+        "anchors": [
+          "digital-bonds-terms",
+          "obligatsiya",
+          "dlt",
+          "tokenizatsiya",
+          "dengi-tsentralnogo-banka",
+          "rynochnaya-likvidnost",
+          "smart-kontrakt"
+        ],
+        "missing": []
+      },
+      "de": {
+        "anchors": [
+          "digital-bonds-terms",
+          "anleihe",
+          "dlt",
+          "tokenisierung",
+          "zentralbankgeld",
+          "marktliquiditaet",
+          "smart-contract"
+        ],
+        "missing": []
+      }
+    },
+    "exact_paragraph_duplicates": {
+      "hu": {
+        "paragraphs": 252,
+        "exactRepeats": 0
+      },
+      "en": {
+        "paragraphs": 252,
+        "exactRepeats": 0
+      },
+      "ru": {
+        "paragraphs": 252,
+        "exactRepeats": 0
+      },
+      "de": {
+        "paragraphs": 136,
+        "exactRepeats": 0
+      }
+    },
+    "german_metadata_html_invalid_link_removed": true,
+    "four_languages_navigation_presentation_present": {
+      "hu": true,
+      "en": true,
+      "ru": true,
+      "de": true
+    }
+  },
+  "source_spotchecks": [
+    {
+      "institution": "European Stability Mechanism",
+      "date": "2026-10-26",
+      "claim": "EUR 1 billion ESM digitally native bond; Bundesbank issuing and paying agent; Clearstream digital infrastructure; Pontes/T2",
+      "url": "https://www.esm.europa.eu/press-releases/esm-first-european-supranational-issuer-settle-dlt-based-bond-issuance-eurosystems",
+      "result": "MATCH, official primary release"
+    },
+    {
+      "institution": "European Central Bank",
+      "date": "2026-09-21",
+      "claim": "Pontes launched for wholesale tokenised asset settlement in central-bank money",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html",
+      "result": "MATCH, official ECB press release"
+    },
+    {
+      "institution": "European Central Bank",
+      "date": "2026-04",
+      "claim": "Borrowing costs and liquidity advantages; no visible reduction in operational issuance costs in observed sample",
+      "url": "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202604_03.en.html",
+      "result": "MATCH, ECB research; sample-dependent"
+    },
+    {
+      "institution": "Bank for International Settlements",
+      "date": "2025-07-10",
+      "claim": "Early-stage government bond tokenisation, regulatory/infrastructure obstacles and bid-ask spread evidence",
+      "url": "https://www.bis.org/publications/bulletin-107-tokenisation-government-bonds-assessment-and-roadmap",
+      "result": "MATCH, BIS Bulletin 107"
+    },
+    {
+      "institution": "Bank for International Settlements",
+      "date": "2025-06-24",
+      "claim": "Unified ledger combining tokenised central-bank reserves, commercial-bank money and government securities",
+      "url": "https://www.bis.org/media-releases/20250624-next-generation-monetary-and-financial-system-takes-shape-based-tokenised-unified-ledger-bis",
+      "result": "MATCH, BIS announcement"
+    },
+    {
+      "institution": "European Central Bank",
+      "date": "2026-11-05",
+      "claim": "Pontes, tokenisation and distinction from retail digital euro",
+      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html",
+      "result": "MATCH, ECB speech"
+    }
+  ],
+  "article_comparison_evidence": [
+    {
+      "id": "intro",
+      "hu_heading": "Egymilliárd euró, amit senki sem látott bankjegyekben",
+      "de_heading": "Eine Milliarde Euro, ohne dass jemand Banknoten gesehen hat",
+      "hu_excerpt": "2026 októberének végén különleges pénzügyi ügyletre került sor Európában.",
+      "de_excerpt": "Ende Oktober 2026 fand in Europa eine besondere Finanztransaktion statt. Es wurde weder eine neue Kryptowährung geschaffen noch der digitale Euro für Privatpersonen eingeführt. Eine europäische Instit",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "why-bonds",
+      "hu_heading": "Miért adunk egyáltalán kölcsön egy államnak?",
+      "de_heading": "Warum leiht sich ein Staat überhaupt Geld?",
+      "hu_excerpt": "A beruházás jelentős összegbe kerül, és a városnak nincs elegendő szabad pénze ahhoz, hogy mindent azonnal kifizesse.",
+      "de_excerpt": "Eine Stadt möchte ein neues Krankenhaus bauen. Die Investition ist teuer; ausreichend frei verfügbare Mittel sind noch nicht vorhanden.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "already-digital",
+      "hu_heading": "De hát a kötvények eddig is digitálisak voltak, nem?",
+      "de_heading": "Aber Anleihen waren doch längst digital?",
+      "hu_excerpt": "A pénzügyi világ már évtizedek óta nagyrészt elektronikus nyilvántartásokkal működik.",
+      "de_excerpt": "Auf den ersten Blick klingt der Ausdruck digitale Anleihe wie ein Widerspruch: Wertpapiere werden doch schon seit Jahrzehnten überwiegend elektronisch geführt.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "shared-ledger",
+      "hu_heading": "Mi lenne, ha nem kellene mindenkinek külön könyvet vezetnie?",
+      "de_heading": "Ein gemeinsames Register statt vieler einzelner Bücher",
+      "hu_excerpt": "Képzeljük el, hogy egy társasház lakói közös nyilvántartást vezetnek arról, mikor milyen kiadást fizettek ki.",
+      "de_excerpt": "Man kann sich ein Mehrfamilienhaus vorstellen, in dem alle Bewohner ihre gemeinsamen Ausgaben dokumentieren. Jeder könnte ein eigenes Heft führen und später mit den anderen vergleichen.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "esm-transaction",
+      "hu_heading": "Luxembourg, Frankfurt és egy egymilliárd eurós ügylet",
+      "de_heading": "Luxemburg, Frankfurt und eine Milliarde Euro",
+      "hu_excerpt": "2026. október 26-án az Európai Stabilitási Mechanizmus, röviden ESM, egymilliárd euró értékű digitális kötvényt bocsátott ki.",
+      "de_excerpt": "Am 26. Oktober 2026 begab der Europäische Stabilitätsmechanismus, kurz ESM, eine digitale Anleihe über eine Milliarde Euro.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "settlement",
+      "hu_heading": "Mi történik, ha a pénz megérkezik, de a kötvény nem?",
+      "de_heading": "Was passiert, wenn das Geld ankommt, die Anleihe aber nicht?",
+      "hu_excerpt": "Attól, hogy ő már teljesíti a saját kötelezettségét, a másik viszont nem.",
+      "de_excerpt": "Ein alltägliches Beispiel macht dieses Problem verständlich. Stellen wir uns vor, wir verkaufen ein wertvolles Gemälde.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "pontes",
+      "hu_heading": "Pontes – egy híd két pénzügyi világ között",
+      "de_heading": "Pontes – eine Brücke zwischen zwei Finanzwelten",
+      "hu_excerpt": "Az eurórendszer 2026. szeptember 21-én indította el ezt a megoldást, hogy kapcsolatot teremtsen az új digitális értékpapír-rendszerek és a már működő központi banki fizetési infrastruktúra között.",
+      "de_excerpt": "Der Name Pontes stammt aus dem Lateinischen und bedeutet Brücken. Genau das beschreibt die Aufgabe der Lösung.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "costs",
+      "hu_heading": "Vajon tényleg olcsóbb lesz minden?",
+      "de_heading": "Wird damit wirklich alles billiger?",
+      "hu_excerpt": "Egy új technológiáról könnyű azt mondani, hogy gyorsabb, biztonságosabb és olcsóbb.",
+      "de_excerpt": "Bei neuen Technologien wird häufig versprochen, alles werde schneller, sicherer und billiger. Wirtschaftliche Ergebnisse lassen sich jedoch nicht aus einem Werbeversprechen ableiten.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "automation",
+      "hu_heading": "Mi lenne, ha a kötvény bizonyos feladatokat maga végezne el?",
+      "de_heading": "Kann eine Anleihe bestimmte Aufgaben selbst erledigen?",
+      "hu_excerpt": "Van egy kötvényünk, amely minden évben meghatározott időpontban kamatot fizet.",
+      "de_excerpt": "Stellen wir uns nun eine Anleihe vor, die an einem festgelegten Tag jedes Jahres Zinsen zahlt.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "small-savers",
+      "hu_heading": "Mit jelenthet mindez annak, akinek csak néhány ezer euró megtakarítása van?",
+      "de_heading": "Was bedeutet das für Menschen mit wenigen Tausend Euro Ersparnissen?",
+      "hu_excerpt": "Miért foglalkozzon egy hétköznapi ember egy egymilliárd eurós kötvénykibocsátással?",
+      "de_excerpt": "Eine Privatperson wird kaum jemals selbst eine Anleihe im Volumen von einer Milliarde Euro erwerben. Trotzdem können infrastrukturelle Veränderungen langfristig auch kleine Anleger betreffen.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "bitcoin",
+      "hu_heading": "És mi köze mindehhez a Bitcoinhoz?",
+      "de_heading": "Und was hat Bitcoin damit zu tun?",
+      "hu_excerpt": "A Bitcoin 2009-ben kezdte meg működését, és megmutatta, hogy egy digitális hálózat képes központi nyilvántartó nélkül is közösen ellenőrizhető tranzakciós történetet fenntartani.",
+      "de_excerpt": "Bitcoin nahm seinen Betrieb Anfang 2009 auf. Sein Netzwerk zeigte, dass eine öffentlich überprüfbare Transaktionsgeschichte auch ohne einen traditionellen zentralen Registerführer fortgeschrieben werd",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "future",
+      "hu_heading": "A régi pénzügyi világ eltűnik?",
+      "de_heading": "Verschwindet die alte Finanzwelt?",
+      "hu_excerpt": "Az októberi európai ügylet éppen azért érdekes, mert nem próbálta egyszerre lecserélni a teljes pénzügyi rendszert.",
+      "de_excerpt": "Neue Finanztechnik führt nicht automatisch dazu, dass Banken, Zentralbanken und Wertpapierverwahrer überflüssig werden.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "conclusion",
+      "hu_heading": "Talán nem a kötvény változik meg igazán",
+      "de_heading": "Vielleicht verändert sich nicht die Anleihe selbst am stärksten",
+      "hu_excerpt": "Egy európai pénzügyi intézmény egymilliárd euró értékű kötvényt bocsátott ki.",
+      "de_excerpt": "Die Anleger stellten Geld bereit. Die grundlegende ökonomische Beziehung blieb dieselbe wie bei herkömmlichen Anleihen.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    },
+    {
+      "id": "sources",
+      "hu_heading": "Források és további tájékozódás",
+      "de_heading": "Quellen und weitere Informationen",
+      "hu_excerpt": "ESM is first European supranational issuer to settle DLT-based bond issuance on Eurosystem’s Pontes platform.",
+      "de_excerpt": "BitKultur ist ein unabhängiges Informationszentrum. Diese Veröffentlichung dient der eigenständigen Weiterbildung und allgemeinen Information. Sie ist keine individuelle Finanz- oder Anlageberatung.",
+      "assessment": "Initial topic-level and evidence excerpt comparison only; exhaustive content-unit parity not yet signed off"
+    }
+  ],
+  "outstanding": [
+    "Full meaning-unit-by-meaning-unit HU/EN/RU/DE comparison not yet completed or signed off.",
+    "Identified professional reviewer approval required by editorial policy §4 has not been supplied.",
+    "Publication gate review JSON with exact article SHA-256 and excerpt-level four-language proofs remains absent.",
+    "Staging test suite and live four-URL deployment verification have not been executed."
+  ],
+  "decision": "DO NOT MERGE OR DEPLOY. This audit is an honest intermediate record, not a professional PASS or permission to bypass the release gate."
+}
