@@ -1,5 +1,24 @@
 [
   {
+    "slug": "digital-bonds",
+    "title": "Hogyan változtatja meg a digitális kötvény a pénzügyi világot?",
+    "category": "Gazdasági ismeretek",
+    "series": "Pénzügyi önállóság",
+    "order": 3,
+    "date": "2026-11-30",
+    "reading_minutes": 19,
+    "tags": [
+      "digitális kötvény",
+      "tokenizáció",
+      "ESM",
+      "Pontes",
+      "DLT",
+      "központi banki pénz"
+    ],
+    "summary": "Egy egymilliárd eurós ESM-ügylet példáján keresztül ismerjük meg a digitális kötvényeket, a közös nyilvántartásokat és az új elszámolási megoldásokat.",
+    "url": "/hu/cikkek/digital-bonds/"
+  },
+  {
     "slug": "digital-dollar-us-debt",
     "title": "Hogyan finanszírozhatja a digitális dollár az amerikai államadósságot?",
     "category": "Gazdasági ismeretek",
