@@ -72,7 +72,10 @@ def strip_existing_block(source):
         return source
     if source.count(START) != 1 or source.count(END) != 1:
         raise ValueError("duplicate generated homepage markers")
-    return source[:source.index(START)] + source[source.index(END) + len(END):]
+    suffix = source[source.index(END) + len(END):]
+    if suffix.startswith("\n"):
+        suffix = suffix[1:]
+    return source[:source.index(START)] + suffix
 
 
 def regenerate(root, lang):
