@@ -3,7 +3,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from sync_homepages import FOLDERS, START, END, regenerate, published_date
+from sync_homepages import FOLDERS, HOMEPAGES, START, END, regenerate, published_date
 from validate_homepages import check
 
 
@@ -29,11 +29,15 @@ class HomepageSyncTests(unittest.TestCase):
                           '</script></head><body><article>Text</article></body></html>')
                 (self.root / lang / folder / slug / "index.html").write_text(source, encoding="utf-8")
 
+        (self.root / "index.html").write_text(
+            '<html lang="en"><section class="section" id="publications">Articles</section></html>',
+            encoding="utf-8")
+
     def tearDown(self):
         self.temp.cleanup()
 
     def test_all_languages_regenerate_idempotently(self):
-        for lang in FOLDERS:
+        for lang in HOMEPAGES:
             path, old, updated, count, new = regenerate(self.root, lang)
             self.assertEqual((count, new), (2, 2))
             self.assertEqual(updated.count(START), 1)
@@ -43,6 +47,18 @@ class HomepageSyncTests(unittest.TestCase):
             self.assertEqual(previous, repeated)
         self.assertEqual(check(self.root), [])
 
+    def test_root_tracks_future_publication(self):
+        path, _, updated, _, _ = regenerate(self.root, "root")
+        path.write_text(updated, encoding="utf-8")
+        folder = self.root / "en/articles/future-article"
+        folder.mkdir()
+        original = (self.root / "en/articles/digital-bonds/index.html").read_text(encoding="utf-8")
+        (folder / "index.html").write_text(original.replace("digital-bonds", "future-article").replace("2026-11-30", "2026-12-01"), encoding="utf-8")
+        _, _, updated, count, new = regenerate(self.root, "root")
+        self.assertEqual((count, new), (3, 3))
+        self.assertIn('/en/articles/future-article/', updated)
+        self.assertLess(updated.index('/en/articles/future-article/'), updated.index('/en/articles/digital-bonds/'))
+
     def test_localized_dates(self):
         self.assertEqual(published_date("2026-11-30", "hu"), "2026. november 30.")
         self.assertEqual(published_date("2026-11-30", "en"), "30 November 2026")
@@ -50,7 +66,7 @@ class HomepageSyncTests(unittest.TestCase):
         self.assertEqual(published_date("2026-11-30", "ru"), "30 ноября 2026 года")
 
     def test_catches_missing_article_link(self):
-        for lang in FOLDERS:
+        for lang in HOMEPAGES:
             path, _, updated, _, _ = regenerate(self.root, lang)
             path.write_text(updated, encoding="utf-8")
         page = self.root / "hu/index.html"

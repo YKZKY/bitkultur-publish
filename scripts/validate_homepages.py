@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Fail closed when four homepages omit the required DIGITAL BONDS/DOLLAR entries."""
+"""Fail closed when five homepages omit the required DIGITAL BONDS/DOLLAR entries."""
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
-from sync_homepages import FOLDERS, article_metadata, published_date
+from sync_homepages import FOLDERS, HOMEPAGES, article_metadata, published_date
 
 REQUIRED_SLUGS = ("digital-bonds", "digital-dollar-us-debt")
 
@@ -43,26 +43,27 @@ class PublicationCards(HTMLParser):
 
 def check(root):
     errors = []
-    for lang, folder in FOLDERS.items():
-        page = root / lang / "index.html"
+    for key, lang in HOMEPAGES.items():
+        folder = FOLDERS[lang]
+        page = root / "index.html" if key == "root" else root / lang / "index.html"
         content = page.read_text(encoding="utf-8")
         parser = PublicationCards()
         parser.feed(content)
         for slug in REQUIRED_SLUGS:
             article = root / lang / folder / slug / "index.html"
             if not article.is_file():
-                errors.append(f"{lang}/{slug}: article HTML absent")
+                errors.append(f"{key}/{slug}: article HTML absent")
                 continue
             meta = article_metadata(article, root, lang)
             cards = [c for c in parser.entries if meta["url"] in c["hrefs"]]
             if len(cards) != 1:
-                errors.append(f"{lang}/{slug}: expected one homepage card, got {len(cards)}")
+                errors.append(f"{key}/{slug}: expected one homepage card, got {len(cards)}")
                 continue
             date_label = published_date(meta["date"], lang)
             if date_label not in " ".join(cards[0]["text"]):
-                errors.append(f"{lang}/{slug}: wrong publication date, expected {date_label}")
+                errors.append(f"{key}/{slug}: wrong publication date, expected {date_label}")
             if meta["title"] not in " ".join(cards[0]["text"]):
-                errors.append(f"{lang}/{slug}: article headline does not match canonical metadata")
+                errors.append(f"{key}/{slug}: article headline does not match canonical metadata")
     return errors
 
 

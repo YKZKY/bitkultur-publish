@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate the four homepage article lists from canonical article HTML.
+"""Regenerate the five homepage article lists from canonical article HTML.
 
 The article's JSON-LD datePublished and headline are the source of truth.
 This runs in all Pages jobs so the rendered homepages stay current on release.
@@ -14,6 +14,7 @@ from datetime import date
 from pathlib import Path
 
 FOLDERS = {"hu": "cikkek", "en": "articles", "de": "artikel", "ru": "cikkek"}
+HOMEPAGES = {"root": "en", **{lang: lang for lang in FOLDERS}}
 START = "<!-- BK-AUTO-ARTICLES-START -->"
 END = "<!-- BK-AUTO-ARTICLES-END -->"
 MONTHS = {
@@ -78,8 +79,9 @@ def strip_existing_block(source):
     return source[:source.index(START)] + suffix
 
 
-def regenerate(root, lang):
-    home = root / lang / "index.html"
+def regenerate(root, page):
+    lang = HOMEPAGES[page]
+    home = root / "index.html" if page == "root" else root / lang / "index.html"
     source = home.read_text(encoding="utf-8")
     static_source = strip_existing_block(source)
     if '<html lang="' + lang + '"' not in static_source:
@@ -127,8 +129,8 @@ def main():
     args = parser.parse_args()
     root = args.root.resolve()
     errors = 0
-    for lang in FOLDERS:
-        home, previous, updated, count, generated = regenerate(root, lang)
+    for page in HOMEPAGES:
+        home, previous, updated, count, generated = regenerate(root, page)
         relative = home.relative_to(root)
         if args.check and previous != updated:
             print(f"STALE {relative}: run python3 scripts/sync_homepages.py", flush=True)
