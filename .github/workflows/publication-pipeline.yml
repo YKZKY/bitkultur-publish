@@ -51,6 +51,8 @@ jobs:
             .github scripts BITKULTUR_EDITORIAL_POLICY.md editorial/legacy-baseline.json ||
             { echo "Release branch modifies trusted controls; use a separate reviewed infrastructure PR"; exit 1; }
           git checkout -B publication-release origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git merge --no-ff --no-commit origin/release-candidate ||
             { echo "Publication merge conflict: staging reconciliation required"; exit 1; }
           git -c user.name="github-actions[bot]" \
