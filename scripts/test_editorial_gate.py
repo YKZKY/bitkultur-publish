@@ -58,6 +58,48 @@ class GateTests(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def simple_approval(self):
+        import hashlib
+        (self.root / "editorial/reviews/sample.json").unlink()
+        fields = {"publication": "sample", "decision": "PASS", "reviewer": "Fixture reviewer",
+                  "reviewed_at": "2026-11-30T06:00:00Z",
+                  "content_review": "Fixture only; all language content checked",
+                  "source_review": "Fixture source checked",
+                  "lexicon_review": "Fixture definition checked"}
+        for lang in LANG:
+            fields["sha256_" + lang] = sha(self.root / self.paths[lang])
+            definition = Page(self.root / lang / "lexikon/index.html").id_text["term"]
+            fields["lexicon_sha256_" + lang] = hashlib.sha256(
+                ("term:" + text_hash(definition)).encode("utf-8")).hexdigest()
+        path = self.root / "editorial/reviews/sample.txt"
+        path.write_text("\n".join(k + ": " + v for k, v in fields.items()) + "\n")
+        return path
+
+    def test_simple_approval_complete(self):
+        self.simple_approval()
+        self.assertEqual(self.result(), [])
+
+    def test_simple_approval_stale(self):
+        self.simple_approval()
+        self.edit("en", "Fixture evidence", "Changed")
+        self.assertTrue(any("stale review hash" in x for x in self.result()))
+
+    def test_simple_approval_missing_reviewer(self):
+        p = self.simple_approval()
+        p.write_text(p.read_text().replace("reviewer: Fixture reviewer", "reviewer:"))
+        self.assertTrue(any("identified professional reviewer" in x for x in self.result()))
+
+    def test_simple_approval_stale_definition(self):
+        self.simple_approval()
+        p = self.root / "de/lexikon/index.html"
+        p.write_text(p.read_text().replace("Definition", "Changed"))
+        self.assertTrue(any("stale glossary review hash" in x for x in self.result()))
+
+    def test_simple_approval_missing_language(self):
+        self.simple_approval()
+        (self.root / self.paths["de"]).unlink()
+        self.assertTrue(any("missing de article" in x for x in self.result()))
+
     def test_complete(self):
         self.assertEqual(self.result(), [])
 
