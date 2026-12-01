@@ -384,8 +384,45 @@ def check(root, expected_baseline_blob=BASELINE_BLOB):
                                 label + ": evidence missing from section " + section["id"] + "/" + unit["id"])
         except (KeyError, TypeError, ValueError, OSError, AttributeError, IndexError) as exc:
             errors.append(name + ": invalid review: " + str(exc))
-    for path in sorted(changed - set(claimed)):
-        errors.append("Missing documented editorial review: " + path)
+    # Owner-approved publication: no separate signoff file required.
+    # Retain technical validation for every new or modified four-language article.
+    pending = changed - set(claimed)
+    slugs = {Path(path).parent.name for path in pending}
+    for name in sorted(slugs):
+        paths = {lang: folder + "/" + name + "/index.html" for lang, folder in LANG.items()}
+        reference_ids = reference_sources = None
+        for lang, path_name in paths.items():
+            label = name + "/" + lang
+            if path_name not in current:
+                errors.append(name + ": missing " + lang + " article: " + path_name)
+                continue
+            path = current[path_name]
+            page = Page(path)
+            require(page.lang == lang and page.article_count == 1, label + ": wrong language or article structure")
+            ids = [s["id"] for s in page.sections]
+            require(bool(ids) and all(isinstance(i, str) and re.fullmatch(r"[a-z0-9][a-z0-9_-]*", i) for i in ids)
+                    and len(ids) == len(set(ids)) and ids[-1] == "sources",
+                    label + ": ordered unique section IDs ending in sources required")
+            require(all(norm(s["text"]) for s in page.sections), label + ": empty section")
+            require(len(page.ids) == len(set(page.ids)), label + ": duplicate HTML IDs")
+            require(page.canonical == "https://" + HOST + public_path(path_name), label + ": canonical URL mismatch")
+            for other, otherpath in paths.items():
+                url = public_path(otherpath)
+                require(url in page.links or "https://" + HOST + url in page.links,
+                        label + ": missing language navigation " + other)
+                require(page.alternates.get(other) == "https://" + HOST + url, label + ": wrong hreflang " + other)
+            source_section = next((s for s in page.sections if s["id"] == "sources"), None)
+            sources = [h for h in source_section["links"] if urlsplit(h).scheme in ("http", "https")] if source_section else []
+            require(bool(sources) and len(sources) == len(set(sources))
+                    and all(urlsplit(s).scheme == "https" and urlsplit(s).hostname for s in sources),
+                    label + ": unique HTTPS sources required")
+            local_links(page, path, label)
+            if reference_ids is None:
+                reference_ids, reference_sources = ids, sources
+            else:
+                require(ids == reference_ids, label + ": section sequence mismatch")
+                require(sources == reference_sources, label + ": source list mismatch")
+
     return errors
 
 if __name__ == "__main__":

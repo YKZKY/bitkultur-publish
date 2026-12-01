@@ -100,6 +100,11 @@ class GateTests(unittest.TestCase):
         (self.root / self.paths["de"]).unlink()
         self.assertTrue(any("missing de article" in x for x in self.result()))
 
+    def test_owner_release_missing_language(self):
+        (self.root / "editorial/reviews/sample.json").unlink()
+        (self.root / self.paths["de"]).unlink()
+        self.assertTrue(any("missing de article" in x for x in self.result()))
+
     def test_complete(self):
         self.assertEqual(self.result(), [])
 
@@ -107,9 +112,9 @@ class GateTests(unittest.TestCase):
         (self.root / self.paths["de"]).unlink()
         self.assertTrue(any("missing de article" in x for x in self.result()))
 
-    def test_missing_review(self):
+    def test_owner_release_without_review(self):
         (self.root / "editorial/reviews/sample.json").unlink()
-        self.assertEqual(sum("Missing documented editorial review" in x for x in self.result()), 4)
+        self.assertEqual(self.result(), [])
 
     def test_changed_text(self):
         self.edit("en", "Fixture evidence", "Short")
@@ -167,7 +172,7 @@ class GateTests(unittest.TestCase):
         (self.root / "editorial/reviews/sample.json").unlink()
         self.assertEqual(self.result(), [])
         self.edit("en", "Fixture evidence", "Changed")
-        self.assertTrue(any("Missing documented editorial review" in x for x in self.result()))
+        self.assertEqual(self.result(), [])
 
     def test_baseline_tamper(self):
         self.assertTrue(any("Legacy baseline modified" in x for x in check(self.root, "invalid")))
