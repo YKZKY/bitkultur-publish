@@ -13,6 +13,11 @@ on:
         description: "Publication identifier (e.g. digital-bonds)"
         required: true
         type: string
+      validate_only:
+        description: "Validate the candidate without publishing"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -26,6 +31,8 @@ jobs:
     name: Validate, publish, and hand off to Pages
     if: github.ref == 'refs/heads/main' && github.actor == 'YKZKY'
     runs-on: ubuntu-latest
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
     permissions:
       contents: write
     steps:
@@ -54,10 +61,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git merge --no-ff --no-commit origin/release-candidate ||
-            { echo "Publication merge conflict: staging reconciliation required"; exit 1; }
-          git -c user.name="github-actions[bot]" \
-              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -m "release: merge owner-approved publication $ARTICLE"
+            { echo "Could not merge the staged publication"; exit 1; }
+          if git rev-parse --verify --quiet MERGE_HEAD >/dev/null; then
+            git commit -m "release: merge owner-approved publication $ARTICLE"
+          fi
           # Owner dispatch authorizes release; separate editorial signoff is optional.
           for folder in hu/cikkek en/articles de/artikel ru/cikkek; do
             test -f "$folder/$ARTICLE/index.html" || { echo "Missing article: $folder/$ARTICLE"; exit 1; }
@@ -82,17 +89,25 @@ jobs:
           fi
           python3 scripts/sync_homepages.py --check
       - name: Publish owner-approved release to main
+        id: publish
+        if: ${{ !inputs.validate_only }}
         shell: bash
         run: |
           set -euo pipefail
           # Never force-push. Main moving concurrently causes a safe failure.
+          if git diff --quiet origin/main HEAD; then
+            echo "The validated release has no changes to publish."
+            exit 0
+          fi
           git push origin HEAD:refs/heads/main
+          echo "published=true" >> "$GITHUB_OUTPUT"
           echo "Published commit: $(git rev-parse HEAD)"
           echo "Reusable Pages workflow will now deploy and verify every public HTML URL."
 
   deploy-and-verify:
     name: Deploy and HTTP-verify publication
     needs: release
+    if: needs.release.outputs.published == 'true'
     permissions:
       contents: read
       pages: write
