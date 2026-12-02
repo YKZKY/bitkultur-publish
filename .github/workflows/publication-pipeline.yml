@@ -43,6 +43,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: true
       - name: Verify release reference and trusted code
+        id: candidate
         env:
           BRANCH: ${{ inputs.release_branch }}
           ARTICLE: ${{ inputs.publication_id }}
@@ -64,6 +65,9 @@ jobs:
             { echo "Could not merge the staged publication"; exit 1; }
           if git rev-parse --verify --quiet MERGE_HEAD >/dev/null; then
             git commit -m "release: merge owner-approved publication $ARTICLE"
+          fi
+          if ! git diff --quiet origin/main HEAD; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
           # Owner dispatch authorizes release; separate editorial signoff is optional.
           for folder in hu/cikkek en/articles de/artikel ru/cikkek; do
@@ -90,15 +94,11 @@ jobs:
           python3 scripts/sync_homepages.py --check
       - name: Publish owner-approved release to main
         id: publish
-        if: ${{ !inputs.validate_only }}
+        if: ${{ !inputs.validate_only && steps.candidate.outputs.changed == 'true' }}
         shell: bash
         run: |
           set -euo pipefail
           # Never force-push. Main moving concurrently causes a safe failure.
-          if git diff --quiet origin/main HEAD; then
-            echo "The validated release has no changes to publish."
-            exit 0
-          fi
           git push origin HEAD:refs/heads/main
           echo "published=true" >> "$GITHUB_OUTPUT"
           echo "Published commit: $(git rev-parse HEAD)"
