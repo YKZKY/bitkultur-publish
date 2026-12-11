@@ -105,6 +105,43 @@ class GateTests(unittest.TestCase):
         (self.root / self.paths["de"]).unlink()
         self.assertTrue(any("missing de article" in x for x in self.result()))
 
+    def staged_release(self, languages):
+        (self.root / "editorial/reviews/sample.json").unlink()
+        folder = self.root / "editorial/releases"
+        folder.mkdir()
+        (folder / "sample.json").write_text(json.dumps({"publication_id": "sample", "languages": languages}))
+        for lang in LANG:
+            if lang not in languages:
+                (self.root / self.paths[lang]).unlink()
+            else:
+                p = self.root / self.paths[lang]
+                content = p.read_text()
+                for other in LANG:
+                    if other not in languages:
+                        url = "/" + LANG[other] + "/sample/"
+                        content = content.replace('<a href="' + url + '">language</a>', '')
+                        content = content.replace('<link rel="alternate" hreflang="' + other + '" href="https://' + HOST + url + '">', '')
+                p.write_text(content)
+
+    def test_explicit_hungarian_only_release(self):
+        self.staged_release(["hu"])
+        self.assertEqual(self.result(), [])
+
+    def test_staged_release_missing_declared_file(self):
+        self.staged_release(["hu", "en"])
+        (self.root / self.paths["en"]).unlink()
+        self.assertTrue(any("invalid staged release" in x for x in self.result()))
+
+    def test_staged_release_broken_link(self):
+        self.staged_release(["hu"])
+        self.edit("hu", "</article>", '<a href="/missing/">Broken</a></article>')
+        self.assertTrue(any("broken local reference" in x for x in self.result()))
+
+    def test_staged_release_extra_hreflang(self):
+        self.staged_release(["hu"])
+        self.edit("hu", "</head>", '<link rel="alternate" hreflang="en" href="https://lrn.bitcultur.com/en/articles/sample/"></head>')
+        self.assertTrue(any("hreflang must match" in x for x in self.result()))
+
     def test_complete(self):
         self.assertEqual(self.result(), [])
 

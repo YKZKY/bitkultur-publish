@@ -385,11 +385,28 @@ def check(root, expected_baseline_blob=BASELINE_BLOB):
         except (KeyError, TypeError, ValueError, OSError, AttributeError, IndexError) as exc:
             errors.append(name + ": invalid review: " + str(exc))
     # Owner-approved publication: no separate signoff file required.
-    # Retain technical validation for every new or modified four-language article.
+    # Retain technical validation for every new or modified article.
+    # Explicit staged-release manifests declare the exact currently published languages.
+    staged = {}
+    for manifest in sorted((root / "editorial/releases").glob("*.json")):
+        try:
+            record = json.loads(manifest.read_text(encoding="utf-8"))
+            name = manifest.stem
+            langs = record["languages"]
+            if (not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", name) or not isinstance(langs, list)
+                    or not langs or len(langs) != len(set(langs)) or not set(langs) <= set(LANG)
+                    or "hu" not in langs or record.get("publication_id") != name):
+                raise ValueError("invalid publication ID or language declaration")
+            actual = {lang for lang, folder in LANG.items() if folder + "/" + name + "/index.html" in current}
+            if actual != set(langs):
+                raise ValueError("declared languages differ from actual article files")
+            staged[name] = langs
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            errors.append(manifest.stem + ": invalid staged release: " + str(exc))
     pending = changed - set(claimed)
     slugs = {Path(path).parent.name for path in pending}
     for name in sorted(slugs):
-        paths = {lang: folder + "/" + name + "/index.html" for lang, folder in LANG.items()}
+        paths = {lang: LANG[lang] + "/" + name + "/index.html" for lang in staged.get(name, LANG)}
         reference_ids = reference_sources = None
         for lang, path_name in paths.items():
             label = name + "/" + lang
@@ -406,6 +423,7 @@ def check(root, expected_baseline_blob=BASELINE_BLOB):
             require(all(norm(s["text"]) for s in page.sections), label + ": empty section")
             require(len(page.ids) == len(set(page.ids)), label + ": duplicate HTML IDs")
             require(page.canonical == "https://" + HOST + public_path(path_name), label + ": canonical URL mismatch")
+            require(set(page.alternates) == set(paths), label + ": hreflang must match released languages")
             for other, otherpath in paths.items():
                 url = public_path(otherpath)
                 require(url in page.links or "https://" + HOST + url in page.links,
