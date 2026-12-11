@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+
+<html lang="hu"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>BitKultur – Digitális biztonság, I. kötet</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#23323c;font:18px/1.75 Georgia,serif}header{background:#142536;color:#fff;padding:64px max(6vw,24px)}header p{max-width:850px}h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.13;margin:20px 0}main{max-width:900px;margin:auto;padding:35px 24px 70px;background:white}h2,h3,nav,figcaption,aside,dt{font-family:system-ui,sans-serif}h2{font-size:1.65rem;line-height:1.3;border-top:2px solid #c8ac73;padding-top:25px;margin-top:55px}h3{font-size:1.18rem;line-height:1.4;margin-top:35px}a{color:#315d79}figure{margin:30px 0;padding:16px;background:#f4f7f9;border:1px solid #d5e0e6;border-radius:8px}svg{width:100%;height:auto;display:block}figcaption{font-size:.82rem;line-height:1.5;color:#405665}aside{padding:18px;background:#f1eee5;border-left:4px solid #a68b51;font-size:.88rem;margin:20px 0}aside.warning{background:#fff2df}nav a{display:block;padding:5px 0}dt{font-weight:bold}dd{margin:0 0 12px}blockquote{font-style:italic;border-left:3px solid #c8ac73;padding-left:18px}table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{padding:8px;border:1px solid #ccd6dc;text-align:left}footer{padding:25px;background:#142536;color:white;text-align:center} @media(max-width:600px){body{font-size:16px}main{padding:20px 16px}figure{padding:8px}}main p{hyphens:auto}svg text{font-family:system-ui,sans-serif}a{overflow-wrap:anywhere}nav{line-height:1.45} @media print{header{padding:24px}figure{break-inside:avoid}body{background:white}main{max-width:none}}
+html{scroll-behavior:smooth}a:focus-visible{outline:2px solid #a68b51;outline-offset:3px}figure{overflow-x:auto}figure svg{min-width:480px}nav a{min-height:32px} @media(max-width:600px){header{padding:32px 16px}figure svg{min-width:480px}figcaption{font-size:.9rem}} @media print{figure svg{min-width:0}}</style><meta name="description" content="Bitcoin, személyes adatok, pénzügyi rendszerek és az információ piaci hatalma. I. kötet."><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Digitális biztonság a kvantumtechnológia korszakában","datePublished":"2026-12-11","inLanguage":"hu","author":{"@type":"Person","name":"Yanosh Katona"}}</script><link rel="alternate" hreflang="hu" href="https://lrn.bitcultur.com/hu/cikkek/quantum-security-1/"><link rel="canonical" href="https://lrn.bitcultur.com/hu/cikkek/quantum-security-1/"><link rel="icon" href="/assets/bitkultur-favicon.svg?v=2" type="image/svg+xml"></head><body><header><p><a style="color:#fff" href="/hu/">BitKultur Learning · Magyar kezdőlap</a></p><p style="color:#c8ac73">BITKULTUR LEARNING · ÖNFEJLESZTŐ ANYAG · I. KÖTET</p><h1>Digitális biztonság a kvantumtechnológia korszakában</h1><p>Bitcoin, személyes adatok, pénzügyi rendszerek és az információ piaci hatalma</p><p><b>Yanosh Katona</b><br/>Közgazdász, Bitcoin enthusiast · 2026. december</p></header><main><article><h2 id="introduction">Technológia, biztonság és digitális önrendelkezés</h2><aside>Ez a háromkötetes tanulmány első kötete. Az itt olvasható öt fejezet a technológiai alapokat, a digitális biztonságot és az információs önrendelkezést tárgyalja. A teljes kutatás további részei a II. és III. kötetben jelennek meg.</aside><blockquote>„Nem az jelenti a veszélyt, amit nem tudunk, hanem az, amiről biztosan hisszük, hogy tudjuk, holott nem úgy van.”<br/>— Mark Twainnek tulajdonított idézet</blockquote><p><a href="/hu/cikkek/quantum-security-1/" lang="hu" aria-current="page">Magyar (HU)</a> · Az angol, német és orosz kiadás még nem jelent meg.</p><nav><b>Tartalomjegyzék</b><a href="#sec-1">Szerzői előszó</a><a href="#sec-2">I. A digitális világ láthatatlan biztonsági rendszere</a><a href="#sec-3">II. A kvantumtechnológia – mit tudunk róla valójában?</a><a href="#sec-4">III. A digitális társadalom tényleges biztonsági incidensei</a><a href="#sec-5">IV. A személyes adatok értéke és az információs önrendelkezés</a><a href="#sec-6">V. A Bitcoin biztonsága és alkalmazkodási lehetőségei</a><a href="#sec-7">Az I. kötet összegzése</a><a href="#sec-8">Fogalommagyarázat</a><a href="#sources">Szakirodalom és források</a></nav><h2 id="sec-1">Szerzői előszó</h2>
+<p>Olyan korszakban élünk, amelyben a technológiai fejlődés egyre gyorsabban alakítja át mindennapi életünket, gazdasági kapcsolatainkat és a biztonságról alkotott elképzeléseinket.</p>
+<p>Pénzügyi vagyonunk jelentős része már nem fizikai formában létezik. Személyes adatainkat, egészségügyi információinkat, pénzügyi tranzakcióinkat és társadalmi kapcsolatainkat digitális rendszerek tárolják. Mindennapi életünk számos területén olyan technológiákra támaszkodunk, amelyek működését és biztonsági hátterét gyakran csak részben ismerjük.</p>
+<p>A mesterséges intelligencia és a kvantumtechnológia fejlődése újabb lehetőségeket nyit meg előttünk, miközben olyan kérdéseket is felvet, amelyekre a jelenlegi társadalmi, gazdasági és jogi rendszereink még nem minden esetben rendelkeznek megfelelő válaszokkal.</p>
+<p>Az utóbbi időszakban egyre gyakrabban találkozhatunk olyan hírekkel, amelyek a Bitcoin kriptográfiai biztonságának jövőjét kérdőjelezik meg. Ezzel párhuzamosan állami intézmények, bankok, egészségügyi szolgáltatók és más központosított adatkezelő rendszerek elleni kibertámadásokról is érkeznek beszámolók.</p>
+<p>De vajon megfelelő összefüggésben értelmezzük-e ezeket az információkat?</p>
+<p>Képesek vagyunk-e különbséget tenni egy tudományos kutatás elméleti eredménye, egy ténylegesen bekövetkezett esemény és egy jövőbeli technológiai lehetőség között?</p>
+<p>Vajon ugyanolyan figyelmet fordítunk-e a biztonsági fejlesztésekre, mint az újonnan feltárt sebezhetőségekre?</p>
+<p>És végül: mennyire értjük azokat a gazdasági érdekeket, amelyek az információk terjesztése, értelmezése és pénzpiaci hatása mögött húzódhatnak meg?</p>
+<p>Jelen tanulmány célja nem az olvasó elrettentése, de nem is annak sugallata, hogy a digitális világban bárki teljes biztonságban lehet.</p>
+<p>Nem kívánok sem félelmet kelteni, sem hamis biztonságérzetet teremteni. Nem célom egyetlen technológia vagy pénzügyi rendszer feltétel nélküli védelme, illetve elutasítása sem.</p>
+<p>Arra szeretnék rávilágítani, hogy a tájékozódás, az információk kritikus értékelése, a saját döntéseink meghozatala és azok következményeinek vállalása az egyéni felelősség elválaszthatatlan része.</p>
+<p>A személyes felelősség természetesen nem mentesíti az intézményeket és szolgáltatókat saját kötelezettségeik alól. Mindannyiunknak azonban fel kell ismernünk, hogy a saját életünket érintő döntések felelősségét nem ruházhatjuk át teljes egészében másokra.</p>
+<p>Tanulmányaimon keresztül nem azt kívánom meghatározni, hogy az olvasó mit gondoljon, hanem olyan ismereteket szeretnék átadni és olyan összefüggésekre rávilágítani, amelyek segítségével önállóan alakíthatja ki véleményét, tudatosan hozhatja meg döntéseit, és vállalhatja azok következményeit.</p>
+<h2 id="sec-2">I. A digitális világ láthatatlan biztonsági rendszere</h2>
+<p>Amikor bankkártyával fizetünk, belépünk az internetbankunkba, elektronikus levelet küldünk, vagy Bitcoint továbbítunk egy másik személy részére, olyan matematikai és informatikai megoldásokat használunk, amelyek működéséből a hétköznapok során szinte semmit sem érzékelünk.</p>
+<p>Ezeknek a megoldásoknak jelentős része a kriptográfián alapul.</p>
+<h3>1. Mit jelent a kriptográfia?</h3>
+<p>A kriptográfia olyan tudományterület, amely matematikai módszerek segítségével védi az információkat, ellenőrzi azok sértetlenségét, és lehetővé teszi a digitális jogosultságok igazolását.</p>
+<p>A hétköznapi életben egy ajtót zárral és kulccsal védünk. A digitális világban hasonló feladatokat matematikai eljárások látnak el.</p>
+<p>Ezek biztosítják többek között, hogy illetéktelen személyek ne olvashassák el bizalmas üzeneteinket, ne módosíthassák észrevétlenül pénzügyi tranzakcióinkat, és ne rendelkezhessenek jogosulatlanul digitális vagyonunk felett.</p>
+<p>A kriptográfia tehát nem kizárólag a Bitcoin vagy más kriptoeszközök sajátossága. A modern digitális társadalom egyik alapvető technológiai pillére.</p>
+<p>Bankok, állami intézmények, katonai szervezetek, egészségügyi szolgáltatók, közlekedési rendszerek és nemzetközi pénzügyi hálózatok egyaránt alkalmazzák.</p>
+<p>Amikor tehát a kvantumtechnológia és a kriptográfia kapcsolatáról beszélünk, nem csupán egyetlen digitális eszköz jövőjéről beszélünk. A modern információs társadalom biztonságának egyik meghatározó kérdését vizsgáljuk.</p>
+<figure id="fig-01"><svg aria-label="Kriptográfiai alapelv" role="img" viewbox="0 0 640 246" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Információ</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Kriptográfiai művelet és kulcs</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Védett adat vagy ellenőrizhető aláírás</text></svg><figcaption><b>FIG-01 · Kriptográfiai alapelv</b><br/>Saját szemléltető modell.</figcaption></figure><h3>2. A digitális vagyon és a személyes adatok</h3>
+<p>A digitális biztonságról szóló beszélgetésekben gyakran a pénzügyi veszteség kerül előtérbe. Érthető módon, hiszen az eltulajdonított pénz értéke viszonylag könnyen meghatározható.</p>
+<p>Az információ elvesztésének vagy illetéktelen kezekbe kerülésének következményei azonban ennél jóval összetettebbek lehetnek.</p>
+<p>Képzeljünk el két különböző eseményt.</p>
+<p>Az első esetben egy személy cryptotárcájából illetéktelenek eltulajdonítják a megtakarításait.</p>
+<p>A második esetben egy állami vagy egészségügyi adatbázisból megszerzik ugyanennek a személynek az azonosító adatait, lakcímét, egészségügyi dokumentumait, családi kapcsolatait és pénzügyi információit.</p>
+<p>Mindkét esemény rendkívül súlyos lehet. Az első akár egy élet munkájának elvesztését is jelentheti. A második azonban olyan visszaélések sorozatát indíthatja el, amelyek következményei évekkel vagy akár évtizedekkel később is jelentkezhetnek.</p>
+<p>Egy bankszámla megszüntethető. Egy jelszó lecserélhető. Egy új cryptotárca létrehozható.</p>
+<p>Az ember múltja, genetikai tulajdonságai vagy családi kapcsolatai azonban nem változtathatók meg hasonló módon.</p>
+<p>A személyes adatok illetéktelen megszerzése ráadásul nem feltétlenül jár együtt azzal, hogy az eredeti tulajdonos azonnal észleli a történteket. Az információ lemásolható, továbbadható, értékesíthető és később ismételten felhasználható.</p>
+<p>A pénzügyi vagyon és a személyes információk biztonságát ezért nem lehet kizárólag azonos mérőszámok alapján értékelni.</p>
+<h3>3. Mit jelent valójában egy rendszer feltörése?</h3>
+<p>A hírekben gyakran találkozunk azzal a kifejezéssel, hogy feltörtek egy bankot, egy cryptotárcát vagy egy informatikai rendszert.</p>
+<p>A megfogalmazás azonban nem feltétlenül árulja el, hogy valójában mi történt.</p>
+<p>Lehetséges, hogy egy alkalmazott megtévesztésével megszerezték a hozzáférési adatait. Előfordulhat, hogy egy informatikai program hibáját használták ki. Megtörténhet, hogy egy külső szolgáltatón keresztül jutottak hozzá érzékeny információkhoz.</p>
+<p>Egy cryptotárca esetében pedig az is lehetséges, hogy a felhasználó egy megtévesztő weboldalon önként adta meg a hozzáféréshez szükséges titkos információkat.</p>
+<p>Ezek az események lényegesen különböznek attól, amikor egy kriptográfiai eljárás matematikai biztonságát sikerül meghaladni.</p>
+<p>Ha valaki megszerzi egy épület kulcsát, attól még nem bizonyította be, hogy a zár működési elve hibás.</p>
+<p>Ugyanez a különbség a digitális világban is létezik.</p>
+<p>Egy Bitcoin-tőzsde elleni sikeres támadás nem feltétlenül jelenti a Bitcoin-hálózat feltörését. Egy bankszámla jogosulatlan használata pedig nem jelenti automatikusan a bank által alkalmazott titkosítás matematikai feltörését.</p>
+<p>A biztonsági események értelmezésének első lépése ezért annak megértése, hogy pontosan melyik rendszer, melyik biztonsági réteg és milyen módon sérült.</p>
+<h2 id="sec-3">II. A kvantumtechnológia – mit tudunk róla valójában?</h2>
+<h3>1. A hagyományos és a kvantumszámítógép közötti különbség</h3>
+<p>A hagyományos számítógépek az információkat bitek formájában dolgozzák fel. Egy bit két lehetséges értéket vehet fel: nullát vagy egyet.</p>
+<p>A kvantumszámítógépek ezzel szemben kvantumbiteket, röviden qubiteket alkalmaznak.</p>
+<p>A kvantumbit olyan fizikai rendszer, amelynek állapota a kvantummechanika törvényei szerint írható le. Megfelelő körülmények között több lehetséges állapot kombinációjában is létezhet. Ezt nevezzük szuperpozíciónak.</p>
+<p>A kvantumszámítógépek működésében fontos szerepet játszik az összefonódás is. Ez olyan kvantumfizikai jelenség, amelynek során több kvantumbit állapota egymással különleges kapcsolatba kerül.</p>
+<p>Ezek a tulajdonságok bizonyos matematikai problémák megoldásában jelentős előnyt biztosíthatnak.</p>
+<p>Ez azonban nem jelenti azt, hogy egy kvantumszámítógép minden feladatot gyorsabban végez el, mint egy hagyományos számítógép.</p>
+<p>A két technológia eltérő működési elven alapul, és eltérő feladatok megoldására lehet alkalmas.</p>
+<figure id="fig-03"><svg aria-label="Két számítási modell" role="img" viewbox="0 0 640 246" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Hagyományos bit: 0 vagy 1</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Qubit: kvantumállapot</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Mérés: klasszikus eredmény</text></svg><figcaption><b>FIG-03 · Két számítási modell</b><br/>Saját szemléltető modell.</figcaption></figure><h3>2. Miért jelent kihívást a kvantumszámítás a jelenlegi kriptográfia számára?</h3>
+<p>A modern kriptográfiai rendszerek egy része olyan matematikai problémákra épül, amelyek megoldása a hagyományos számítógépek számára rendkívül nagy számítási kapacitást igényel.</p>
+<p>1994-ben Peter Shor matematikus olyan kvantumszámítási eljárást mutatott be, amely bizonyos ilyen problémákat lényegesen hatékonyabban képes megoldani.</p>
+<p>Ezt az eljárást Shor-algoritmusnak nevezzük.</p>
+<p>Az algoritmus jelentősége abban áll, hogy megfelelő teljesítményű kvantumszámítógép esetén a ma széles körben alkalmazott nyilvános kulcsú kriptográfiai rendszerek egy része elveszítheti jelenlegi biztonsági tulajdonságait.</p>
+<p>Ezek közé tartoznak a Bitcoin digitális aláírásainak alapjául szolgáló matematikai eljárások is.</p>
+<p>De nem kizárólag azok.</p>
+<p>A bankrendszer, az internetes kommunikáció, a digitális személyazonosítás és számos állami informatikai infrastruktúra szintén alkalmaz olyan kriptográfiai megoldásokat, amelyeket a kvantumtechnológia fejlődése érinthet.</p>
+<p>A probléma tehát nem új keletű, és nem a Bitcoin megjelenésével kezdődött.</p>
+<p>Shor algoritmusa több mint egy évtizeddel a Bitcoin létrejötte előtt vált ismertté.</p><p>Kapcsolódó forrás: [<a href="#forras-17">17</a>].</p>
+<h3>3. Mit jelent a Google Quantum AI és társszerzői 21 másodperces becslése?</h3>
+<p>2026. december 8-án Tanuj Khattar és négy társszerzője előzetes tudományos kéziratot (preprintet) tett közzé a kvantumszámítás és a kriptoeszközök biztonságának kapcsolatáról.</p>
+<p>A kutatók azt vizsgálták, hogyan csökkenthető egy privát kulcs matematikai visszaállításához szükséges idő, ha a számítás bizonyos részeit előzetesen elvégzik, majd több megfelelő teljesítményű kvantumszámítógépet együttesen alkalmaznak.</p>
+<p>A tanulmányban szereplő becslés szerint a nyilvános kulcs megismerése után szükséges számítási idő megfelelő technológiai feltételek mellett körülbelül 21 másodpercre csökkenthető.</p><p>A szerzők becslése szerint legfeljebb 13 kvantumhálózattal vagy legfeljebb 37 hagyományos hálózattal összekapcsolt, előkészített kvantumszámítógép elegendő lehet a modellezett eredményhez. A korábbi 292 másodperces becsléshez képest a 21 másodperc a nyilvános kulcs megismerése utáni szakaszra vonatkozik. A megközelítőleg 61 és 96 százalék a 600 másodperces átlagos blokkidőt feltételező modell szerinti, blokkba kerülés előtti kulcsvisszanyerés esélye, nem a tényleges vagyonvesztés valószínűsége. <a href="#forras-6">[6]</a></p>
+<p>A privát kulcs olyan titkos matematikai információ, amely a Bitcoin esetében lehetővé teszi a hozzá tartozó eszközök feletti rendelkezéshez szükséges digitális aláírás létrehozását.</p>
+<p>A nyilvános kulcs ezzel szemben az aláírás ellenőrzésére szolgál.</p>
+<p>A kutatás jelentősége vitathatatlan, értelmezésében azonban különösen fontos a feltételes megfogalmazás.</p>
+<p>A 21 másodperc nem egy tényleges Bitcoin-privátkulcs feltörése során mért időeredmény. Egy jövőbeli, meghatározott tulajdonságokkal rendelkező kvantumszámítási infrastruktúrára vonatkozó becslés.</p>
+<p>A különbség lényeges.</p>
+<p>Egy technológiai lehetőség matematikai igazolása, a szükséges berendezések megépítése és azok megbízható gyakorlati alkalmazása három különböző fejlődési szakasz.</p>
+<p>A tudományos eredmény komolyan vétele nem követeli meg, hogy ezeket a szakaszokat összemossuk.</p>
+<figure id="fig-05"><svg aria-label="Becsült számítási idő (másodperc)" role="img" viewbox="0 0 640 160" xmlns="http://www.w3.org/2000/svg"><text fill="#20384b" font-size="16" x="12" y="27">Korábbi becslés · 292</text><rect fill="#607e92" height="23" rx="3" width="610.0" x="12" y="35"></rect><text fill="#20384b" font-size="16" x="12" y="92">Új becslés · 21</text><rect fill="#607e92" height="23" rx="3" width="43.9" x="12" y="100"></rect></svg><figcaption><b>FIG-05 · Becsült számítási idő (másodperc)</b><br/>Khattar és mtsai (2026), 1. ábra és 1. táblázat <a href="#forras-6">[6]</a>. Modellbecslés, nem mért támadás.</figcaption></figure><figure id="fig-06"><svg aria-label="Feltételes sikeresség (%)" role="img" viewbox="0 0 640 160" xmlns="http://www.w3.org/2000/svg"><text fill="#20384b" font-size="16" x="12" y="27">Korábbi becslés · 61</text><rect fill="#607e92" height="23" rx="3" width="387.6" x="12" y="35"></rect><text fill="#20384b" font-size="16" x="12" y="92">Új becslés · 96</text><rect fill="#607e92" height="23" rx="3" width="610.0" x="12" y="100"></rect></svg><figcaption><b>FIG-06 · Feltételes sikeresség (%)</b><br/>Khattar és mtsai (2026), 1. táblázat <a href="#forras-6">[6]</a>. Feltételes modellérték, nem a jelenlegi vagyonvesztés esélye.</figcaption></figure><h3>4. Miközben a támadási technológia fejlődik, fejlődik a védekezés is</h3>
+<p>A technológiai fejlődés történetében az új biztonsági kihívások rendszerint új védelmi megoldások létrehozását is ösztönzik.</p>
+<p>A kvantumtechnológia esetében sincs ez másként.</p>
+<p>A kutatók már évek óta dolgoznak olyan kriptográfiai eljárásokon, amelyek a jelenleg ismert kvantumszámítási támadásokkal szemben is ellenállóbbak lehetnek.</p>
+<p>Ezt a tudományterületet posztkvantum kriptográfiának nevezzük.</p>
+<p>A kifejezés nem azt jelenti, hogy ezeknek a megoldásoknak a működéséhez kvantumszámítógépre van szükség. Éppen ellenkezőleg: jelentős részük hagyományos számítógépeken is alkalmazható.</p>
+<p>Az Egyesült Államok Nemzeti Szabványügyi és Technológiai Intézete, a NIST, már 2024 augusztusában három olyan kriptográfiai szabványt tett közzé, amelyeket a jövőbeli kvantumszámítási támadásokkal szembeni ellenállás céljából fejlesztettek ki.</p>
+<p>Ezzel párhuzamosan a kvantumfizika tulajdonságait közvetlenül felhasználó biztonsági technológiák fejlesztése is zajlik. Ilyen például a kvantumkulcs-elosztás, amely a titkos kommunikációhoz szükséges kulcsok biztonságos megosztását szolgálhatja.</p>
+<p>Ezek a fejlesztések nem garantálják, hogy minden digitális rendszer időben és problémamentesen alkalmazkodik majd az új technológiai környezethez.</p>
+<p>Azt azonban egyértelműen mutatják, hogy a védekezési technológia sem áll változatlanul.</p>
+<p>Ha a jövő kvantumszámítógépeinek teljesítményét kizárólag a jelenlegi biztonsági rendszerekkel hasonlítjuk össze, figyelmen kívül hagyjuk a technológiai fejlődés másik oldalát.</p>
+<p>A kérdés ezért nem pusztán az, hogy mikor válhatnak sebezhetővé a ma alkalmazott kriptográfiai megoldások.</p>
+<p>Legalább ilyen fontos kérdés, hogy az érintett intézmények, pénzügyi rendszerek és decentralizált hálózatok milyen gyorsan és milyen hatékonysággal képesek alkalmazkodni.</p>
+<p>A biztonság nem végleges állapot, hanem folyamatos alkalmazkodási folyamat.</p><p>Kapcsolódó forrás: [<a href="#forras-8">8</a>].</p>
+<figure id="fig-07"><svg aria-label="A fejlődés két oldala" role="img" viewbox="0 0 640 246" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Technológiai fejlődés</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Támadás: gyorsabb számítás, megtévesztés</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Védelem: új kriptográfia, felderítés</text></svg><figcaption><b>FIG-07 · A fejlődés két oldala</b><br/>Saját szemléltető modell.</figcaption></figure><h3>5. A kvantumszámítás fizikai és gazdasági feltételei</h3>
+<p>A legtöbb ember számára egy számítógép működtetése ma már természetes. Megvásároljuk a készüléket, csatlakoztatjuk az elektromos hálózathoz, bekapcsoljuk, és rövid időn belül használatba vehetjük.</p>
+<p>A kvantumszámítógépek jelentős részénél egészen más körülményekkel találkozunk.</p>
+<p>A szupravezető technológián alapuló kvantumszámítógépek processzorait rendkívül alacsony hőmérsékleten kell működtetni. A szupravezetés olyan fizikai jelenség, amelynek során bizonyos anyagok elektromos ellenállása megfelelő körülmények között megszűnik.</p>
+<p>Az IBM 2026 augusztusában bemutatott új hűtési infrastruktúrájában például 15 millikelvin alatti hőmérsékletet értek el. A 15 millikelvin mínusz 273,135 Celsius-foknak felel meg; az elért hőmérséklet ennél alacsonyabb volt.</p><p>Forrás: <a href="#forras-7">[7]</a>.</p>
+<p>Ilyen környezet kialakításához nem elegendő egy hagyományos ventilátor vagy folyadékhűtés.</p>
+<p>Speciális hűtőberendezésekre, rendkívül pontos mérő- és vezérlőrendszerekre, megfelelő elektromágneses árnyékolásra, valamint folyamatos műszaki felügyeletre van szükség.</p>
+<p>Más kvantumszámítási technológiák eltérő feltételeket igényelnek. Egyes rendszerek vákuumban, elektromágneses térrel vagy lézerekkel vezérelt atomokat és ionokat alkalmaznak. Nem minden kvantumszámítógép igényel tehát rendkívül alacsony hőmérsékletet.</p>
+<p>A közös kihívás a kvantumállapotok megfelelő ideig történő megőrzése és a számítások során keletkező hibák kezelése.</p>
+<p>A gazdasági szempontok legalább ilyen fontosak.</p>
+<p>Egy kvantumszámítógép működtetésének költsége nem kizárólag a processzor beszerzési árából áll. Figyelembe kell venni az épületet, az energiaellátást, a hűtést, a vezérlőberendezéseket, a karbantartást és a megfelelően képzett szakemberek munkáját is.</p>
+<p>Amikor tehát egy tudományos kutatás több, egymással együttműködő kvantumszámítógép alkalmazásával számol, nem egyszerűen néhány számítógép összekapcsolásáról beszélünk.</p>
+<p>Egy összetett technológiai infrastruktúra létrehozásáról, finanszírozásáról és fenntartásáról van szó.</p>
+<p>A matematikailag megvalósítható és a gazdaságilag megvalósítható között jelentős különbség lehet.</p>
+<p>Ez a különbség azonban nem állandó. A technológia fejlődésével a berendezések költsége, mérete és működtetési igénye is változhat.</p>
+<p>A kvantumszámítás jövőbeli biztonsági következményeinek értékelésekor ezért a matematikai eredmények mellett a műszaki és gazdasági feltételeket is vizsgálnunk kell.</p>
+<figure id="fig-04"><svg aria-label="Szupravezető kvantumgép infrastruktúrája" role="img" viewbox="0 0 640 312" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Energiaellátás és vezérlés</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Kriogén hűtés és árnyékolás</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Kvantumprocesszor és hibakezelés</text><path d="M320 190 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="210"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="239">Karbantartás és szakemberek</text></svg><figcaption><b>FIG-04 · Szupravezető kvantumgép infrastruktúrája</b><br/>Saját szemléltető modell.</figcaption></figure><h3>6. A tudományos eredmény és annak hétköznapi értelmezése</h3>
+<p>Egy tudományos kutatás eredménye és az arról szóló híradás nem feltétlenül ugyanazt az információt közvetíti.</p>
+<p>A kutató meghatározza azokat a feltételeket, amelyek mellett egy adott eredmény elérhető. A híradás ezzel szemben gyakran az eredmény legfigyelemfelkeltőbb részét emeli ki.</p>
+<p>A kvantumszámítás esetében ilyen információ lehet a 21 másodperces számítási idő vagy a támadás 96 százalékos feltételezett sikeressége.</p>
+<p>Ezek önmagukban rendkívül figyelemreméltó számok.</p>
+<p>Megfelelő értelmezésükhöz azonban ismernünk kell a mögöttük álló feltételeket is.</p>
+<p>Rendelkezésre áll-e már a szükséges technológia? Milyen előzetes számításokat kell elvégezni? Mekkora infrastruktúra szükséges? Milyen költségekkel jár annak létrehozása és fenntartása? Milyen biztonsági fejlesztések történhetnek időközben?</p>
+<p>E kérdések nélkül egy tudományosan helytálló számadatból is kialakulhat téves következtetés.</p>
+<p>A feltételes sikeresség nem azonos egy esemény bekövetkezésének valószínűségével.</p>
+<p>Ha egy kutatás meghatározott technológiai körülmények között 96 százalékos sikerességet állapít meg, abból nem következik, hogy ezek a körülmények ma már léteznek, vagy hogy a vizsgált esemény 96 százalékos valószínűséggel bekövetkezik.</p>
+<p>A tudományos eredmények értelmezése során ezért nemcsak azt kell megértenünk, hogy mit állapítottak meg a kutatók, hanem azt is, hogy milyen feltételek mellett jutottak az adott következtetésre.</p>
+<p>Ez a különbségtétel nem kizárólag a kvantumtechnológia megértésében segít.</p>
+<p>A gazdasági előrejelzések, az egészségügyi kutatások, a pénzpiaci elemzések és a technológiai fejlesztésekről szóló hírek értelmezésében egyaránt fontos szerepet játszik.</p>
+<p>A tudományos eredmények kritikus értelmezése nem a tudomány megkérdőjelezését jelenti, hanem éppen a tudományos gondolkodás alapelveinek alkalmazását.</p>
+<h2 id="sec-4">III. A digitális társadalom tényleges biztonsági incidensei</h2>
+<h3>1. Miközben a jövőről beszélünk, mi történik a jelenben?</h3>
+<p>A kvantumtechnológia fejlődésével kapcsolatos hírek olvasása közben érdemes egy pillantást vetnünk arra is, hogy mi történik napjaink digitális világában.</p>
+<p>A bankok, állami intézmények és más szolgáltatók informatikai rendszereit érintő támadásokhoz ugyanis jelenleg sincs feltétlenül szükség kvantumszámítógépekre.</p>
+<p>A hagyományos informatikai eszközök, az emberi figyelmetlenség, a programhibák és egyre gyakrabban a mesterséges intelligencia alkalmazása is elegendő lehet ahhoz, hogy súlyos biztonsági események következzenek be.</p>
+<p>A közelmúlt néhány nyilvánosságra került eseménye jól szemlélteti, milyen sokféle következménnyel járhat a digitális infrastruktúrák sérülése.</p>
+<p>Az esetek bemutatásakor fontos különbséget tennünk az igazolt adatvédelmi incidensek, a folyamatban lévő hatósági vizsgálatok és a támadók által közzétett, függetlenül még nem igazolt állítások között.</p>
+<h3>2. Amikor a bűnüldözési adatbázis kerül veszélybe</h3>
+<p>2026 novemberében az Associated Press arról számolt be, hogy az Egyesült Államok Szövetségi Nyomozóirodája, az FBI, vizsgálatot folytat egyik meghatározó bűnüldözési adatbázisának feltételezett feltörése miatt.</p>
+<p>A National Crime Information Center, röviden NCIC, olyan központi információs rendszer, amelyet az amerikai bűnüldöző szervek használnak.</p>
+<p>Az adatbázisban többek között eltűnt és körözött személyekkel, bűnügyi előzményekkel, valamint eltulajdonított vagyontárgyakkal kapcsolatos információkat kezelnek.</p>
+<p>A nyilvánosságra került beszámoló idején még nem lehetett pontosan tudni, hogy milyen adatokhoz férhettek hozzá illetéktelen személyek, illetve mekkora lehetett az incidens tényleges kiterjedése. <a href="#forras-1">[1]</a></p>
+<p>Egy ilyen rendszer sérülésének lehetséges következményei azonban messze túlmutatnak a közvetlen pénzügyi károkon.</p>
+<p>Gondoljunk bele, milyen következményekkel járhat, ha érzékeny bűnüldözési információk olyan személyekhez kerülnek, akik azokat visszaélésekhez használhatják fel.</p>
+<p>Az érintettek között olyan emberek is lehetnek, akiknek fizikai biztonsága függ bizonyos információk bizalmas kezelésétől.</p>
+<p>Ebben az esetben nem csupán pénzről, hanem emberi biztonságról, magánéletről és az állami intézményekbe vetett bizalomról is beszélünk.</p>
+<h3>3. Amikor a banki adatok kerülnek illetéktelen kezekbe</h3>
+<p>A pénzügyi intézmények működésének egyik alapvető feltétele az ügyfelek bizalma.</p>
+<p>A bankok nemcsak pénzügyi eszközöket kezelnek, hanem rendkívül nagy mennyiségű személyes információt is tárolnak.</p>
+<p>2026-ban több olyan amerikai banki adatvédelmi incidens került nyilvánosságra, amely jól szemlélteti, hogy a pénzügyi adatok biztonsága nem kizárólag a bank saját informatikai rendszerétől függ.</p>
+<p><strong>Frost Bank – külső szolgáltatón keresztüli adatvédelmi incidens</strong></p>
+<p>A bank egyik informatikai szolgáltatója, a Sefas Innovation, 2026 áprilisában értesült egy biztonsági problémáról.</p>
+<p>A későbbi vizsgálat szerint 2025 decembere és 2026 áprilisa között illetéktelen hozzáférés történt egy fájlátviteli rendszerhez. Az érintett állományok személyazonosító és pénzügyi információkat is tartalmaztak.</p>
+<p>A bank közlése szerint saját informatikai hálózatának működését az esemény nem zavarta meg. <a href="#forras-2">[2]</a> <a href="#forras-24">[24]</a></p>
+<p>Ez az eset arra mutat rá, hogy egy intézmény biztonságát a vele együttműködő vállalkozások és szolgáltatók biztonsági színvonala is meghatározza.</p>
+<p>Egy bank rendelkezhet korszerű informatikai védelemmel, ügyfeleinek adatai azonban más rendszerekben is megjelenhetnek.</p>
+<p>Ezt nevezzük az ellátási lánc informatikai kockázatának.</p>
+<p><strong>CIBC Bank USA – a belső hozzáférések kockázata</strong></p>
+<p>Egy másik, 2026 decemberében nyilvánosságra került esetben a CIBC Bank USA arról tájékoztatta az érintetteket, hogy egy korábbi alkalmazott személyes információkat tartalmazó állományt helyezett el külső internetes tárhelyen. <a href="#forras-28">[28]</a></p>
+<p>Az eseményt a bank 2026. október 9-én észlelte. A tájékoztatás szerint a bank intézkedett az állomány eltávolításáról, és az értesítés időpontjáig nem azonosított az incidenshez kapcsolódó rendellenes számlaforgalmat. <a href="#forras-3">[3]</a></p>
+<p>Ebben az esetben sem egy kriptográfiai algoritmus matematikai feltöréséről volt szó.</p>
+<p>A biztonsági probléma az adatokhoz való hozzáférés és azok kezelésének módjából eredhetett.</p>
+<p>A két esemény különböző természetű, de közös tanulságuk, hogy a technológiai biztonság nem választható el az emberi döntésektől, a szervezeti működéstől és a felelősségi viszonyoktól.</p>
+<h3>4. Amikor a mesterséges intelligencia az állampolgárok megélhetését érintő támadások eszközévé válik</h3>
+<p>2026 decemberében az Associated Press beszámolója szerint mesterséges intelligenciával összefüggésbe hozott támadások legalább 17 amerikai tagállam munkanélküli-ellátási rendszerét érintették. A beszámoló szerint legalább hét tagállam ideiglenesen elérhetetlenné tette internetes ügyintézési felületét.</p>
+<p>A beszámolóban elhunyt személyek nevében benyújtott igénylésekről és gyanús banki adatváltoztatásokról is szó esett. <a href="#forras-4">[4]</a></p>
+<p>A mesterséges intelligencia szerepének pontos meghatározása és a teljes kár felmérése további vizsgálatot igényel.</p>
+<p>Az eset társadalmi jelentősége azonban már a nyilvánosságra került információk alapján is érzékelhető.</p>
+<p>Egy munkanélküli-ellátásra jogosult személy számára a rendszer átmeneti elérhetetlensége nem feltétlenül egyszerű technikai kellemetlenség.</p>
+<p>Ha valaki nem rendelkezik megfelelő pénzügyi tartalékkal, egy késedelmes kifizetés a lakhatásával, élelmezésével vagy családja ellátásával kapcsolatos problémákat is előidézhet.</p>
+<p>A digitális infrastruktúra sérülése tehát olyan emberek életére is hatással lehet, akik semmilyen befektetési vagy spekulációs kockázatot nem vállaltak.</p>
+<p>Ez fontos különbség.</p>
+<p>Egy befektetési eszköz árfolyamának változása, egy cryptotárcából eltulajdonított vagyon és egy alapvető állami szolgáltatás elérhetetlensége eltérő természetű események.</p>
+<p>Következményeiket nem lehet kizárólag az elveszített pénz mennyisége alapján összehasonlítani.</p>
+<h3>5. Mit mutat az európai pénzügyi rendszer helyzete?</h3>
+<p>Az Európai Unióban 2025. január 17-től alkalmazandó a digitális működési ellenálló képességről szóló rendelet, angol rövidítéssel DORA. <a href="#forras-25">[25]</a></p>
+<p>A szabályozás célja, hogy a pénzügyi intézmények felkészültebben kezeljék az informatikai problémákat, a kibertámadásokat és a külső szolgáltatók működéséből eredő kockázatokat.</p>
+<p>Az Európai Bankhatóság 2026. őszi kockázatértékelése szerint 2025 januárjától 2026 szeptemberének végéig közel 5500 jelentős informatikai incidenst jelentettek a pénzügyi szervezetek az EBA-nak, az utólag nem jelentősnek átminősített esetek nélkül. Ezek közül több mint 4000-et bankok jelentettek. <a href="#forras-5">[5]</a></p>
+<p>Fontos hangsúlyozni, hogy ezek nem mind kibertámadások.</p>
+<p>A jelentések között rendszerhibák, külső szolgáltatók működési problémái és más informatikai események is szerepelnek.</p>
+<p>Az adatok azonban jól mutatják, milyen jelentős szerepet tölt be az informatikai infrastruktúra a modern pénzügyi rendszer működésében.</p>
+<p>Egy bank biztonságának megítélésekor ezért nem elegendő kizárólag a pénzügyi mutatókat, a tőkehelyzetet vagy a betétbiztosítási feltételeket vizsgálni.</p>
+<p>A szolgáltatások folyamatos elérhetősége, az ügyféladatok védelme és a váratlan események utáni helyreállítás képessége szintén alapvető jelentőségű.</p>
+<h3>6. A digitális biztonság három alapvető összetevője</h3>
+<p>Az információbiztonság területén három olyan tulajdonságot különböztetünk meg, amelyek segítségével a különféle biztonsági események jobban megérthetők.</p>
+<p>Az első a bizalmas adatkezelés (szaknyelven: bizalmasság). Ez azt jelenti, hogy az információkhoz kizárólag az arra jogosult személyek férhetnek hozzá.</p>
+<p>A második az adatok sértetlensége. Ennek célja az információk jogosulatlan módosításának megelőzése vagy észlelése.</p>
+<p>A harmadik a rendelkezésre állás. Ez azt jelenti, hogy az arra jogosultak akkor férhetnek hozzá az információkhoz és szolgáltatásokhoz, amikor szükségük van rájuk.</p>
+<p>A három tulajdonság együttesen határozza meg egy informatikai rendszer biztonságának fontos részét.</p>
+<p>Egy banki adatbázis esetében a személyes információk kiszivárgása a bizalmas adatkezelés követelményének megsértését jelenti.</p>
+<p>Egy jogosulatlanul módosított bankszámlaszám az adatok sértetlenségének elvesztését eredményezheti.</p>
+<p>Egy leállított állami ügyintézési felület pedig a rendelkezésre állás problémáját mutatja.</p>
+<p>A biztonság tehát nem egyszerűen azt jelenti, hogy senki nem tudja eltulajdonítani a pénzünket.</p>
+<figure id="fig-02"><svg aria-label="A biztonság három alappillére" role="img" viewbox="0 0 640 246" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="15" text-anchor="middle" x="320" y="41">Bizalmas adatkezelés – jogosult hozzáférés</text><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="15" text-anchor="middle" x="320" y="107">Adatok sértetlensége – védelem a módosítás ellen</text><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="15" text-anchor="middle" x="320" y="173">Rendelkezésre állás – biztosított hozzáférés</text></svg><figcaption><b>FIG-02 · A biztonság három alappillére</b><br/>Saját szemléltető modell.</figcaption></figure><h3>7. A mesterséges intelligencia kettős szerepe</h3>
+<p>A mesterséges intelligencia fejlődése lehetővé teszi, hogy korábban jelentős emberi munkát igénylő feladatokat rövid idő alatt végezzenek el.</p>
+<p>Ez a lehetőség azonban nem kizárólag a jogszerű és társadalmilag hasznos tevékenységekre korlátozódik.</p>
+<p>A mesterséges intelligencia alkalmazható megtévesztő üzenetek készítésére, hamis hang- és videófelvételek létrehozására, valamint különböző csalási kísérletek automatizálására is.</p>
+<p>A valósághű, mesterségesen előállított vagy módosított hang- és videófelvételeket gyakran a deepfake kifejezéssel illetik.</p>
+<p>Képzeljünk el egy telefonhívást, amelyben egy családtagunk hangjához megtévesztően hasonló hangon kérnek tőlünk sürgős pénzügyi segítséget.</p>
+<p>A korábban megszokott személyazonosítási módszerek ilyen környezetben már nem feltétlenül elegendőek.</p>
+<p>Ugyanez a technológia azonban a védekezésben is alkalmazható.</p>
+<p>A mesterséges intelligencia segítségével a pénzügyi intézmények szokatlan tranzakciókat ismerhetnek fel, az informatikai rendszerek rendellenes működését észlelhetik, és gyorsabban azonosíthatják a lehetséges visszaéléseket.</p>
+<p>A mesterséges intelligencia tehát nem önmagában biztonságos vagy veszélyes technológia.</p>
+<p>Jelentősége attól is függ, hogy milyen célra, milyen feltételek mellett és milyen ellenőrzési mechanizmusokkal alkalmazzák.</p>
+<h3>8. Milyen következményekkel számolhatunk a következő években?</h3>
+<p>A digitális rendszerek egyre szorosabban kapcsolódnak egymáshoz.</p>
+<p>Egyetlen személyazonosító információ több különböző szolgáltatás igénybevételéhez is felhasználható. Pénzügyi, egészségügyi és állami rendszerek működése egyaránt függhet külső informatikai szolgáltatóktól.</p>
+<p>A következő évek egyik meghatározó kihívása ezért nem feltétlenül egy teljesen új támadási technológia megjelenése lesz, hanem a már ismert visszaélési lehetőségek gyorsabbá, olcsóbbá és tömegesebbé válása.</p>
+<p>A korábban megszerzett személyes információk más adatforrásokkal összekapcsolhatók. A mesterséges intelligencia pedig megkönnyítheti nagy mennyiségű információ feldolgozását.</p>
+<p>Egy évekkel korábban bekövetkezett adatvédelmi incidens következményei így egy későbbi technológiai fejlődési szakaszban ismét jelentkezhetnek.</p>
+<p>Hasonló megfontolásból foglalkoznak a biztonsági szakemberek a „Harvest Now, Decrypt Later”, magyarul „gyűjtsd be most, fejtsd vissza később” elnevezésű kockázattal is.</p>
+<p>Ennek lényege, hogy a ma még megfelelően titkosított információkat illetéktelen személyek megszerezhetik és tárolhatják abban a reményben, hogy a jövőben rendelkezésükre áll majd a visszafejtéshez szükséges technológia.</p>
+<p>Ez különösen fontos lehet olyan információk esetében, amelyeknek hosszú időn keresztül bizalmasnak kell maradniuk.</p>
+<p>A kvantumtechnológiai biztonság kérdése tehát nem kizárólag a jövőben végrehajtandó pénzügyi tranzakciókat érinti. A ma keletkező és tárolt információk hosszú távú védelmével is összefügg.</p>
+<h3>9. A kockázatok megfelelő arányban történő értelmezése</h3>
+<p>Az előző fejezetben megismert kvantumtechnológiai kutatások és az itt bemutatott biztonsági események eltérő természetűek.</p>
+<p>Az egyik esetben tudományos becslésekről beszélünk, amelyek meghatározott jövőbeli technológiai feltételek mellett válhatnak gyakorlati jelentőségűvé.</p>
+<p>A másik esetben már bekövetkezett adatvédelmi incidensekről, szolgáltatási zavarokról és folyamatban lévő biztonsági vizsgálatokról van szó.</p>
+<p>Mindkét terület figyelmet érdemel.</p>
+<p>A jövőbeli kockázatokra való felkészülés nem indokolja a jelenlegi problémák háttérbe szorítását. Ugyanakkor a napjainkban bekövetkező kibertámadások súlyossága sem indokolja a kvantumtechnológiai kutatások eredményeinek figyelmen kívül hagyását.</p>
+<p>Azt is érdemes megvizsgálnunk, hogy a különböző események milyen mértékben jelennek meg a nyilvánosság előtt.</p>
+<p>Vajon a személyes adatok eltulajdonításáról, az állami szolgáltatások leállásáról és a biztonsági technológiák fejlődéséről szóló hírek ugyanolyan figyelmet kapnak-e, mint a Bitcoin jövőbeli sebezhetőségéről szóló beszámolók?</p>
+<p>Ennek megválaszolásához nem elegendő néhány hírt egymás mellé helyezni. A médiamegjelenések gyakoriságát, tartalmát, időzítését és az információk terjesztésének gazdasági hátterét is vizsgálni kell.</p>
+<p>Erre a tanulmány későbbi fejezeteiben részletesen visszatérünk.</p>
+<p>A digitális világban a biztonság kérdését nem lehet kizárólag technológiai vagy pénzügyi szempontból megközelíteni.</p>
+<p>A vizsgálat középpontjában végső soron az embernek kell állnia: az emberi életnek, a magánéletnek, a szabadságnak, a tulajdonnak és az önálló döntéshozatal lehetőségének.</p>
+<h3>10. Amikor a technológia gyorsabban fejlődik, mint a felhasználói tudás</h3>
+<p>A Bitcoin megismerésének korai időszakában, amikor egy bitcoin árfolyama még mindössze 380 amerikai dollár körül mozgott, tájékoztató előadásaimon rendszeresen foglalkoztam a digitális tér biztonságának kérdésével.</p>
+<p>Akkoriban egy szándékosan elgondolkodtató példával éltem: bizonyos digitális rendszerek biztonsági hiányosságai olyan mértékűek lehetnek, hogy azok kihasználásához akár egy nyolcéves gyermek is rendelkezhet elegendő ismerettel.</p>
+<p>Nem azért, mert rendkívüli képességekkel rendelkezik, hanem azért, mert a rendszer kialakítása lehetővé teszi ezt.</p>
+<p>Megítélésem szerint a digitális gazdaság fejlődésének egyik alapvető ellentmondása, hogy a bevételszerzés, a piaci terjeszkedés és az új termékek gyors bevezetése sok esetben nagyobb figyelmet kap, mint a minőség, a biztonság és a hosszú távú megbízhatóság.</p>
+<p>Ezzel párhuzamosan a felhasználói oldalon is megfigyelhető egy sajátos jelenség.</p>
+<p>Az ismeretek megszerzése gyakran megáll az eszköz megvásárlásánál és alapvető használatának elsajátításánál.</p>
+<p>Megtanuljuk, hogyan kell fényképet készíteni, üzenetet küldeni, vásárolni vagy pénzügyi tranzakciót végrehajtani. Sokkal kevesebb figyelmet fordítunk azonban arra, hogy mi történik a háttérben az általunk létrehozott információkkal.</p>
+<p>A technológiai fejlődés és a technológiai műveltség fejlődése nem feltétlenül halad azonos ütemben.</p>
+<p>A digitális tér sérülékenységének egyik fontos forrását éppen ebben az egyensúlyhiányban látom.</p>
+<p>A gyártók és szolgáltatók felelőssége a megfelelő minőségű és biztonságú termékek létrehozása. A felhasználók felelőssége pedig az általuk alkalmazott eszközök és szolgáltatások megfelelő megismerése.</p>
+<p>A két felelősség nem helyettesíti egymást.</p>
+<h3>11. A digitális bűnözés gazdasági és társadalmi következményei</h3>
+<p>A digitális világ biztonságáról alkotott képünket jelentősen befolyásolhatja, hogy milyen eseményekről és milyen gyakorisággal értesülünk.</p>
+<p>A jövőbeli technológiai lehetőségek vizsgálata mellett ezért érdemes figyelmet fordítanunk azokra a veszteségekre is, amelyek már napjainkban bekövetkeznek.</p>
+<p>Az amerikai Szövetségi Nyomozó Iroda, az FBI internetes bűncselekményekkel foglalkozó központjának 2025. évi jelentése szerint a digitális technológiák segítségével elkövetett csalásokhoz kapcsolódó bejelentett veszteség megközelítette a 17,7 milliárd amerikai dollárt.</p>
+<p>A személyes adatok biztonságának sérüléséhez kapcsolódó veszteség meghaladta az 1,3 milliárd dollárt.</p>
+<p>A mesterséges intelligenciával összefüggésbe hozott bűncselekményekhez kapcsolódó bejelentett veszteség megközelítette a 900 millió dollárt.</p><p>Az AI-val (mesterséges intelligenciával) összefüggő bejelentések több bűncselekménytípushoz is tartozhatnak, ezért az összegek nem adhatók automatikusan össze. <a href="#forras-9">[9]</a></p>
+<p>Ezeknek az adatoknak az értelmezésekor figyelembe kell vennünk, hogy bejelentett eseményekről van szó. A tényleges veszteségek eltérhetnek a nyilvántartásokban szereplő összegektől.</p>
+<p>Nem minden áldozat tesz bejelentést. Egyesek nem ismerik fel időben a történteket, mások szégyenérzetből vagy a következményektől tartva nem fordulnak a hatóságokhoz.</p>
+<p>A statisztikai adatok ráadásul elsősorban azokat a veszteségeket képesek bemutatni, amelyek pénzben kifejezhetők.</p>
+<p>Hogyan határozható meg azonban egy ember elveszített magánéletének értéke?</p>
+<p>Milyen pénzügyi mérőszámmal fejezhető ki az a bizonytalanság, amelyet egy személyazonosság-lopás áldozata éveken keresztül átélhet?</p>
+<p>Mekkora veszteséget jelent egy család számára, ha egészségügyi, pénzügyi vagy más érzékeny információi illetéktelen személyekhez kerülnek?</p>
+<p>Ezekre a kérdésekre nem minden esetben adható számszerű válasz.</p>
+<p>A digitális biztonság társadalmi jelentősége ezért jóval túlmutat a közvetlenül kimutatható pénzügyi veszteségeken.</p>
+<figure id="fig-08"><svg aria-label="Bejelentett veszteségek (millió USD)" role="img" viewbox="0 0 640 290" xmlns="http://www.w3.org/2000/svg"><text fill="#20384b" font-size="16" x="12" y="27">Személyes adatok sérülése – 2025 · 1314,9</text><rect fill="#607e92" height="23" rx="3" width="610.0" x="12" y="35"></rect><text fill="#20384b" font-size="16" x="12" y="92">Személyazonosság-lopás – 2025 · 185,8</text><rect fill="#607e92" height="23" rx="3" width="86.2" x="12" y="100"></rect><text fill="#20384b" font-size="16" x="12" y="157">Adathalászat / megszemélyesítés – 2025 · 215,8</text><rect fill="#607e92" height="23" rx="3" width="100.1" x="12" y="165"></rect><text fill="#20384b" font-size="16" x="12" y="222">Hatóságok megszemélyesítése – 2025 · 797,9</text><rect fill="#607e92" height="23" rx="3" width="370.2" x="12" y="230"></rect></svg><figcaption><b>FIG-08 · Bejelentett veszteségek (millió USD)</b><br/>FBI IC3, 2025. évi jelentés, 8. oldal <a href="#forras-9">[9]</a>. Bejelentett veszteségek, nem teljes társadalmi kár.</figcaption></figure><h3>12. Amikor a támadás célpontja maga az ember</h3>
+<p>A digitális biztonságról szóló hírekben gyakran a számítógépek, informatikai hálózatok és matematikai biztonsági eljárások sebezhetőségéről hallunk.</p>
+<p>Számos visszaélés során azonban nem ezek jelentik a támadás elsődleges célpontját.</p>
+<p>A támadás célpontja maga az ember.</p>
+<p>A megtévesztésen alapuló információszerzést az informatikai szakirodalom social engineeringnek nevezi. Magyarul emberi manipuláción alapuló megtévesztésként írhatjuk le.</p>
+<p>Lényege, hogy az elkövető nem feltétlenül egy informatikai rendszer technológiai védelmét próbálja áttörni, hanem olyan helyzetet teremt, amelyben az érintett személy maga biztosítja számára a hozzáféréshez szükséges információkat.</p>
+<p>A támadó például banki alkalmazottnak, hatósági személynek, informatikai szakembernek vagy családtagnak adhatja ki magát.</p>
+<p>A mesterséges intelligencia fejlődésével ezek a megtévesztési lehetőségek újabb eszközökkel egészültek ki.</p>
+<p>Ma már technológiai eszközökkel olyan hang- és videófelvételek is előállíthatók, amelyek egy valós személy megjelenését vagy hangját utánozzák.</p>
+<p>Az ilyen mesterségesen létrehozott vagy módosított tartalmakat deepfake-nek nevezzük.</p>
+<p>A technológia fejlődésével ezért fokozatosan megváltozik az is, hogy mit tekinthetünk egy személyazonosság hiteles bizonyítékának.</p>
+<p>Korábban természetesnek tartottuk, hogy egy családtag hangjának felismerése megfelelő bizonyíték arra, hogy valóban vele beszélünk.</p>
+<p>A digitális technológia fejlődése ezt a feltételezést is megkérdőjelezheti.</p>
+<p>Egy jól működő titkosítási rendszer sem képes minden esetben megakadályozni, hogy a felhasználó megtévesztés hatására saját maga engedélyezzen egy pénzügyi tranzakciót.</p>
+<p>Ez ismét arra az összefüggésre irányítja figyelmünket, hogy a technológiai biztonság és a felhasználói ismeretek nem választhatók el egymástól.</p>
+<h3>13. Amikor a technológia fejlődése megváltoztatja a bűnözés gazdaságtanát</h3>
+<p>A mesterséges intelligencia egyik fontos gazdasági tulajdonsága, hogy bizonyos feladatok elvégzésének idő- és költségigényét jelentősen csökkentheti.</p>
+<p>Ez a tulajdonság azonban nem kizárólag a jogszerű gazdasági tevékenységekre érvényes.</p>
+<p>Korábban egy személyre szabott megtévesztő üzenet elkészítése időt és emberi munkát igényelt.</p>
+<p>A mesterséges intelligencia segítségével ilyen tartalmak nagyobb mennyiségben, több nyelven és különböző célcsoportokhoz igazítva is előállíthatók.</p>
+<p>A technológia ezáltal a bűnözés költségszerkezetét is megváltoztathatja.</p>
+<p>Ha egy visszaélési kísérlet költsége csökken, az elkövető ugyanannyi erőforrás felhasználásával több személyt érhet el.</p>
+<p>Még akkor is növekedhet a visszaélések száma, ha az egyes próbálkozások sikerességének valószínűsége nem változik.</p>
+<p>Ezzel párhuzamosan azonban a védekezés gazdasági és technológiai feltételei is fejlődnek.</p>
+<p>A mesterséges intelligencia alkalmazható szokatlan pénzügyi tranzakciók felismerésére, megtévesztő üzenetek azonosítására és informatikai biztonsági események gyorsabb észlelésére is.</p>
+<p>Ugyanaz a technológia tehát mind a támadás, mind a védekezés hatékonyságát növelheti.</p>
+<p>A kérdés nem egyszerűen az, hogy milyen fejlett technológiával rendelkezünk, hanem az is, hogy milyen célokra alkalmazzuk, és milyen gyorsan sajátítjuk el a biztonságos használatához szükséges ismereteket.</p>
+<h3>14. A jelenlegi és a jövőbeli kockázatok értelmezése</h3>
+<p>Amikor a kvantumszámítógépek jövőbeli biztonsági következményeiről olvasunk, érdemes azokat a jelenlegi digitális környezet tényleges problémáival együtt vizsgálnunk.</p>
+<p>Nem azért, hogy az egyik kockázat jelentőségét a másik rovására csökkentsük.</p>
+<p>Azért, hogy megfelelő összefüggésben értelmezzük őket.</p>
+<p>A jövőbeli kvantumtechnológiai támadások lehetősége indokolttá teszi a kriptográfiai rendszerek fejlesztését.</p>
+<p>A jelenlegi informatikai visszaélések pedig azt mutatják, hogy a biztonsági ismeretek, a termékminőség és a felhasználói tudatosság fejlesztése már ma is szükséges.</p>
+<p>A digitális társadalom biztonságát nem lehet kizárólag a jövő technológiáinak függvényében értékelni.</p>
+<p>A jelenlegi hiányosságok megszüntetése legalább olyan fontos feladat, mint a jövőbeli kihívásokra történő felkészülés.</p>
+<h3>15. Amikor a digitális biztonság az emberi élet biztonságát is meghatározza</h3>
+<p>Az egészségügyi rendszerek digitalizációja az elmúlt évtizedek egyik jelentős technológiai és társadalmi eredménye.</p>
+<p>Az orvosok gyorsabban férhetnek hozzá a betegek korábbi vizsgálati eredményeihez, a gyógyszerekkel kapcsolatos információkhoz és más egészségügyi dokumentumokhoz.</p>
+<p>A különböző intézmények közötti információáramlás javíthatja az ellátás hatékonyságát, csökkentheti a szükségtelen vizsgálatok számát, és hozzájárulhat a pontosabb diagnózisok felállításához.</p>
+<p>A technológiai fejlődés azonban új függőségi viszonyokat is létrehozott.</p>
+<p>Egy korszerű egészségügyi intézmény működése ma már jelentős mértékben függ informatikai rendszereinek megbízhatóságától.</p>
+<p>Mi történik akkor, ha ezek a rendszerek átmenetileg elérhetetlenné válnak?</p>
+<p>Mi történik, ha az orvos nem fér hozzá a beteg gyógyszerérzékenységére vonatkozó információkhoz?</p>
+<p>Mi történik, ha egy sürgős beavatkozás előtt nem érhetők el a korábbi vizsgálatok eredményei?</p>
+<p>És milyen következményekkel járhat, ha egy egészségügyi nyilvántartásban szereplő információt illetéktelen személy módosít?</p>
+<p>Ezekben az esetekben már nem egyszerűen az információk bizalmas kezeléséről beszélünk.</p>
+<p>Az információk pontossága és hozzáférhetősége közvetlenül is befolyásolhatja az emberi élet biztonságát.</p>
+<h3>16. Az egészségügyi információk különleges értéke</h3>
+<p>Az amerikai egészségügyi minisztérium hivatalos nyilvántartásában 2026 őszén több olyan informatikai biztonsági incidens jelent meg, amelyek egyenként több százezer, illetve egy esetben több mint egymillió személyt érintettek.</p>
+<p>A tanulmányban bemutatott hat kiválasztott bejelentésben szereplő érintettségi adatok összege meghaladja a hárommilliót.</p><p>A hat bejelentés összesített érintettsége 3 370 041; ugyanaz a személy több bejelentésben is szerepelhet. A bejelentés dátuma nem feltétlenül a támadás dátuma. <a href="#forras-10">[10]</a></p>
+<p>Ezek az események nem jövőbeli technológiai lehetőségekre vonatkozó számítások, hanem ténylegesen bejelentett biztonsági incidensek.</p>
+<p>Az egyes esetek pontos körülményei és következményei ugyanakkor eltérőek lehetnek.</p>
+<p>Az egészségügyi információk különleges helyet foglalnak el a személyes adatok között.</p>
+<p>Egy ember egészségügyi dokumentációja olyan információkat tartalmazhat, amelyek egész életére vonatkoznak.</p>
+<p>Korábbi betegségek, műtétek, gyógyszeres kezelések, genetikai tulajdonságok és családi egészségügyi előzmények egyaránt szerepelhetnek bennük.</p>
+<p>Ezeknek az információknak az illetéktelen felhasználása nemcsak pénzügyi visszaélésekhez vezethet.</p>
+<p>Alkalmas lehet az érintett személy megtévesztésére, zsarolására, hátrányos megkülönböztetésére vagy magánéletének megsértésére is.</p>
+<p>Egy elveszített bankkártyát letilthatunk.</p>
+<p>Egy illetéktelenek által megismert egészségügyi előzményt azonban nem tudunk megváltoztatni.</p>
+<p>Az egészségügyi információk védelmének jelentőségét ezért nem lehet kizárólag azok közvetlen pénzügyi értéke alapján megítélni.</p>
+<figure id="fig-09"><svg aria-label="Bejelentett érintettség (személy)" role="img" viewbox="0 0 640 420" xmlns="http://www.w3.org/2000/svg"><text fill="#20384b" font-size="16" x="12" y="27">Central Ohio · 1 351 650</text><rect fill="#607e92" height="23" rx="3" width="610.0" x="12" y="35"></rect><text fill="#20384b" font-size="16" x="12" y="92">Paradigm · 970403</text><rect fill="#607e92" height="23" rx="3" width="437.9" x="12" y="100"></rect><text fill="#20384b" font-size="16" x="12" y="157">Call-on-Doc · 648535</text><rect fill="#607e92" height="23" rx="3" width="292.7" x="12" y="165"></rect><text fill="#20384b" font-size="16" x="12" y="222">Valley Health Team · 178202</text><rect fill="#607e92" height="23" rx="3" width="80.4" x="12" y="230"></rect><text fill="#20384b" font-size="16" x="12" y="287">Clover · 138677</text><rect fill="#607e92" height="23" rx="3" width="62.6" x="12" y="295"></rect><text fill="#20384b" font-size="16" x="12" y="352">Minnesota Epilepsy · 82574</text><rect fill="#607e92" height="23" rx="3" width="37.3" x="12" y="360"></rect></svg><figcaption><b>FIG-09 · Bejelentett érintettség (személy)</b><br/>HHS incidensnyilvántartás, 2026. szeptember–októberi bejelentések <a href="#forras-10">[10]</a>. Átfedés lehetséges.</figcaption></figure><h3>17. A zsarolóprogramok működése és gazdasági következményei</h3>
+<p>Az egészségügyi intézmények elleni informatikai támadások egyik ismert formája a zsarolóprogramok alkalmazása.</p>
+<p>Az angol ransomware kifejezés olyan rosszindulatú számítógépes programot jelöl, amely rendszerint hozzáférhetetlenné teszi az érintett információkat vagy informatikai rendszereket, majd az elkövetők pénzt követelnek azok helyreállításáért.</p>
+<p>Egyes esetekben az információkat előzetesen le is másolják, és azok nyilvánosságra hozatalával fenyegetik az érintett intézményt.</p>
+<p>Az egészségügyi szolgáltatók esetében különösen súlyos helyzet alakulhat ki, mivel az informatikai rendszerek hosszabb ideig tartó működésképtelensége az ellátás folyamatosságát is veszélyeztetheti.</p>
+<p>Egy kereskedelmi vállalkozás informatikai rendszerének leállása bevételkiesést okozhat.</p>
+<p>Egy egészségügyi intézmény esetében azonban az időveszteség emberi életeket is érinthet.</p>
+<p>Ez a körülmény a támadók gazdasági ösztönzőit is befolyásolhatja.</p>
+<p>Az elkövetők arra számíthatnak, hogy egy olyan intézmény, amelynek működését sürgősen helyre kell állítania, nagyobb nyomás alatt kénytelen döntéseket hozni.</p>
+<p>A digitális bűnözés gazdaságtanának megértéséhez ezért nem elegendő kizárólag az eltulajdonított információk értékét vizsgálnunk.</p>
+<p>Figyelembe kell vennünk azt is, hogy mekkora gazdasági és társadalmi veszteséget okozhat egy szolgáltatás elérhetetlenné válása.</p>
+<h3>18. Egy dokumentált eset: Electrostim Medical Services</h3>
+<p>Az amerikai egészségügyi minisztérium 2026. december 3-án hozta nyilvánosságra az Electrostim Medical Services egészségügyi eszközökkel foglalkozó vállalkozással kapcsolatos adatbiztonsági vizsgálatának egyezséggel történő lezárását.</p><p>Forrás: <a href="#forras-15">[15]</a>.</p>
+<p>Az eredeti informatikai támadást 2023 májusában észlelték.</p>
+<p>A hatósági dokumentáció szerint az incidens során 542 990 személy egészségügyi és egyéb személyes információi válhattak illetéktelenül hozzáférhetővé.</p>
+<p>Az érintett adatok között nevek, lakcímek, diagnózisok és gyógyszeres kezelésekre vonatkozó információk is szerepelhettek.</p>
+<p>A vállalkozás 100 000 amerikai dollárt fizetett az OCR hatóságnak, és egy kétéves biztonsági intézkedési program végrehajtását vállalta.</p>
+<p>A történet egyik fontos tanulsága az időtényező.</p>
+<p>Az eredeti esemény és a hatósági egyezség nyilvánosságra hozatala között több mint három év telt el.</p>
+<p>A digitális biztonsági incidensek következményei tehát nem feltétlenül korlátozódnak arra az időszakra, amelyben maga a támadás bekövetkezett.</p>
+<p>A hatósági vizsgálatok, a jogi eljárások, a biztonsági rendszerek átalakítása és az érintettek információinak védelme hosszabb időn keresztül is feladatot jelenthet.</p>
+<h3>19. A biztonság gazdaságtana</h3>
+<p>Egy vállalkozás működésében a bevételek, a költségek és a beruházások közötti egyensúly megteremtése alapvető gazdasági feladat.</p>
+<p>Az informatikai biztonságra fordított kiadások azonban sajátos helyet foglalnak el ebben a rendszerben.</p>
+<p>Egy új termék vagy szolgáltatás fejlesztésének eredménye gyakran közvetlenül megjelenik a bevételekben.</p>
+<p>Egy biztonsági beruházás eredménye ezzel szemben sok esetben éppen az, hogy valami nem történik meg.</p>
+<p>Nem következik be adatvesztés.</p>
+<p>Nem áll le a szolgáltatás.</p>
+<p>Nem kerül sor jogosulatlan pénzügyi tranzakcióra.</p>
+<p>Nem sérül az intézmény iránti bizalom.</p>
+<p>Az elkerült veszteséget azonban nehezebb kimutatni, mint egy új termék értékesítéséből származó bevételt.</p>
+<p>Ez hozzájárulhat ahhoz, hogy egyes vállalkozások a biztonsági beruházásokat rövid távon kevésbé sürgős feladatként kezeljék.</p>
+<p>Közgazdasági szempontból ugyanakkor a biztonsági hiányosságok következményei nem feltétlenül annál a vállalkozásnál jelentkeznek teljes egészében, amely a beruházásról döntött.</p>
+<p>Az egészségügyi adatokat kezelő intézmény biztonsági hiányosságainak következményeit részben a betegek, családtagjaik, más egészségügyi szolgáltatók és végső soron a társadalom is viselheti.</p>
+<p>A közgazdaságtan az ilyen jelenséget negatív externáliának nevezi.</p>
+<p>Ez olyan külső gazdasági hatást jelent, amelynek költségei részben olyan személyeknél vagy szervezeteknél jelentkeznek, akik az eredeti gazdasági döntés meghozatalában nem vettek részt.</p>
+<p>A digitális biztonság ezért nem minden esetben kezelhető kizárólag az adott vállalkozás belső gazdasági kérdéseként.</p>
+<figure id="fig-10"><svg aria-label="Társadalmi költségek" role="img" viewbox="0 0 640 246" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Intézményi biztonsági hiányosság</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Szolgáltatási zavar vagy adatvesztés</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Költség: intézmény, beteg, család, társadalom</text></svg><figcaption><b>FIG-10 · Társadalmi költségek</b><br/>Saját szemléltető modell.</figcaption></figure><h3>20. A technológiai fejlődés másik oldala</h3>
+<p>Az Európai Unió Kiberbiztonsági Ügynöksége, az ENISA, az egészségügyi intézmények számára külön biztonsági útmutatót dolgozott ki. <a href="#forras-26">[26]</a></p>
+<p>Az ajánlások jelentős része nem rendkívül fejlett vagy megfizethetetlen technológiák alkalmazására épül.</p>
+<p>A rendszerek rendszeres frissítése, a biztonsági másolatok megfelelő kezelése, a hozzáférések többlépcsős ellenőrzése és az alkalmazottak képzése egyaránt hozzájárulhat a jelenlegi kockázatok csökkentéséhez.</p>
+<p>A digitális biztonság fejlesztése tehát nem minden esetben igényli a következő technológiai forradalom megvárását.</p>
+<p>Sok esetben már rendelkezésünkre állnak azok az ismeretek és eszközök, amelyekkel a jelenlegi hiányosságok jelentős része mérsékelhető.</p>
+<p>A kérdés az, hogy megfelelő figyelmet, időt és gazdasági erőforrásokat fordítunk-e alkalmazásukra.</p>
+<p>A technológia fejlődésének sebessége önmagában nem határozza meg a társadalom biztonságának szintjét.</p>
+<p>Legalább ilyen fontos az intézmények felelősségvállalása, a felhasználók ismereteinek fejlődése és a már rendelkezésre álló biztonsági megoldások következetes alkalmazása.</p>
+<h3>21. Amikor a digitális vagyon kerül illetéktelen kezekbe</h3>
+<p>A kriptoeszközökkel összefüggő informatikai támadások az elmúlt években jelentős figyelmet kaptak.</p>
+<p>Egy-egy nagyobb biztonsági incidens során akár több milliárd dollár értékű digitális vagyon is illetéktelen személyek rendelkezése alá kerülhet.</p>
+<p>A híradásokban ilyenkor gyakran találkozhatunk azzal a megfogalmazással, hogy feltörték valamelyik kriptotőzsdét, vagy eltulajdonítottak jelentős mennyiségű kriptoeszközt.</p>
+<p>Az események megfelelő értelmezéséhez azonban meg kell értenünk, hogy pontosan melyik rendszer biztonsága sérült.</p>
+<p>Egy kriptoeszköz-szolgáltató működéséhez számos olyan technológiai összetevő szükséges, amely a hagyományos pénzügyi szolgáltatóknál is megtalálható.</p>
+<p>Szerverek, adatbázisok, felhasználói fiókok, alkalmazotti hozzáférések, külső informatikai szolgáltatások és tranzakciókat jóváhagyó rendszerek egyaránt részét képezhetik működésének.</p>
+<p>Ezek bármelyikének biztonsági hiányossága jelentős következményekkel járhat.</p>
+<p>A blokklánc kriptográfiai biztonsága tehát csak egy része annak a teljes technológiai környezetnek, amelyben a digitális vagyont kezeljük.</p>
+<h3>22. Egy történeti példa: a Bybit elleni támadás</h3>
+<p>2025. február 21-én a Bybit kriptoeszköz-tőzsdét olyan informatikai támadás érte, amelynek során megközelítőleg 1,5 milliárd amerikai dollár értékű digitális eszköz került illetéktelenek rendelkezése alá. [<a href="#forras-11">11</a>]</p>
+<p>Az FBI 2025. február 26-án nyilvánosságra hozott közleményében észak-koreai elkövetőkhöz kapcsolta az eseményt.</p>
+<p>A későbbi vizsgálatok a tranzakciók jóváhagyásához használt külső informatikai környezet biztonsági sérülésére is rámutattak. <a href="#forras-27">[27]</a></p>
+<p>Az eset egyik legfontosabb tanulsága, hogy a tranzakciót jóváhagyó személyek számára megjelenített információk és a ténylegesen végrehajtott művelet között eltérés alakulhat ki.</p>
+<p>A felhasználó azt hiheti, hogy egy meghatározott műveletet engedélyez, miközben az informatikai rendszer más műveletet továbbít végrehajtásra.</p>
+<p>A matematikailag érvényes digitális aláírás ebben az esetben nem feltétlenül jelenti azt, hogy az aláíró személy valódi szándékának megfelelő tranzakció történt.</p>
+<p>A támadás nem az Ethereum alapjául szolgáló kriptográfiai eljárás matematikai feltörésével valósult meg.</p>
+<p>A probléma a digitális vagyon kezeléséhez és a tranzakciók engedélyezéséhez alkalmazott technológiai környezetben jelentkezett.</p>
+<h3>23. A Binance elleni 2026. októberi támadás</h3>
+<p>2026. október 29-én a Binance kriptoeszköz-tőzsdét jelentős informatikai támadás érte. [<a href="#forras-12">12</a>, <a href="#forras-13">13</a>]</p>
+<p>A Chainalysis blokkláncelemző vállalkozás megközelítőleg 6,4 milliárd amerikai dollárra becsülte a jogosulatlanul átutalt digitális eszközök értékét.</p>
+<p>Az amerikai igazságügyi minisztérium november 23-i bírósági beadványa hozzávetőleg hatmilliárd dollárnyi jogosulatlan átutalásról számolt be. A beadvány vizsgálati megállapításokat tartalmaz, nem jogerős ítéletet. <a href="#forras-29">[29]</a></p>
+<p>A két becslés közötti különbség miatt indokolt az összegeket megközelítő értékként kezelni.</p>
+<p>A vizsgálati dokumentum szerint a támadás feltételezett kiindulópontja egy alkalmazott informatikai eszközének kompromittálása volt.</p>
+<p>A kompromittálás kifejezés ebben az összefüggésben azt jelenti, hogy egy eszköz vagy informatikai rendszer feletti ellenőrzés részben vagy egészben illetéktelen személyhez kerül.</p>
+<p>A támadás hátterében a vizsgálat szerint megtévesztés és rosszindulatú számítógépes program alkalmazása állhatott.</p>
+<p>Az eset ismét rámutat arra, hogy egy rendkívül fejlett pénzügyi infrastruktúra biztonsága is függhet a rendszerhez hozzáférő emberek és eszközök biztonságától.</p>
+<p>A támadáshoz a rendelkezésre álló információk szerint nem volt szükség kvantumszámítógépre.</p>
+<figure id="fig-11"><svg aria-label="Jelentett eltulajdonított vagyon (millió USD)" role="img" viewbox="0 0 640 290" xmlns="http://www.w3.org/2000/svg"><text fill="#20384b" font-size="16" x="12" y="27">Bybit 2025 · 1500</text><rect fill="#607e92" height="23" rx="3" width="143.0" x="12" y="35"></rect><text fill="#20384b" font-size="16" x="12" y="92">Bitget 2026 · 387</text><rect fill="#607e92" height="23" rx="3" width="36.9" x="12" y="100"></rect><text fill="#20384b" font-size="16" x="12" y="157">Binance 2026 · 6400</text><rect fill="#607e92" height="23" rx="3" width="610.0" x="12" y="165"></rect><text fill="#20384b" font-size="16" x="12" y="222">Mercado Bitcoin 2026 · 49</text><rect fill="#607e92" height="23" rx="3" width="4.7" x="12" y="230"></rect></svg><figcaption><b>FIG-11 · Jelentett eltulajdonított vagyon (millió USD)</b><br/>FBI <a href="#forras-11">[11]</a>, Chainalysis [<a href="#forras-12">12</a>, <a href="#forras-14">14</a>, <a href="#forras-16">16</a>]. Eltérő időpontokban közölt becslések; Bybit történeti összehasonlítás.</figcaption></figure><h3>24. A digitális vagyon nyomon követhetősége</h3>
+<p>A kriptoeszközök eltulajdonításával kapcsolatos eseményeknek van egy olyan sajátosságuk is, amelyről viszonylag ritkábban esik szó.</p>
+<p>Számos nyilvános blokkláncon a tranzakciók adatai bárki számára megtekinthetők.</p>
+<p>Ez nem jelenti azt, hogy minden tranzakció résztvevőjének személyazonossága automatikusan ismert.</p>
+<p>A digitális eszközök mozgása azonban bizonyos körülmények között hosszabb időn keresztül is nyomon követhető.</p>
+<p>A blokkláncelemzéssel foglalkozó vállalkozások különböző technológiai eszközök segítségével vizsgálják a tranzakciók közötti kapcsolatokat.</p>
+<p>Az ilyen vizsgálatok hozzájárulhatnak az eltulajdonított eszközök útvonalának feltérképezéséhez, az érintett szolgáltatók azonosításához és egyes esetekben a vagyon további mozgatásának megakadályozásához.</p>
+<p>A Binance elleni támadást követően a Chainalysis 2026. november 3-i adatai szerint megközelítőleg 2,8 milliárd dollár értékű eszközt sikerült befagyasztani.</p><p>A Chainalysis saját közlése szerint a Mercado Bitcoin november 2-i incidensénél a becsült 49 millió dollárnyi eltulajdonított eszközből közel 10 millió dollárnyit sikerült befagyasztani. Ezek időponthoz kötött, a vizsgálatban részt vevő vállalkozás által közölt adatok. <a href="#forras-14">[14]</a></p>
+<p>A befagyasztás ugyanakkor nem jelenti automatikusan a vagyon visszaszolgáltatását.</p>
+<p>A jogi eljárások, a tulajdonjog megállapítása és az eszközök tényleges visszajuttatása további feladatokat jelenthet.</p>
+<p>Fontos különbséget tennünk az egyes digitális eszközök között is.</p>
+<p>Bizonyos digitális tokenek kibocsátói technológiai jogosultsággal rendelkeznek ahhoz, hogy meghatározott címeken korlátozzák az eszközök mozgatását.</p>
+<p>A Bitcoin esetében nincs olyan központi kibocsátó, amely ugyanezzel a jogosultsággal rendelkezne.</p>
+<p>A nyomon követhetőség és a vagyon feletti rendelkezési lehetőség tehát két különböző fogalom.</p>
+<figure id="fig-12"><svg aria-label="Jelentett és befagyasztott vagyon (millió USD)" role="img" viewbox="0 0 640 290" xmlns="http://www.w3.org/2000/svg"><text fill="#20384b" font-size="16" x="12" y="27">Binance – jelentett · 6400</text><rect fill="#607e92" height="23" rx="3" width="610.0" x="12" y="35"></rect><text fill="#20384b" font-size="16" x="12" y="92">Binance – befagyasztott · 2800</text><rect fill="#607e92" height="23" rx="3" width="266.9" x="12" y="100"></rect><text fill="#20384b" font-size="16" x="12" y="157">Mercado Bitcoin – jelentett · 49</text><rect fill="#607e92" height="23" rx="3" width="4.7" x="12" y="165"></rect><text fill="#20384b" font-size="16" x="12" y="222">Mercado Bitcoin – befagyasztott · 10</text><rect fill="#607e92" height="23" rx="3" width="2.0" x="12" y="230"></rect></svg><figcaption><b>FIG-12 · Jelentett és befagyasztott vagyon (millió USD)</b><br/>Chainalysis [<a href="#forras-12">12</a>, <a href="#forras-14">14</a>], 2026. november 3-i, illetve november 2-i közlés. Befagyasztás nem azonos a visszaszolgáltatással.</figcaption></figure><h3>25. A mesterséges intelligencia a vagyonvédelem szolgálatában</h3>
+<p>A mesterséges intelligenciával kapcsolatban gyakran hallunk az új visszaélési lehetőségekről.</p>
+<p>Ugyanez a technológia azonban a digitális bűncselekmények felderítésében is alkalmazható.</p>
+<p>A Bitget kriptoeszköz-tőzsdét 2026 szeptemberében érintő támadás során a Chainalysis becslése szerint 387 millió dollár értékű digitális eszközt tulajdonítottak el.</p><p>Forrás: <a href="#forras-16">[16]</a>.</p>
+<p>A vállalkozás beszámolója szerint a vizsgálat során mesterséges intelligenciával támogatott eszközöket alkalmaztak a különböző blokkláncokon végrehajtott tranzakciók gyorsabb elemzésére.</p>
+<p>A technológia hozzájárulhatott olyan összefüggések felismeréséhez, amelyek hagyományos elemzési módszerekkel több időt és emberi munkát igényeltek volna.</p>
+<p>Ez a példa jól szemlélteti a technológiai fejlődés kettős természetét.</p>
+<p>A mesterséges intelligencia alkalmazása növelheti a támadások hatékonyságát, ugyanakkor a felderítés és a védekezés lehetőségeit is bővítheti.</p>
+<p>A biztonság jövőjét ezért nem lehet kizárólag a támadási technológiák fejlődéséből levezetni.</p>
+<h3>26. A digitális vagyon elvesztése és a személyes adatok eltulajdonítása</h3>
+<p>A kriptoeszközök eltulajdonítása egy magánszemély számára akár teljes életmunkájának pénzügyi eredményét is megsemmisítheti.</p>
+<p>Az ilyen veszteség gazdasági és emberi következményeit nem szabad alábecsülni.</p>
+<p>Ugyanakkor a személyes információk eltulajdonítása más természetű következményekkel is járhat.</p>
+<p>Egy ember egészségügyi előzményei, személyes kapcsolatai, lakóhelyére vonatkozó információi vagy személyazonosító adatai hosszú időn keresztül felhasználhatók különböző visszaélésekhez.</p>
+<p>Az eltulajdonított információ többször is értékesíthető, lemásolható és más információkkal összekapcsolható.</p>
+<p>A pénzügyi vagyon elvesztése és a személyes adatok feletti ellenőrzés elvesztése ezért nem minden esetben hasonlítható össze egyetlen pénzügyi mérőszám segítségével.</p>
+<p>Mindkét eset súlyos következményekkel járhat.</p>
+<p>Az egyik elsősorban az ember gazdasági lehetőségeit, a másik akár magánéletét, személyes szabadságát és fizikai biztonságát is érintheti.</p>
+<p>Bizonyos esetekben pedig ezek a következmények egymással összekapcsolódnak.</p>
+<h3>27. A személyes felelősség és az intézményi felelősség kapcsolata</h3>
+<p>A digitális vagyon kezelésének különböző formái eltérő felelősségi viszonyokat teremtenek.</p>
+<p>Ha vagyonunk kezelését egy szolgáltatóra bízzuk, annak technológiai és szervezeti biztonságától is függünk.</p>
+<p>Ha saját magunk kezeljük a digitális vagyonunkhoz tartozó privát kulcsokat, a rendelkezési lehetőség közvetlenebbül kerül a kezünkbe.</p>
+<p>Ezzel együtt a kulcsok biztonságos tárolásának és a tranzakciók megfelelő ellenőrzésének felelőssége is nagyobb mértékben ránk hárul.</p>
+<p>Egyik megoldás sem jelent önmagában teljes biztonságot.</p>
+<p>A különbség abban áll, hogy milyen kockázatokat vállalunk, milyen feladatokat ruházunk át másokra, és melyekért vállalunk közvetlen felelősséget.</p>
+<p>Az önálló döntéshozatalhoz ezért nem elegendő egy technológiai eszköz vagy szolgáltatás megvásárlása.</p>
+<p>Meg kell értenünk annak működését, korlátait és az alkalmazásával együtt járó felelősséget is.</p>
+<p>Az egyéni felelősség hangsúlyozása ugyanakkor nem mentesíti a szolgáltatókat saját szakmai, jogi és gazdasági kötelezettségeik alól.</p>
+<p>A digitális társadalom biztonsága az intézményi felelősségvállalás és az egyéni tudatosság együttes fejlődését igényli.</p>
+<h2 id="sec-5">IV. A személyes adatok értéke és az információs önrendelkezés</h2>
+<h3>1. Amikor valaki más éli a mi életünket</h3>
+<p>2013-ban mutatták be a Személyiségtolvaj (Identity Thief) című amerikai filmet, Jason Bateman és Melissa McCarthy főszereplésével.</p>
+<p>Bár a film vígjáték, olyan problémát dolgoz fel, amelynek a valós életben rendkívül súlyos következményei lehetnek.</p>
+<p>A történet főszereplője egy hétköznapi ember, aki azzal szembesül, hogy valaki más használja személyes adatait, pénzügyi lehetőségeit és nevét.</p>
+<p>Nem csupán pénzt veszít. Saját személyazonosságának hitelességét is kénytelen helyreállítani.</p>
+<p>A film egyik legfontosabb tanulsága, hogy a digitális világban egy ember személyazonossága bizonyos körülmények között az eredeti személy fizikai jelenléte nélkül is felhasználható.</p>
+<p>A visszaéléshez nem feltétlenül kell találkozni az áldozattal. Elegendő lehet a róla rendelkezésre álló információ.</p>
+<p>A személyazonosság-lopás olyan visszaélés, amelynek során valaki más személy azonosító adatait használja fel jogosulatlanul, például pénzügyi tranzakciókhoz, szerződések megkötéséhez vagy különböző szolgáltatások igénybevételéhez.</p>
+<p>Az áldozatnak esetenként azt kell bizonyítania, hogy nem ő követte el azokat a cselekményeket, amelyeket a rendelkezésre álló digitális nyilvántartások az ő személyéhez kapcsolnak.</p>
+<p>A digitális nyilvántartásokban szereplő információ és a fizikai valóság ilyen esetekben eltávolodhat egymástól.</p>
+<p>A személyazonosság védelme ezért legalább olyan fontos része a digitális biztonságnak, mint a pénzügyi vagyon védelme.</p>
+<h3>2. A digitális térben is nyomokat hagyunk</h3>
+<p>Korábbi előadásaimon gyakran használtam egy hétköznapi életből vett hasonlatot.</p>
+<p>A digitális térben való létezésünk sok tekintetben hasonlít a fizikai térben való életünkhöz.</p>
+<p>Ha étkezés után nem takarítjuk le az asztalt, nem mosogatunk el, és nem távolítjuk el a hulladékot, akkor idővel egyre több nyomot hagyunk magunk után.</p>
+<p>Az asztalon maradt morzsákból, az edényekből, az üres csomagolásokból és az ételmaradékokból következtetni lehet arra, hogy mit fogyasztottunk, milyen ételeket kedvelünk, hányan étkeztünk, és milyen szokásaink vannak.</p>
+<p>A digitális térben hasonló folyamat zajlik.</p>
+<p>Minden keresésünk, vásárlásunk, internetes látogatásunk, üzenetünk vagy helymeghatározással összefüggő tevékenységünk információkat hagyhat maga után.</p>
+<p>Ezek összességét digitális lábnyomnak nevezzük.</p>
+<p>Egyetlen információ önmagában gyakran jelentéktelennek tűnik. Sok különböző információ összekapcsolásával azonban részletes kép alakítható ki egy ember életéről.</p>
+<p>Megismerhetők fogyasztási szokásai, érdeklődési területei, napi rutinja, társadalmi kapcsolatai és bizonyos esetekben pénzügyi helyzete is.</p>
+<p>A mesterséges intelligencia fejlődésével az ilyen információk feldolgozása és összekapcsolása egyre hatékonyabbá válhat.</p>
+<p>A fizikai térben természetesnek tekintjük, hogy időnként rendet rakunk magunk körül.</p>
+<p>A digitális térben ugyanezt a tudatosságot még nem mindenki sajátította el.</p>
+<figure id="fig-13"><svg aria-label="Digitális lábnyom" role="img" viewbox="0 0 640 312" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Keresés, vásárlás, helyadat, üzenet</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Adatgyűjtés és összekapcsolás</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Digitális személyiségprofil</text><path d="M320 190 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="210"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="239">Jogos felhasználás vagy visszaélés</text></svg><figcaption><b>FIG-13 · Digitális lábnyom</b><br/>Saját szemléltető modell.</figcaption></figure><h3>3. Digitális higiénia – a mindennapi élet része</h3>
+<p>A digitális higiénia olyan rendszeresen alkalmazott szokások összessége, amelyek csökkentik a digitális eszközök és szolgáltatások használatából eredő biztonsági kockázatokat.</p>
+<p>Ide tartozik a szükségtelenné vált felhasználói fiókok megszüntetése, az alkalmazások hozzáférési jogosultságainak ellenőrzése, az eszközök rendszeres frissítése és a személyes információk tudatos megosztása.</p>
+<p>Ahogyan a fizikai környezetünk tisztán tartása sem egyszeri feladat, úgy a digitális környezetünk karbantartása is rendszeres figyelmet igényel.</p>
+<p>Van azonban egy lényeges különbség.</p>
+<p>A fizikai térben az asztal letakarításával a nyomok jelentős részét eltávolíthatjuk. A digitális térben egy korábban megosztott információ másolatai olyan rendszerekben is fennmaradhatnak, amelyek felett már nincs rendelkezési jogunk.</p>
+<p>Ezért az információ megosztása előtti mérlegelés sok esetben fontosabb, mint annak utólagos törlése.</p>
+<p>A digitális tudatosság nem az internet használatának elutasítását jelenti, hanem annak megértését, hogy digitális tevékenységeinknek következményei vannak.</p>
+<h3>4. Az információ mint gazdasági érték</h3>
+<p>A gazdaságtörténet különböző időszakaiban más és más erőforrások kerültek a gazdasági fejlődés középpontjába.</p>
+<p>A mezőgazdasági társadalmakban a termőföld, az ipari forradalom idején a gépek, a nyersanyagok és az energiaforrások játszottak meghatározó szerepet.</p>
+<p>A digitális gazdaságban ezek mellett egyre nagyobb jelentőségre tett szert az információ.</p>
+<p>Az információ azonban sajátos gazdasági erőforrás.</p>
+<p>Ha egy fizikai tárgyat átadunk valakinek, az rendszerint kikerül a birtokunkból. Ha egy információt továbbítunk, annak egy példánya továbbra is nálunk maradhat, miközben mások is rendelkezhetnek vele.</p>
+<p>Az információ többszörösen felhasználható, más információkkal összekapcsolható, feldolgozható és értékesíthető.</p>
+<p>Gazdasági értéke nem feltétlenül abból származik, amit önmagában tartalmaz, hanem abból is, hogy milyen következtetéseket lehet levonni belőle.</p>
+<p>Egy élelmiszerüzletben végrehajtott vásárlás önmagában viszonylag kevés információt árul el rólunk.</p>
+<p>Ha azonban valaki több éven keresztül ismeri vásárlásainkat, azok időpontját, helyszínét, összegét és a megvásárolt termékeket, már egészen részletes képet alkothat életvitelünkről.</p>
+<p>Ha ezeket az információkat más forrásokból származó adatokkal is összekapcsolja, olyan következtetésekre juthat, amelyekhez korábban személyes ismeretségre lett volna szüksége.</p>
+<p>Az információ gazdasági értékének egyik meghatározó eleme tehát az összekapcsolhatóság.</p>
+<h3>5. Ki és milyen célból gyűjt információkat rólunk?</h3>
+<p>Amikor egy internetes szolgáltatást ingyenesen veszünk igénybe, ritkán gondolkodunk el azon, hogy milyen gazdasági modell biztosítja a szolgáltatás fenntartását.</p>
+<p>Egy internetes kereső, közösségi oldal vagy mobiltelefonos alkalmazás működtetése jelentős költségekkel járhat.</p>
+<p>Szervereket kell üzemeltetni, programokat fejleszteni, alkalmazottakat foglalkoztatni és gondoskodni az infrastruktúra folyamatos működéséről.</p>
+<p>Egy vállalkozásnak mindehhez bevételre van szüksége.</p>
+<p>Számos digitális szolgáltatás esetében a bevétel jelentős része reklámtevékenységből származik. A reklám gazdasági értéke pedig növekedhet, ha a hirdető pontosabban tudja meghatározni, hogy mely fogyasztók érdeklődhetnek az általa kínált termék iránt.</p>
+<p>A személyes információk feldolgozása ezt a célt is szolgálhatja.</p>
+<p>Az adatokból kialakított felhasználói jellemzés, más néven profilalkotás, lehetővé teszi, hogy egy szolgáltató az embereket érdeklődési körük, fogyasztási szokásaik vagy feltételezett igényeik alapján különböző csoportokba sorolja.</p>
+<p>A profilalkotás nem feltétlenül jogellenes, és önmagában nem jelent visszaélést.</p>
+<p>Segítségével olyan szolgáltatások is létrehozhatók, amelyek jobban igazodnak a felhasználók igényeihez.</p>
+<p>A kérdés inkább az, hogy az érintett személy mennyire ismeri az adatgyűjtés célját, milyen mértékben rendelkezhet az adatai felett, és milyen következményekkel járhat számára azok felhasználása.</p>
+<p>A digitális gazdaság egyik sajátossága, hogy a szolgáltató gyakran lényegesen többet tud a felhasználóról, mint amennyit a felhasználó tud a szolgáltató adatkezelési tevékenységéről.</p>
+<p>A közgazdaságtan ezt információs aszimmetriának, vagyis az információk egyenlőtlen eloszlásának nevezi.</p>
+<h3>6. Az adatkereskedelem</h3>
+<p>A digitális gazdaságban olyan vállalkozások is működnek, amelyek különböző forrásokból származó információk összegyűjtésével, rendszerezésével és üzleti célú hasznosításával foglalkoznak.</p>
+<p>Ezeket a vállalkozásokat adatbrókereknek, magyarul adatközvetítőknek nevezzük.</p>
+<p>Tevékenységük során nyilvánosan hozzáférhető nyilvántartásokból, üzleti partnerektől és más jogszerű vagy esetenként vitatott adatforrásokból származó információkat dolgozhatnak fel.</p>
+<p>Az így létrehozott adatállományok különböző gazdasági célokat szolgálhatnak.</p>
+<p>Felhasználhatók piackutatásra, reklámtevékenységre, kockázatértékelésre vagy csalások felismerésére.</p>
+<p>Az adatkereskedelemnek ugyanakkor illegális formái is léteznek.</p>
+<p>Kibertámadások során megszerzett személyes információk, belépési adatok és pénzügyi azonosítók bűnözői piacokon is gazdát cserélhetnek.</p>
+<p>Egy adatvédelmi incidens következménye ezért nem feltétlenül ér véget azzal, hogy az érintett intézmény megszünteti a biztonsági hiányosságot.</p>
+<p>A korábban megszerzett információk továbbra is felhasználhatók maradhatnak.</p>
+<p>A digitális világban egy információ értékesítése nem feltétlenül egyszeri esemény. Ugyanazt az adatállományt több különböző személy vagy szervezet is megszerezheti.</p>
+<p>Ez alapvetően megkülönbözteti az információ eltulajdonítását a fizikai vagyontárgyak eltulajdonításától.</p><p>Kapcsolódó forrás: [<a href="#forras-19">19</a>].</p>
+<figure id="fig-14"><svg aria-label="Az információ gazdasági körforgása" role="img" viewbox="0 0 640 312" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Adat keletkezése</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Gyűjtés és elemzés</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Profil vagy adatállomány</text><path d="M320 190 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="210"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="239">Értékesítés és felhasználás</text></svg><figcaption><b>FIG-14 · Az információ gazdasági körforgása</b><br/>Saját szemléltető modell.</figcaption></figure><h3>7. A személyes adatok és az emberi szabadság kapcsolata</h3>
+<p>A személyes adatok jelentősége nem korlátozódik azok pénzügyi értékére.</p>
+<p>Ha valaki megfelelő mennyiségű információval rendelkezik rólunk, bizonyos mértékig előre jelezheti viselkedésünket, döntéseinket és várható reakcióinkat.</p>
+<p>Ez nem jelenti azt, hogy az emberi magatartás minden esetben pontosan kiszámítható.</p>
+<p>A rendelkezésre álló információk azonban lehetőséget teremthetnek arra, hogy egyes döntéseinket befolyásolják.</p>
+<p>A reklámtevékenység évszázadok óta erre törekszik. A digitális technológia újdonsága elsősorban abban rejlik, hogy a befolyásolás egyre pontosabban igazítható az egyén tulajdonságaihoz és élethelyzetéhez.</p>
+<p>Egy személyre szabott ajánlat lehet hasznos és időtakarékos.</p>
+<p>Ugyanez a technológia azonban alkalmazható megtévesztő ajánlatok, pénzügyi csalások vagy érzelmi nyomásgyakorlás céljából is.</p>
+<p>A különbséget nem önmagában a technológia, hanem annak alkalmazási célja és körülményei határozzák meg.</p>
+<p>Az emberi szabadság egyik alapvető feltétele, hogy döntéseinket lehetőség szerint megfelelő ismeretek birtokában, külső kényszertől és megtévesztéstől mentesen hozhassuk meg.</p>
+<p>Az információs önrendelkezés ezért nem egyszerűen adatvédelmi kérdés. Az egyéni szabadság egyik fontos összetevője.</p>
+<h3>8. Mit jelent az információs önrendelkezés?</h3>
+<p>Az információs önrendelkezés annak lehetőségét jelenti, hogy az ember megfelelő ismeretek birtokában dönthessen a rá vonatkozó személyes információk kezeléséről és felhasználásáról.</p>
+<p>Ez természetesen nem jelent korlátlan rendelkezési jogot minden olyan információ felett, amely valamilyen módon kapcsolatba hozható velünk.</p>
+<p>Az állami intézményeknek, egészségügyi szolgáltatóknak és pénzügyi szervezeteknek törvényben meghatározott adatkezelési kötelezettségeik is vannak.</p>
+<p>Az Európai Unió általános adatvédelmi rendelete, közismert angol rövidítésével a GDPR, többek között azt szabályozza, hogy milyen feltételek mellett kezelhetők a személyes adatok, és milyen jogok illetik meg az érintetteket.</p>
+<p>Bizonyos feltételek mellett lehetőségünk van tájékoztatást kérni a rólunk tárolt adatokról, kérni azok helyesbítését vagy törlését, illetve tiltakozni egyes adatkezelési tevékenységek ellen.</p>
+<p>Ezek a jogok azonban nem minden esetben korlátlanok.</p>
+<p>A személyes információk védelmének jogi szabályozása fontos társadalmi eredmény, de önmagában nem szünteti meg a digitális világ biztonsági kockázatait.</p>
+<p>Egy jogszabály meghatározhatja, hogy milyen módon kellene kezelni egy információt. Nem képes azonban minden esetben megakadályozni annak jogosulatlan megszerzését.</p>
+<p>Az információs önrendelkezés ezért a jogi védelem, a technológiai biztonság és a személyes tudatosság együttesére épül.</p><p>Kapcsolódó forrás: [<a href="#forras-18">18</a>].</p>
+<h3>9. A tulajdon és a rendelkezési lehetőség közötti különbség</h3>
+<p>A digitális gazdaság megértéséhez érdemes különbséget tenni a tulajdonjog és a tényleges rendelkezési lehetőség között.</p>
+<p>Egy bankszámlán elhelyezett pénz felett meghatározott jogi és szerződéses feltételek szerint rendelkezhetünk.</p>
+<p>A bankbetét azonban közgazdasági és jogi értelemben alapvetően a bankkal szembeni követelés.</p>
+<p>A bank biztosítja a számlavezetési és fizetési infrastruktúrát, amelynek segítségével a követelésünkhöz kapcsolódó fizetési műveleteket végrehajthatjuk.</p>
+<p>Ha ez az infrastruktúra átmenetileg nem működik, előfordulhat, hogy jogilag továbbra is rendelkezünk a követeléssel, de ténylegesen nem tudjuk igénybe venni a szolgáltatást.</p>
+<p>A Bitcoin saját kezelésű cryptotárcában történő tárolása ettől eltérő rendelkezési lehetőséget biztosít.</p>
+<p>Ebben az esetben a tranzakciók engedélyezéséhez szükséges titkos kulcsot maga a felhasználó kezeli.</p>
+<p>A közvetítő intézmény szerepe csökkenthető vagy bizonyos műveletek esetében teljesen kiküszöbölhető.</p>
+<p>Ezzel együtt azonban a kulcs biztonságos kezelésének felelőssége is közvetlenül a felhasználóra hárul.</p>
+<p>A két rendszer különböző lehetőségeket, kötelezettségeket és kockázatokat hordoz.</p>
+<p>A különbség megértése nélkül nehéz megfelelően értékelni a digitális vagyon biztonságának kérdését.</p>
+<hr/>
+<h2 id="sec-6">V. A Bitcoin biztonsága és alkalmazkodási lehetőségei</h2>
+<h3>1. Mit kell valójában megvédeni a Bitcoin esetében?</h3>
+<p>A Bitcoinról szóló beszélgetésekben gyakran hallhatjuk, hogy valaki Bitcoint tárol a telefonján, számítógépén vagy egy erre a célra kialakított fizikai eszközön.</p>
+<p>Ez a megfogalmazás a hétköznapi kommunikációban érthető, technológiai szempontból azonban pontosításra szorul.</p>
+<p>A bitcoinok valójában nem a telefonban vagy a cryptotárcában találhatók.</p>
+<p>A Bitcoin-hálózat egy közösen fenntartott nyilvántartást alkalmaz, amely a tranzakciókat tartalmazza; az aktuálisan elkölthető tranzakciós kimenetek halmazát a csomópontok ezekből állapítják meg.</p>
+<p>Ezt a nyilvántartást blokkláncnak nevezzük.</p>
+<p>A cryptotárca feladata többek között azoknak a titkos kulcsoknak a kezelése, amelyek segítségével a felhasználó engedélyezheti a hozzájuk tartozó bitcoinok továbbítását.</p>
+<p>A különbséget egy egyszerű példával szemléltethetjük.</p>
+<p>Egy ingatlan kulcsa nem maga az ingatlan. A kulcs azonban lehetővé teszi, hogy belépjünk az épületbe.</p>
+<p>A Bitcoin esetében a privát kulcs a digitális rendelkezés egyik alapvető eszköze.</p>
+<p>Ha valaki jogosulatlanul megszerzi ezt a kulcsot, bizonyos feltételek mellett olyan tranzakciót is létrehozhat, amelyet a hálózat érvényesnek fogad el.</p>
+<p>A Bitcoin-hálózat ugyanis matematikai szabályokat ellenőriz, nem pedig az aláíró személy polgári jogi személyazonosságát.</p>
+<p>A matematikailag érvényes rendelkezés és a jogszerű tulajdonosi rendelkezés ezért nem minden esetben azonos.</p><p>Kapcsolódó forrás: [<a href="#forras-20">20</a>].</p>
+<h3>2. A Bitcoin biztonságának különböző rétegei</h3>
+<p>A Bitcoin biztonságát nem egyetlen technológiai megoldás biztosítja.</p>
+<p>A rendszer több, egymással összefüggő, de eltérő feladatot ellátó biztonsági elemből áll.</p>
+<p>Az egyik ilyen elem a digitális aláírás.</p>
+<p>Ennek segítségével ellenőrizhető, hogy egy tranzakciót az adott elkölthető bitcoinok feletti rendelkezéshez szükséges kulcs birtokában engedélyeztek-e.</p>
+<p>Egy másik elem a kriptográfiai lenyomatképzés, amelyet az angol hash kifejezéssel is jelölünk.</p>
+<p>A hash-eljárás egy adott információból meghatározott hosszúságú digitális lenyomatot hoz létre.</p>
+<p>Ha az eredeti információ megváltozik, a hozzá tartozó lenyomat is szinte bizonyosan megváltozik.</p>
+<p>A Bitcoin többek között a SHA-256 elnevezésű lenyomatképző eljárást alkalmazza a blokkok összekapcsolásában és a bányászat során.</p>
+<p>A harmadik fontos elem a hálózat működési szabályainak közös ellenőrzése.</p>
+<p>A Bitcoin-hálózat teljes értékű csomópontjai, angolul full node-ok, önállóan ellenőrzik, hogy a tranzakciók és blokkok megfelelnek-e a rendszer szabályainak.</p>
+<p>A bányászok számítási munkával vesznek részt az új blokkok létrehozásában.</p>
+<p>Ezt a működési elvet Proof of Worknek, magyarul munkabizonyítéknak nevezzük.</p>
+<p>Amikor a kvantumszámítás Bitcoinra gyakorolt hatását vizsgáljuk, ezeket a biztonsági elemeket külön-külön kell értékelnünk.</p>
+<p>Egy digitális aláírási eljárás sebezhetővé válása nem jelenti automatikusan a teljes blokklánc működésének megszűnését.</p>
+<p>Ugyanakkor a digitális aláírások biztonságának elvesztése önmagában is rendkívül súlyos következményekkel járhat.</p>
+<figure id="fig-15"><svg aria-label="A digitális vagyon biztonsági rétegei" role="img" viewbox="0 0 640 378" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Felhasználó és eszköz</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Szolgáltató (ha van)</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Kulcskezelés és aláírás</text><path d="M320 190 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="210"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="239">Hálózat és konszenzus</text><path d="M320 256 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="276"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="305">Kriptográfiai alapok</text></svg><figcaption><b>FIG-15 · A digitális vagyon biztonsági rétegei</b><br/>Saját szemléltető modell.</figcaption></figure><h3>3. Melyik biztonsági elemet érintheti a kvantumszámítás?</h3>
+<p>A Bitcoin jelenleg két fő elliptikusgörbe-alapú digitális aláírási eljárást alkalmaz.</p>
+<p>Az egyik az ECDSA, a másik a Schnorr-aláírás.</p>
+<p>Mindkét eljárás egy secp256k1 elnevezésű matematikai görbéhez kapcsolódik.</p>
+<p>A matematikai háttér részletes ismerete nélkül is megérthető a probléma lényege.</p>
+<p>A jelenlegi biztonsági eljárások lehetővé teszik, hogy a titkos kulcsból nyilvános kulcsot hozzunk létre.</p>
+<p>A fordított művelet, vagyis a titkos kulcs meghatározása a nyilvános kulcs alapján, hagyományos számítógépekkel rendkívül nehéz feladat.</p>
+<p>Ezen a ponton válik jelentőssé a korábban bemutatott Shor-algoritmus.</p>
+<p>Egy megfelelő teljesítményű, hibajavításra képes kvantumszámítógép elméletileg olyan matematikai problémát is megoldhat, amelyre a Bitcoin jelenlegi digitális aláírásainak biztonsága épül.</p>
+<p>A SHA-256 lenyomatképző eljárás esetében azonban eltérő matematikai összefüggésekkel találkozunk.</p>
+<p>Az úgynevezett Grover-algoritmus bizonyos keresési feladatoknál négyzetgyökös gyorsulást biztosíthat. Ez más természetű előnyt jelent, mint a Shor-algoritmus alkalmazása a digitális aláírások matematikai hátterével szemben.</p>
+<p>Nem helyes tehát általánosságban azt állítani, hogy a kvantumszámítógép egyszerűen feltöri a Bitcoint.</p>
+<p>Pontosan meg kell határoznunk, hogy melyik biztonsági eljárásról, milyen támadási lehetőségről és milyen technológiai feltételekről beszélünk.</p><p>Kapcsolódó forrás: [<a href="#forras-22">22</a>].</p>
+<h3>4. Miért nem egyformán érintettek a bitcoinok?</h3>
+<p>A Bitcoin működésének egyik kevésbé ismert sajátossága, hogy a különböző időszakokban eltérő tranzakciós és tárolási megoldások jelentek meg.</p>
+<p>Egyes megoldások esetében a nyilvános kulcs már a blokkláncon is közvetlenül megismerhető. <a href="#forras-23">[23]</a></p>
+<p>Más esetekben kezdetben csak a nyilvános kulcshoz kapcsolódó kriptográfiai lenyomat jelenik meg, és maga a nyilvános kulcs rendszerint csak a bitcoinok továbbításakor válik láthatóvá.</p>
+<p>Ennek a különbségnek a kvantumtechnológiai biztonság szempontjából jelentősége lehet.</p>
+<p>Ha egy megfelelő teljesítményű kvantumszámítógép rendelkezésre állna, a már nyilvánosan hozzáférhető kulcsok esetében a támadónak nem feltétlenül kellene megvárnia egy új tranzakció létrehozását.</p>
+<p>Más esetekben a támadási lehetőség elsősorban akkor nyílhatna meg, amikor a tulajdonos elkölti a bitcoinjait, és a tranzakcióban megjelenik a nyilvános kulcs.</p>
+<p>A Bitcoin blokkjai átlagosan tízpercenként jönnek létre. Ez azonban átlagérték, nem garantált időtartam.</p>
+<p>Egy kellően gyors kvantumszámítási eljárás elméletileg lehetőséget teremthetne arra, hogy a nyilvános kulcs megjelenése és a tranzakció megerősítése közötti időszakban jogosulatlan rendelkezési kísérlet történjen.</p>
+<p>Ezzel magyarázható a közelmúltban megjelent, másodpercekben kifejezett kutatási eredmények jelentősége.</p>
+<p>A veszélyeztetettség mértéke azonban függ a tárolási megoldástól, a korábbi tranzakcióktól, a rendelkezésre álló számítási infrastruktúrától és a hálózat működési körülményeitől is.</p>
+<p>A különböző Bitcoin-címek biztonságát ezért nem lehet egyetlen általános kijelentéssel jellemezni.</p><p>Kapcsolódó forrás: [<a href="#forras-21">21</a>].</p>
+<figure id="fig-16"><svg aria-label="Nyilvános kulcs láthatósága" role="img" viewbox="0 0 640 246" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">P2PK és P2TR: kulcs látható</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">P2PKH / P2WPKH: általában költéskor látható</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Kulcsújrahasználat: korábbi felfedés lehetséges</text></svg><figcaption><b>FIG-16 · Nyilvános kulcs láthatósága</b><br/>Saját szemléltető modell.</figcaption></figure><h3>5. A hidegtárolás és a kvantumtechnológiai biztonság</h3>
+<p>A Bitcoin hosszú távú tárolására gyakran alkalmaznak úgynevezett hidegtárolókat.</p>
+<p>A hidegtárolás lényege, hogy a rendelkezéshez szükséges titkos kulcsot az internethez közvetlenül nem kapcsolódó környezetben kezelik.</p>
+<p>Ez jelentősen csökkentheti számos hagyományos informatikai támadás kockázatát.</p>
+<p>Nem szabad azonban összetévesztenünk a titkos kulcs fizikai és informatikai védelmét az alkalmazott matematikai eljárás biztonságával.</p>
+<p>Ha egy jövőbeli technológia lehetővé tenné a titkos kulcs meghatározását a nyilvános kulcs alapján, akkor a titkos kulcs internetkapcsolattól mentes tárolása önmagában nem akadályozná meg ezt a matematikai műveletet.</p>
+<p>A hidegtárolás tehát továbbra is fontos biztonsági megoldás lehet, de önmagában nem jelent kvantumtechnológiai ellenálló képességet.</p>
+<p>A két biztonsági kérdést külön kell kezelnünk.</p>
+<h3>6. Képes-e a Bitcoin alkalmazkodni?</h3>
+<p>A Bitcoin nem változatlan formában működik 2009 óta.</p>
+<p>A hálózat történetében több olyan fejlesztés történt, amely új technológiai lehetőségeket teremtett, javította a működés egyes tulajdonságait vagy módosította a tranzakciók kezelését.</p>
+<p>A Bitcoin nyílt forráskódú rendszer.</p>
+<p>Ez azt jelenti, hogy a működését meghatározó programkód nyilvánosan hozzáférhető, tanulmányozható és továbbfejleszthető.</p>
+<p>A fejlesztési javaslatok egyik ismert formája a Bitcoin Improvement Proposal, röviden BIP, magyarul Bitcoin-fejlesztési javaslat.</p>
+<p>Egy fejlesztési javaslat megjelenése azonban még nem jelenti annak elfogadását vagy tényleges bevezetését.</p>
+<p>A Bitcoin működési szabályainak módosítása összetett technológiai és közösségi folyamat.</p>
+<p>A fejlesztők, a hálózati csomópontok üzemeltetői, a bányászok, a szolgáltatók és a felhasználók eltérő szerepet töltenek be ebben a folyamatban.</p>
+<p>A kvantumszámításnak ellenálló digitális aláírások bevezetése ezért nem kizárólag matematikai vagy programozási kérdés.</p>
+<p>Vizsgálni kell az új aláírások méretét, ellenőrzési költségét, a hálózat terhelését, a korábbi tárolási megoldásokkal való együttműködést és a meglévő bitcoinok biztonságos áthelyezésének lehetőségét.</p>
+<p>A Bitcoin alkalmazkodási képessége létezik, de a sikeres alkalmazkodás nem tekinthető előre garantáltnak.</p>
+<figure id="fig-17"><svg aria-label="Lehetséges posztkvantum átállás" role="img" viewbox="0 0 640 312" xmlns="http://www.w3.org/2000/svg"><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="12"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="41">Kutatás és fejlesztési javaslat</text><path d="M320 58 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="78"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="107">Tesztelés és közösségi egyeztetés</text><path d="M320 124 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="144"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="173">Elfogadás és bevezetés (ha megvalósul)</text><path d="M320 190 v15 l-5 -6 m5 6 l5 -6" fill="none" stroke="#607e92"></path><rect fill="#e6edf2" height="46" rx="8" stroke="#9aafbd" width="580" x="30" y="210"></rect><text fill="#20384b" font-size="17" text-anchor="middle" x="320" y="239">Vagyon átmozgatása, örökölt címek kezelése</text></svg><figcaption><b>FIG-17 · Lehetséges posztkvantum átállás</b><br/>Saját szemléltető modell.</figcaption></figure><h3>7. Mi történhet a régen elveszített bitcoinokkal?</h3>
+<p>A Bitcoin történetének korai időszakában sok olyan felhasználó rendelkezett bitcoinnal, aki nem tulajdonított jelentős gazdasági értéket az eszköznek.</p>
+<p>Számítógépek kerültek selejtezésre, merevlemezek vesztek el, titkos kulcsok és biztonsági másolatok semmisültek meg.</p>
+<p>Az ilyen bitcoinok továbbra is szerepelhetnek a blokklánc nyilvántartásában, de a hozzájuk tartozó rendelkezési lehetőség elveszhetett.</p>
+<p>Fontos különbséget tenni a bizonyíthatóan elveszített és a hosszú ideje mozdulatlan bitcoinok között.</p>
+<p>Az, hogy egy Bitcoin-címhez kapcsolódó eszközöket tíz vagy tizenöt éve nem mozgatták meg, önmagában nem bizonyítja, hogy tulajdonosuk elveszítette a hozzáférést.</p>
+<p>A kvantumtechnológia fejlődése ugyanakkor sajátos gazdasági és jogi kérdést vet fel.</p>
+<p>Mi történne, ha egy korábban elveszített, de nyilvánosan hozzáférhető kulcshoz kapcsolódó bitcoin felett valaki új számítási technológia segítségével rendelkezési lehetőséget szerezne?</p>
+<p>A hálózat a jelenlegi szabályok szerint egy matematikailag érvényes tranzakciót elfogadhatna.</p>
+<p>Ettől azonban a rendelkezés jogszerűsége még nem válna automatikusan bizonyítottá.</p>
+<p>Gazdasági szempontból az ilyen bitcoinok ismét megjelenhetnének a ténylegesen mozgatható kínálatban.</p>
+<p>Ez nem jelentené a Bitcoin maximális kibocsátási mennyiségének növekedését. A már létező bitcoinok gazdasági forgalomba történő visszatéréséről lenne szó.</p>
+<p>Egy ilyen esemény hatással lehetne a piaci kínálatra, a tulajdonosi szerkezetre és a befektetők várakozásaira.</p>
+<p>A tényleges következmények azonban attól függnének, hogy mekkora mennyiség válna hozzáférhetővé, milyen időtávon, és milyen módon reagálna a Bitcoin-hálózat közössége.</p>
+<h3>8. A biztonság és a tulajdonjog közötti lehetséges konfliktus</h3>
+<p>Képzeljünk el egy olyan jövőbeli helyzetet, amelyben a Bitcoin új, kvantumszámítással szemben ellenálló aláírási megoldást vezet be.</p>
+<p>Az aktív felhasználók megfelelő átmeneti időszak alatt áthelyezhetnék bitcoinjaikat az új biztonsági feltételeknek megfelelő címekre.</p>
+<p>De mi történne azokkal, akik ezt nem teszik meg?</p>
+<p>Lehetnek közöttük olyan személyek, akik elveszítették hozzáférésüket. Mások hosszú távú megtakarításként kezelik bitcoinjaikat, vagy egyszerűen nem értesülnek időben a változásról.</p>
+<p>Felmerülhetne annak lehetősége is, hogy a hálózat bizonyos régi aláírási eljárások használatát korlátozza.</p>
+<p>Egy ilyen döntés csökkenthetné a jogosulatlan kvantumtechnológiai támadások lehetőségét, ugyanakkor jogszerű tulajdonosokat is megfoszthatna a rendelkezés lehetőségétől.</p>
+<p>Ha viszont a régi eljárások korlátlanul használhatók maradnának, az bizonyos körülmények között növelhetné a jogosulatlan hozzáférés kockázatát.</p>
+<p>A kérdés tehát túlmutat a technológián.</p>
+<p>Milyen feltételek mellett korlátozható a tulajdonosi rendelkezés a közösség biztonsága érdekében?</p>
+<p>Ki és milyen módon jogosult ilyen döntést meghozni egy központi irányítás nélküli rendszerben?</p>
+<p>Miként egyeztethető össze a technológiai alkalmazkodás a Bitcoin eredeti működési alapelveivel?</p>
+<p>Ezekre a kérdésekre nem elegendő kizárólag informatikai választ keresni.</p>
+<p>Közgazdasági, jogi, etikai és társadalmi szempontokat egyaránt figyelembe kell vennünk.</p>
+<p>A Bitcoin jövőbeli biztonságának egyik legfontosabb kérdése ezért nem pusztán az, hogy rendelkezésre áll-e majd megfelelő kriptográfiai védelem.</p>
+<p>Legalább ilyen jelentős, hogy milyen feltételek mellett és milyen következményekkel vezethető be ez a védelem.</p>
+<h3>9. Az árfolyam, az érték és a gazdasági érdekek</h3>
+<p>Amikor a Bitcoin árfolyama még 380 amerikai dollár körül mozgott, tájékoztató előadásaimon arról is beszéltem, hogy idővel akár több tízezer dolláros árfolyamot is elérhet.</p>
+<p>Ugyanakkor egy rendkívül jelentős árfolyamcsökkenés, szélsőséges esetben akár a nullához közeli piaci ár kialakulásának lehetőségét sem zártam ki.</p>
+<p>A gondolatmenetem középpontjában nem egy konkrét árfolyam előrejelzése állt.</p>
+<p>Sokkal inkább az a kérdés foglalkoztatott, hogy miként értékeli majd a piac ezt az új technológiát, és hogyan változnak meg az elfogadottságával párhuzamosan a hozzá kapcsolódó gazdasági érdekek.</p>
+<p>Egy eszköz piaci ára és annak hosszú távú gazdasági jelentősége nem feltétlenül azonos.</p>
+<p>Amennyiben egy technológia működőképes marad, és továbbra is létezik iránta tényleges kereslet, egy rendkívül alacsony árfolyam sem jelenti szükségszerűen annak végleges értéktelenségét.</p>
+<p>Ez természetesen nem garantálja az árfolyam későbbi helyreállását. A piac értékelése változhat, és a kereslet tartósan is megszűnhet.</p>
+<p>Már abban az időszakban is felvetettem annak lehetőségét, hogy a Bitcoin elterjedésével és gazdasági jelentőségének növekedésével különböző érdekcsoportok léphetnek fel a technológiával vagy annak birtokosaival szemben.</p>
+<p>A gazdasági történelem során az új technológiák, tulajdonformák és pénzügyi rendszerek megjelenése rendszeresen átrendezte a korábban kialakult érdekviszonyokat.</p>
+<p>Az ilyen változások egyes szereplők számára új lehetőségeket, mások számára meglévő gazdasági pozícióik gyengülését jelenthetik.</p>
+<p>Az érdekellentétek megjelenése ezért önmagában nem rendkívüli jelenség.</p>
+<p>Az azonban már külön vizsgálatot igényel, hogy egy adott esemény, szabályozási intézkedés vagy információs kampány mögött milyen konkrét érdekek állnak.</p>
+<p>A feltételezés nem helyettesítheti a bizonyítékot.</p>
+<p>A Bitcoin piacának értelmezésekor azt az egyszerű közgazdasági összefüggést sem szabad figyelmen kívül hagynunk, hogy minden ténylegesen végrehajtott piaci eladáshoz vásárlás is tartozik.</p>
+<p>Miközben valaki megválik a Bitcoinjától, valaki más megszerzi azt.</p>
+<p>Az árfolyam csökkenése ezért nemcsak a piaci értékelés változását jelentheti, hanem a tulajdonosi szerkezet átrendeződésével is együtt járhat.</p>
+<p>Hogy kik válnak meg eszközeiktől, kik szerzik meg azokat, milyen információk alapján döntenek, és milyen gazdasági célokat követnek, az már önálló közgazdasági vizsgálat tárgya.</p>
+<h2 id="sec-7">Az I. kötet összegzése</h2>
+<h3>A digitális biztonság mint ismeret és felelősség</h3>
+<p>A digitális technológia fejlődése az emberiség számára olyan lehetőségeket teremtett, amelyek néhány évtizeddel korábban még elképzelhetetlenek voltak.</p>
+<p>Az információhoz való hozzáférés, a kommunikáció, a pénzügyi tranzakciók lebonyolítása és az emberi kapcsolatok fenntartása egyaránt új lehetőségekkel gazdagodott.</p>
+<p>Ezzel párhuzamosan azonban új függőségi viszonyok és új felelősségi területek is kialakultak.</p>
+<p>A digitális világban egyre több olyan információ keletkezik rólunk, amelynek létezéséről esetenként magunk sem tudunk.</p>
+<p>Egyre több olyan szolgáltatást veszünk igénybe, amelynek működését nem ismerjük teljes egészében.</p>
+<p>És egyre több olyan döntést hozunk, amelynek hosszú távú következményeit nem feltétlenül tudjuk előre felmérni.</p>
+<p>A kvantumtechnológia fejlődése ennek a folyamatnak egy újabb állomása.</p>
+<p>Nem ez az első technológiai változás, amely megkérdőjelezi a korábban biztonságosnak tekintett megoldások alkalmazhatóságát, és minden valószínűség szerint nem is az utolsó.</p>
+<p>A történelem során az emberiség számos alkalommal szembesült azzal, hogy a technológiai fejlődés új lehetőségei egyúttal a korábbi ismeretek és biztonsági rendszerek felülvizsgálatát is szükségessé teszik.</p>
+<p>A digitális világban sincs ez másként.</p>
+<p>A Bitcoin, a hagyományos pénzügyi rendszerek, az állami nyilvántartások, az egészségügyi infrastruktúrák és a személyes kommunikációs eszközök biztonsága eltérő technológiai megoldásokra épülhet.</p>
+<p>Közös sajátosságuk azonban, hogy működésükben egyre jelentősebb szerepet játszik az információ védelme.</p>
+<p>A biztonság kérdése ezért nem szűkíthető le egyetlen technológiára, egyetlen pénzügyi eszközre vagy egyetlen jövőbeli támadási lehetőségre.</p>
+<p>Az első öt fejezetben bemutatott események arra is rámutatnak, hogy a jelenlegi digitális világ számos biztonsági problémájának kialakulásához nincs szükség kvantumszámítógépre.</p>
+<p>A nem megfelelően kialakított informatikai rendszerek, a hiányos biztonsági intézkedések, az emberi megtévesztés és a felhasználói ismeretek hiányosságai már napjainkban is jelentős gazdasági és társadalmi következményekkel járnak.</p>
+<p>Mindez természetesen nem csökkenti a kvantumtechnológiai kutatások jelentőségét.</p>
+<p>Éppen ellenkezőleg.</p>
+<p>Arra ösztönöz bennünket, hogy a jövőbeli kihívásokra való felkészülést ne válasszuk el a jelenlegi hiányosságok felismerésétől és megszüntetésétől.</p>
+<p>A technológiai fejlődés lehetőséget biztosít a biztonsági rendszerek fejlesztésére is.</p>
+<p>A rendelkezésünkre álló technológia azonban önmagában nem helyettesíti a tudást.</p>
+<p>Egy biztonsági eszköz megvásárlása nem azonos a biztonság megszerzésével.</p>
+<p>Egy szolgáltatás igénybevétele nem azonos annak megértésével.</p>
+<p>Egy információ elolvasása pedig nem feltétlenül jelenti annak helyes értelmezését.</p>
+<p>A digitális önrendelkezés egyik alapvető feltétele, hogy képesek legyünk különbséget tenni az ismeret, a feltételezés és a bizonyított tény között.</p>
+<p>Nem célom azt sugallni, hogy megfelelő ismeretek birtokában minden kockázat elkerülhető.</p>
+<p>Azt sem állítom, hogy az egyén képes lenne valamennyi külső körülményt ellenőrzése alatt tartani.</p>
+<p>Arra szeretnék rámutatni, hogy saját döntéseink megalapozottságáért, ismereteink fejlesztéséért és a rendelkezésünkre álló lehetőségek tudatos alkalmazásáért személyes felelősséggel tartozunk.</p>
+<p>A technológia megértése nem feltétlenül igényli, hogy valamennyien informatikusokká, matematikusokká vagy kriptográfiai szakemberekké váljunk.</p>
+<p>Ahogyan a fizikai világban is elsajátítjuk a mindennapi élethez szükséges alapvető ismereteket, úgy a digitális világban is meg kell szereznünk az önálló és felelősségteljes élethez szükséges tudást.</p>
+<p>A tanulás ebben a környezetben nem egyszeri feladat, hanem folyamatos önfejlesztés.</p>
+<p>A tudás nem garantálja a biztonságot, de lehetőséget teremt a tudatos döntésre.</p>
+<p>A döntés szabadsága pedig elválaszthatatlan a felelősségvállalástól.</p>
+<hr/>
+<p>A tanulmány következő kötete a pénzügyi és monetáris rendszerek technológiai átalakulását, az információ gazdasági értékét, a hírek mögött meghúzódó érdekviszonyokat és a pénzpiaci reakciókat vizsgálja.</p>
+<p>Külön figyelmet fordítunk arra, hogy miként befolyásolhatja az információ terjesztése a gazdasági szereplők döntéseit, a Bitcoin piaci értékelését és a digitális vagyon tulajdonosi szerkezetének változását.</p>
+<p><strong>Yanosh Katona</strong></p>
+<p><em>Közgazdász, Bitcoin enthusiast</em></p>
+<p>BitKultur – független információs központ</p>
+<h2 id="sec-8">Fogalommagyarázat</h2><dl><dt>Kriptográfia</dt><dd>Információk védelmére és hitelesítésére alkalmazott matematikai eljárások.</dd><dt>Qubit</dt><dd>A kvantuminformáció alapegysége.</dd><dt>Privát kulcs</dt><dd>Titkos adat, amely digitális aláírás létrehozására szolgál.</dd><dt>Hash</dt><dd>Rögzített hosszúságú matematikai lenyomat.</dd><dt>Posztkvantum kriptográfia</dt><dd>Kvantumtámadásokkal szemben ellenállónak tervezett eljárások.</dd><dt>Adathalászat</dt><dd>Megtévesztés bizalmas adatok megszerzésére.</dd><dt>Digitális lábnyom</dt><dd>Digitális tevékenység során keletkező információk.</dd><dt>Ransomware</dt><dd>Zsarolóprogram.</dd><dt>UTXO</dt><dd>El nem költött tranzakciós kimenet.</dd><dt>Konszenzus</dt><dd>A hálózat által elfogadott állapot és szabályok egyeztetése.</dd><dt>BIP</dt><dd>Bitcoin-fejlesztési javaslat.</dd><dt>Deepfake</dt><dd>Mesterségesen előállított vagy módosított megtévesztő kép, hang vagy videó.</dd><dt>Bizalmasság (confidentiality)</dt><dd>A bizalmas adatkezelés követelménye: csak jogosult hozzáférés.</dd><dt>Sértetlenség</dt><dd>Az adatok jogosulatlan módosításával szembeni védelem.</dd><dt>Rendelkezésre állás</dt><dd>A szolgáltatás és az adatok szükség szerinti hozzáférhetősége.</dd><dt>Preprint</dt><dd>Nyilvánosan közzétett tudományos kézirat, amely nem feltétlenül esett át szakmai lektoráláson.</dd><dt>DORA</dt><dd>Az EU digitális működési rezilienciáról szóló rendelete a pénzügyi szektorban.</dd><dt>Kriogén hűtés</dt><dd>Rendkívül alacsony hőmérsékletet biztosító hűtés.</dd><dt>Profilalkotás</dt><dd>Adatokból személyes tulajdonságokra vagy szokásokra következtető elemzés.</dd></dl><h2 id="sources">Szakirodalom és források</h2><p>A források között tudományos kéziratok, hatósági dokumentumok, intézményi és vállalati közlemények, valamint sajtóbeszámolók szerepelnek. A vállalati becslések és a folyamatban lévő vizsgálatok megállapításai nem azonosak a jogerősen megállapított tényekkel.</p><ol><li id="forras-1"><a href="https://apnews.com/article/d066cff87a64a564db0a00172c124972">AP – NCIC, vizsgálatról szóló sajtóbeszámoló</a></li><li id="forras-2"><a href="https://oag.ca.gov/system/files/Template%20Individual%20Notice%20-%20CA.pdf">Sefas Innovation – érintetti értesítés, 2026. május 20.</a></li><li id="forras-3"><a href="https://www.mass.gov/doc/2026-2133-cibc-bank-usa/download">CIBC Bank USA – érintetti értesítés</a></li><li id="forras-4"><a href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e">AP – munkanélküli-ellátási rendszerek</a></li><li id="forras-5"><a href="https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-autumn-2026">EBA – Risk Assessment Report, Autumn 2026</a></li><li id="forras-6"><a href="https://arxiv.org/html/2612.13694v1">Khattar, Zalcman, Ekerå, Babbush, Gidney (2026): Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies. Preprint, v1.</a></li><li id="forras-7"><a href="https://newsroom.ibm.com/2026-08-19-ibm-connects-its-first-modular-cryogenic-systems-in-milestone-toward-fault-tolerant-quantum-computing/">IBM – moduláris kriogén rendszerek, 2026. augusztus 19.</a></li><li id="forras-8"><a href="https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved/">NIST – FIPS 203, 204, 205, 2024. augusztus 13.</a></li><li id="forras-9"><a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf">FBI IC3 – 2025 Annual Report, 8–9. oldal</a></li><li id="forras-10"><a href="https://ocrportal.hhs.gov/ocr/breach/breach_report_hip.jsf">HHS OCR – Breach Portal</a></li><li id="forras-11"><a href="https://www.ic3.gov/PSA/2025/PSA250226">FBI – Bybit, 2025. február 26.</a></li><li id="forras-12"><a href="https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/">Chainalysis – Binance, 2026. október 30., frissített adatok</a></li><li id="forras-13"><a href="https://www.justice.gov/usao-dc/media/1473936/dl?inline=">US DOJ – 1:26-cv-04150, 2026. november 23., 18. és 21. oldal</a></li><li id="forras-14"><a href="https://www.chainalysis.com/blog/chainalysis-response-mercado-bitcoin/">Chainalysis – Mercado Bitcoin, 2026. november 2.</a></li><li id="forras-15"><a href="https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html">HHS – Electrostim Medical Services, 2026. december 3.</a></li><li id="forras-16"><a href="https://www.chainalysis.com/blog/387m-bitget-theft-2026/">Chainalysis – Bitget, 2026. október 1.</a></li><li id="forras-17"><a href="https://doi.org/10.1109/SFCS.1994.365700">Shor (1994) – Algorithms for quantum computation</a></li><li id="forras-18"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">GDPR – EU 2016/679 rendelet</a></li><li id="forras-19"><a href="https://www.ftc.gov/reports/data-brokers-call-transparency-accountability-report-federal-trade-commission-may-2014">FTC – Data Brokers, 2014</a></li><li id="forras-20"><a href="https://bitcoin.org/bitcoin.pdf">Nakamoto (2008) – Bitcoin: A Peer-to-Peer Electronic Cash System</a></li><li id="forras-21"><a href="https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki">Bitcoin BIP 141 – Segregated Witness</a></li><li id="forras-22"><a href="https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki">Bitcoin BIP 340 – Schnorr signatures</a></li><li id="forras-23"><a href="https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki">Bitcoin BIP 341 – Taproot</a></li><li id="forras-24"><a href="https://www.sec.gov/Archives/edgar/data/39263/000003926326000046/cfr-20260630.htm">Cullen/Frost Bank – SEC Form 10-Q, 2026. június 30.</a></li><li id="forras-25"><a href="https://eur-lex.europa.eu/eli/reg/2022/2554/oj">DORA – (EU) 2022/2554 rendelet, 64. cikk</a></li><li id="forras-26"><a href="https://www.enisa.europa.eu/publications/procurement-guidelines-for-the-cybersecurity-of-hospitals-and-healthcare-providers">ENISA – Procurement guidelines for the cybersecurity of hospitals and healthcare providers, 2026. július 22.</a></li><li id="forras-27"><a href="https://www.bybit.com/en/press/post/bybit-confirms-security-integrity-amid-safe-wallet-incident-no-compromise-in-infrastructure-blt9986889e919da8d2">Bybit – Safe{Wallet} vizsgálati tájékoztatás, 2025. február 26.</a></li><li id="forras-28"><a href="https://www.mass.gov/lists/data-breach-notification-letters-december-2026">Massachusetts – 2026. decemberi adatvédelmi értesítések jegyzéke</a></li><li id="forras-29"><a href="https://www.justice.gov/usao-dc/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-related-north">US DOJ – Binance-ügyben közzétett hatósági tájékoztatás, 2026. november 23.</a></li></ol><aside>A II. kötet a pénzügyi rendszereket és az információ gazdasági hatalmát, a III. kötet a digitális társadalom jövőjét és az egyéni felelősséget vizsgálja. A jelen kötet nem a teljes tanulmány.</aside></article></main><footer>BitKultur – független információs központ</footer></body></html>
