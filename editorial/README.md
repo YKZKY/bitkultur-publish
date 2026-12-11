@@ -44,3 +44,7 @@ A successful deployment must additionally pass verify_live.py on the actual
 public URLs. GitHub branch-protection and required-review settings are independent
 of these workflows. The owner must enforce the editorial-gate check on main and
 protect changes to the policy, workflows, scripts, baseline and CODEOWNERS.
+
+## Staged language releases (policy v1.3)
+
+For owner-approved incremental releases without a full review record, add `editorial/releases/<publication-id>.json` with `publication_id` and `languages` (e.g. `["hu"]`). The declared set must equal the actual article files and include HU. Each released article must pass the same structural, source and link checks; section and source parity is checked across all released languages. Existing review records remain subject to the original four-language evidence requirements. Without a declaration the four-language default remains. Extend the declaration and all corresponding navigation when translations are published.
